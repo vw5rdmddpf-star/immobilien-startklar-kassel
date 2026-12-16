@@ -1,0 +1,252 @@
+// Immobilien-Startklar Kassel – Datenmodell
+// Grundsatz: Datensparsamkeit. Personenbezogene Daten nur nach Einwilligung bzw. Anfrage,
+// mit Löschfristen (siehe src/config/retention.ts) und Löschprotokoll (AuditLog).
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  ADMIN
+  BERATER
+}
+
+enum LeadStatus {
+  NEU
+  CHECK_ABGESCHLOSSEN
+  TERMIN_ANGEFRAGT
+  TERMIN_BESTAETIGT
+  ERSTGESPRAECH_GEFUEHRT
+  NACHBEARBEITUNG
+  ABGESCHLOSSEN
+}
+
+enum ContactChannel {
+  EMAIL
+  TELEFON
+  VIDEO
+}
+
+enum AppointmentType {
+  VIDEO
+  TELEFON
+  PERSOENLICH
+}
+
+enum AppointmentStatus {
+  ANGEFRAGT
+  GEBUCHT
+  UMGEBUCHT
+  STORNIERT
+  ABGESCHLOSSEN
+}
+
+enum ConsentPurpose {
+  KONTAKTAUFNAHME // Bearbeitung der Anfrage / Rückmeldung (Pflicht für Anfrage)
+  CHECK_DATEN // Nutzung der Check-Angaben zur Gesprächsvorbereitung (optional)
+  NEWSLETTER // E-Mail-Informationen (optional, Double-Opt-in)
+}
+
+enum ConsentState {
+  ERTEILT
+  AUSSTEHEND_DOI
+  WIDERRUFEN
+}
+
+model User {
+  id           String    @id @default(cuid())
+  email        String    @unique
+  name         String
+  passwordHash String
+  role         Role      @default(BERATER)
+  active       Boolean   @default(true)
+  createdAt    DateTime  @default(now())
+  lastLoginAt  DateTime?
+  /// Wird bei Passwortänderung/-reset erhöht → alle älteren Sitzungen werden ungültig.
+  sessionVersion     Int     @default(0)
+  /// true nach Seed oder Admin-Reset: Benutzer soll beim nächsten Login ein eigenes Passwort setzen.
+  mustChangePassword Boolean @default(false)
+
+  notes     Note[]
+  followUps FollowUp[]
+  leads     Lead[]     @relation("AssignedLeads")
+}
+
+model Lead {
+  id        String   @id @default(cuid())
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  firstName        String
+  email            String
+  phone            String?
+  preferredChannel ContactChannel
+  preferredTime    String
+  message          String?
+
+  region            String?
+  purchaseTimeframe String?
+  checkResult       Json? // nur gespeichert, wenn Einwilligung CHECK_DATEN erteilt
+
+  source      String // z. B. "check", "kontakt", "termin", "lp:paare"
+  utmSource   String?
+  utmMedium   String?
+  utmCampaign String?
+
+  status        LeadStatus @default(NEU)
+  lastContactAt DateTime?
+
+  // Token (gehasht) für Widerruf/Löschung per Link ohne Login
+  manageTokenHash String @unique
+
+  assignedTo   User?   @relation("AssignedLeads", fields: [assignedToId], references: [id])
+  assignedToId String?
+
+  consents      Consent[]
+  notes         Note[]
+  followUps     FollowUp[]
+  appointments  Appointment[]
+  notifications Notification[]
+
+  @@index([status])
+  @@index([createdAt])
+  @@index([email])
+}
+
+model Consent {
+  id          String         @id @default(cuid())
+  lead        Lead           @relation(fields: [leadId], references: [id], onDelete: Cascade)
+  leadId      String
+  purpose     ConsentPurpose
+  state       ConsentState
+  textVersion String // Version des Einwilligungstexts
+  textHash    String // SHA-256 des exakt angezeigten Texts (Nachweis)
+  grantedAt   DateTime       @default(now())
+  confirmedAt DateTime? // Double-Opt-in bestätigt
+  revokedAt   DateTime?
+  ipHash      String? // gesalzener Hash, keine Klar-IP
+  userAgent   String?
+  doiTokenHash String?       @unique
+
+  @@index([leadId])
+}
+
+model Note {
+  id        String   @id @default(cuid())
+  lead      Lead     @relation(fields: [leadId], references: [id], onDelete: Cascade)
+  leadId    String
+  author    User?    @relation(fields: [authorId], references: [id], onDelete: SetNull)
+  authorId  String?
+  body      String
+  createdAt DateTime @default(now())
+}
+
+model FollowUp {
+  id           String    @id @default(cuid())
+  lead         Lead      @relation(fields: [leadId], references: [id], onDelete: Cascade)
+  leadId       String
+  title        String
+  dueAt        DateTime
+  doneAt       DateTime?
+  assignedTo   User?     @relation(fields: [assignedToId], references: [id], onDelete: SetNull)
+  assignedToId String?
+  createdAt    DateTime  @default(now())
+
+  @@index([dueAt])
+}
+
+model Appointment {
+  id         String            @id @default(cuid())
+  lead       Lead?             @relation(fields: [leadId], references: [id], onDelete: Cascade)
+  leadId     String?
+  provider   String // "calcom" | "demo"
+  externalId String?           @unique
+  type       AppointmentType
+  status     AppointmentStatus
+  startAt    DateTime?
+  endAt      DateTime?
+  wishText   String? // Demo-Modus: Wunschzeitraum
+  createdAt  DateTime          @default(now())
+  updatedAt  DateTime          @updatedAt
+}
+
+model Notification {
+  id        String   @id @default(cuid())
+  type      String // "lead.neu", "termin.gebucht", "erinnerung.offen", ...
+  title     String
+  body      String
+  lead      Lead?    @relation(fields: [leadId], references: [id], onDelete: Cascade)
+  leadId    String?
+  readAt    DateTime?
+  createdAt DateTime @default(now())
+
+  @@index([readAt])
+}
+
+model EmailLog {
+  id        String   @id @default(cuid())
+  template  String
+  toDomain  String // nur Domain, keine vollständige Adresse im Log
+  status    String // SENT | SKIPPED_NOT_CONFIGURED | FAILED
+  error     String?
+  createdAt DateTime @default(now())
+}
+
+model ChatSession {
+  id           String        @id @default(cuid())
+  createdAt    DateTime      @default(now())
+  lastActiveAt DateTime      @default(now())
+  dayKey       String // YYYY-MM-DD für Tageslimit
+  dayCount     Int           @default(0)
+  totalCount   Int           @default(0)
+  messages     ChatMessage[]
+
+  @@index([lastActiveAt])
+}
+
+model ChatMessage {
+  id        String      @id @default(cuid())
+  session   ChatSession @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+  sessionId String
+  role      String // "user" | "assistant"
+  content   String
+  createdAt DateTime    @default(now())
+
+  @@index([sessionId, createdAt])
+}
+
+model RateLimit {
+  key         String
+  windowStart DateTime
+  count       Int      @default(0)
+
+  @@id([key, windowStart])
+  @@index([windowStart])
+}
+
+model ContentApproval {
+  contentId  String    @id
+  status     String // ENTWURF | FREIGEGEBEN | ABGELEHNT | VEROEFFENTLICHT
+  note       String?
+  decidedBy  String?
+  decidedAt  DateTime?
+  plannedFor DateTime?
+  updatedAt  DateTime  @updatedAt
+}
+
+model AuditLog {
+  id        String   @id @default(cuid())
+  actor     String // User-ID, "system" oder "betroffene-person"
+  action    String
+  entity    String
+  entityId  String?
+  meta      Json?
+  createdAt DateTime @default(now())
+
+  @@index([createdAt])
+}
