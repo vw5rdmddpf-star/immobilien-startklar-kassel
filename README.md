@@ -51,6 +51,8 @@ npm run build && npm start -- -p 3100 &   # Produktions-Build starten
 CALCOM_WEBHOOK_SECRET=e2e-secret npm run test:e2e   # End-to-End-Test gegen http://localhost:3100 (inkl. axe-Barrierefreiheitsprüfung)
 ```
 
+Auf GitHub laufen alle diese Prüfungen automatisch bei jedem Push (`.github/workflows/ci.yml`, mit eigener Test-Datenbank und reinen Testwerten).
+
 Der E2E-Test legt Testdaten an (Leads mit Vorname „E2E“). Nicht gegen die Produktionsdatenbank laufen lassen.
 
 ## Integrationen einrichten

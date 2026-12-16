@@ -1,0 +1,99 @@
+# Automatische Prüfung bei jedem Push und Pull Request.
+# Nutzt nur Testwerte – keine echten Zugangsdaten nötig, keine Veröffentlichung.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: startklar
+          POSTGRES_PASSWORD: startklar
+          POSTGRES_DB: startklar
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U startklar"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+
+    env:
+      DATABASE_URL: postgresql://startklar:startklar@localhost:5432/startklar?schema=public
+      # Reine CI-Testwerte (keine echten Geheimnisse)
+      SESSION_SECRET: ci-session-secret-0123456789abcdef0123456789abcdef
+      IP_HASH_SALT: ci-ip-hash-salt
+      CRON_SECRET: ci-cron-secret
+      CALCOM_WEBHOOK_SECRET: e2e-secret
+      NEXT_PUBLIC_SITE_URL: http://localhost:3100
+      ADMIN_EMAIL: ci-admin@example.invalid
+      ADMIN_PASSWORD: CI-Admin-Passwort-2026
+      NEXT_TELEMETRY_DISABLED: "1"
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Abhängigkeiten installieren
+        run: npm ci --no-audit --no-fund
+
+      - name: Datenbank migrieren und Admin anlegen
+        run: |
+          npx prisma migrate deploy
+          npm run db:seed
+
+      - name: TypeScript
+        run: npm run typecheck
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Unit-Tests
+        run: npm test
+
+      - name: Produktions-Build
+        run: npm run build
+
+      - name: Playwright (Chromium) installieren
+        # --no-save: ändert package.json nicht; lokal nutzt der Test die vorinstallierte Version
+        run: |
+          npm install --no-save --no-audit --no-fund playwright@1.63.0
+          npx playwright install --with-deps chromium
+
+      - name: End-to-End-Test inkl. Barrierefreiheit
+        run: |
+          npm start -- -p 3100 > server.log 2>&1 &
+          for i in $(seq 1 60); do curl -sf -o /dev/null http://localhost:3100/ && break; sleep 1; done
+          curl -sf -o /dev/null http://localhost:3100/ || (cat server.log; exit 1)
+          npm run test:e2e
+
+      - name: Server-Log bei Fehler
+        if: failure()
+        run: cat server.log || true
+
+      - name: Screenshots bei Fehler
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: e2e-screenshots
+          path: tests/e2e/screenshots
+          if-no-files-found: ignore
