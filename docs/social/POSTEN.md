@@ -25,16 +25,53 @@ Du lädst einmal pro Woche oder alle zwei Wochen die nächsten Videos hoch. Die 
 
 **Gute Zeiten zum Start:** abends zwischen 18 und 21 Uhr. Nach 4–6 Wochen in den Statistiken nachsehen, wann deine Zielgruppe aktiv ist, und anpassen.
 
-## Weg B – Vollautomatisch per Schnittstelle (aufwendig, mit Einschränkungen)
+## Weg B – Instagram vollautomatisch (GitHub Actions)
 
-| | Instagram | TikTok |
-|---|---|---|
-| Schnittstelle | Instagram Graph API (Content Publishing) | TikTok Content Posting API |
-| Voraussetzungen | Professional-Konto, Meta-Developer-App, Zugriffstoken | TikTok-Developer-App, **Prüfung (Audit) durch TikTok** |
-| Einschränkung | Video muss unter einer öffentlichen URL liegen (z. B. auf der Website nach Go-live) | Ohne bestandenes Audit werden Videos nur **privat** veröffentlicht |
-| Ablauf | Täglicher Job (z. B. GitHub Actions) postet das fällige Video | wie Instagram, aber erst nach Audit sinnvoll |
+Ein täglicher Job auf GitHub (`.github/workflows/instagram-autopost.yml`) veröffentlicht das Reel, das laut
+`docs/social/autopost-instagram.json` für den Tag geplant ist – **nur wenn du es freigegeben hast** (`"approved": true`).
+Das Video wird direkt hochgeladen, es muss nicht öffentlich im Netz liegen. Jede Veröffentlichung wird in
+`docs/social/autopost-log.json` protokolliert, nichts wird doppelt gepostet.
 
-Weg B lohnt sich erst, wenn die Website live ist (für die Video-URLs) und regelmäßig gepostet wird. Für die ersten Wochen ist Weg A schneller und sicherer, weil du jedes Video beim Einplanen noch einmal siehst.
+> **Ungetestet:** Die Anbindung ist nach bestem Wissen gebaut, konnte aber noch nicht gegen Instagram getestet werden.
+> Deshalb erst Schritt 4 (Zugangsprüfung), dann der Testlauf, dann ein einzelner Post.
+
+**Schutzmechanismen**
+- Ohne `"approved": true` wird nichts veröffentlicht – auch nicht bei manuellem Start.
+- Ohne die Variable `IG_AUTOPOST = true` läuft der tägliche Job nur als Testlauf.
+- Captions mit „Termin“, „Beratungsgespräch“, „Link in der Bio“ u. Ä. werden in Phase 1 blockiert.
+- Der Zugriffsschlüssel liegt nur in den GitHub-Secrets und wird nie ausgegeben.
+
+**Einrichtung (einmalig, ca. 30 Minuten)**
+1. **Instagram** auf ein Professional-Konto (Business oder Creator) umstellen.
+2. **Meta-App anlegen:** developers.facebook.com → *Meine Apps* → *App erstellen* → Anwendungsfall für Instagram
+   (Inhalte verwalten/veröffentlichen) wählen → *API-Einrichtung mit Instagram-Login*.
+   Dort dein Instagram-Konto hinzufügen und einen **Zugriffsschlüssel (Access Token)** erzeugen.
+   Berechtigungen: `instagram_business_basic` und `instagram_business_content_publish`.
+   Solange die App nur für dein eigenes Konto genutzt wird, ist keine App-Prüfung durch Meta nötig.
+   Notiere die angezeigte **Instagram-User-ID**. (Menünamen können leicht abweichen.)
+3. **GitHub:** Repository → *Settings* → *Secrets and variables* → *Actions*
+   - *Secrets* → `IG_ACCESS_TOKEN` (der Schlüssel) und `IG_USER_ID` (die ID) anlegen.
+   - Den Schlüssel **nie** in den Chat, eine Datei oder eine E-Mail kopieren.
+4. **Zugang prüfen:** *Actions* → *Instagram-Autopost* → *Run workflow* → Modus `check`.
+   Erfolgreich, wenn im Log „Zugang ok: @deinname“ steht.
+5. **Testlauf:** in `autopost-instagram.json` bei `reel-01` `"approved": true` setzen (direkt auf GitHub bearbeiten),
+   dann *Run workflow* → Modus `testlauf`, ID `reel-01`. Im Log steht die Caption, veröffentlicht wird nichts.
+6. **Erster echter Post:** *Run workflow* → Modus `posten`, ID `reel-01`. Danach auf Instagram prüfen (Video, Cover, Caption).
+   Das Cover wird aus dem Video gewählt (bei 1,5 s); in der Instagram-App kannst du es nachträglich durch das Titelbild ersetzen.
+7. **Automatik einschalten:** *Variables* → `IG_AUTOPOST` = `true`. Ab dann postet der Job täglich gegen 18:17 Uhr
+   (Sommerzeit 19:17 Uhr), was für den Tag geplant **und** freigegeben ist.
+
+**Laufender Betrieb**
+- **Freigeben:** Video ansehen, dann in `autopost-instagram.json` `"approved": true` setzen. Termine kannst du dort ändern.
+- **Stoppen:** Variable `IG_AUTOPOST` löschen oder auf `false` setzen.
+- **Schlüssel erneuern:** Der Zugriffsschlüssel läuft nach etwa 60 Tagen ab. Rechtzeitig in der Meta-App neu erzeugen
+  und das Secret `IG_ACCESS_TOKEN` ersetzen. Schlägt ein Lauf fehl, schickt GitHub dir automatisch eine E-Mail.
+- **Musik:** Per Schnittstelle kann keine Musik aus der Instagram-Bibliothek hinzugefügt werden – die Reels laufen ohne Ton.
+
+## Weg B für TikTok
+
+Über die TikTok-Schnittstelle werden Videos erst nach einer Prüfung (Audit) der App durch TikTok öffentlich veröffentlicht,
+vorher nur privat. Bis dahin TikTok über Weg A planen.
 
 ## Nach dem Posten
 

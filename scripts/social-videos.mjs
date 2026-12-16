@@ -16,11 +16,10 @@ import { execFileSync } from "node:child_process";
 import { mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const { chromium } = createRequire(import.meta.url)("playwright");
 const root = process.cwd();
 const docs = join(root, "docs", "social");
 const outDir = join(docs, "videos");
-const signet = readFileSync(join(root, "public", "logo-signet.svg"), "utf8");
+const signet = () => readFileSync(join(root, "public", "logo-signet.svg"), "utf8");
 
 const FPS = 30;
 const ENTER_FRAMES = 12; // 0,4 s Einblend-Animation je Szene
@@ -94,7 +93,7 @@ function sceneHtml(video, idx) {
 </style></head><body>
   <svg class="roof" viewBox="0 0 48 48" aria-hidden="true"><path d="M9 24.5 24 12l15 12.5" fill="none" stroke="#2a95d3" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
   <div class="prog">${segs}</div>
-  <div class="brand">${signet}<div><b>IMMOBILIEN<i>-</i>STARTKLAR</b><small>KASSEL</small></div></div>
+  <div class="brand">${signet()}<div><b>IMMOBILIEN<i>-</i>STARTKLAR</b><small>KASSEL</small></div></div>
   <div class="col">
     <div class="main anim"><h1>${esc(row.overlay)}</h1><div class="bar"></div>
       ${isLast ? `<p class="follow">Immobilien-Startklar Kassel</p>` : ""}</div>
@@ -162,6 +161,7 @@ async function render(page, video, tmp) {
 }
 
 if (process.argv[1]?.endsWith("social-videos.mjs")) {
+  const { chromium } = createRequire(import.meta.url)("playwright");
   const only = new Set(process.argv.slice(2));
   const files = readdirSync(docs).filter((f) => /^DREHBUECHER-PHASE-1.*\.md$/.test(f)).sort();
   const videos = files.flatMap((f) => parseScripts(readFileSync(join(docs, f), "utf8")))

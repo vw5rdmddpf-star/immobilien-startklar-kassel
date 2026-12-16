@@ -1,0 +1,157 @@
+/**
+ * Instagram-Autopost für Reels (Instagram API mit Instagram-Login).
+ *
+ * Läuft in GitHub Actions (.github/workflows/instagram-autopost.yml), nicht auf der Website.
+ * Veröffentlicht NUR Einträge aus docs/social/autopost-instagram.json, die
+ *   - "approved": true haben (deine Freigabe) und
+ *   - für das heutige Datum (Europe/Berlin) geplant sind (oder per --id ausgewählt wurden),
+ *   - noch nicht in docs/social/autopost-log.json stehen.
+ *
+ *   node scripts/instagram-autopost.mjs --check            # nur Zugang prüfen (liest das Profil)
+ *   node scripts/instagram-autopost.mjs                    # Testlauf: zeigt, was gepostet würde
+ *   node scripts/instagram-autopost.mjs --post             # wirklich veröffentlichen
+ *   node scripts/instagram-autopost.mjs --post --id reel-03
+ *
+ * Umgebungsvariablen: IG_ACCESS_TOKEN, IG_USER_ID, optional IG_API_VERSION (Standard v23.0).
+ *
+ * HINWEIS: Die API-Aufrufe sind noch NICHT gegen Instagram getestet (die Meta-Dokumentation war
+ * bei der Erstellung nicht erreichbar). Erst mit --check, dann mit einem Testlauf prüfen.
+ */
+import { existsSync, readFileSync, statSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
+import { parseScripts } from "./social-videos.mjs";
+
+const root = process.cwd();
+const social = join(root, "docs", "social");
+const PLAN = join(social, "autopost-instagram.json");
+const LOG = join(social, "autopost-log.json");
+
+/** Formulierungen, die in Phase 1 (vor der Registrierung) nicht veröffentlicht werden dürfen. */
+export const PHASE1_BLOCKLIST = [/termin/i, /beratungsgespräch/i, /link in der bio/i, /startklar-check/i, /lass uns/i];
+
+export function todayBerlin(now = new Date()) {
+  return new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Berlin" }).format(now);
+}
+
+/** Wählt die fälligen, freigegebenen und noch nicht geposteten Einträge. */
+export function selectDue(plan, log, { today, id } = {}) {
+  const posted = new Set(log.map((l) => l.id));
+  return plan.posts.filter((p) => (id ? p.id === id : p.date === today) && p.approved === true && !posted.has(p.id));
+}
+
+export function buildCaption(video) {
+  const caption = video.caption.replace(/\*/g, "").trim();
+  const text = `${caption}\n\n${video.hashtags.trim()}`;
+  if (text.length > 2200) throw new Error(`${video.id}: Caption länger als 2.200 Zeichen`);
+  const hit = PHASE1_BLOCKLIST.find((re) => re.test(text));
+  if (hit) throw new Error(`${video.id}: Caption enthält in Phase 1 unzulässige Formulierung (${hit})`);
+  return text;
+}
+
+function loadVideos() {
+  const files = ["DREHBUECHER-PHASE-1.md", "DREHBUECHER-PHASE-1-TEIL-2.md", "DREHBUECHER-PHASE-1-TEIL-3.md"];
+  const all = files.filter((f) => existsSync(join(social, f))).flatMap((f) => parseScripts(readFileSync(join(social, f), "utf8")));
+  return new Map(all.map((v) => [v.id, v]));
+}
+
+/* --------------------------------- API ---------------------------------- */
+function api() {
+  const token = process.env.IG_ACCESS_TOKEN;
+  const userId = process.env.IG_USER_ID;
+  const version = process.env.IG_API_VERSION || "v23.0";
+  if (!token || !userId) throw new Error("IG_ACCESS_TOKEN und IG_USER_ID müssen als GitHub-Secrets gesetzt sein.");
+  const base = `https://graph.instagram.com/${version}`;
+  async function call(method, path, params = {}) {
+    const url = new URL(`${base}${path}`);
+    const body = new URLSearchParams({ ...params, access_token: token });
+    const res = method === "GET"
+      ? await fetch(`${url}?${body}`)
+      : await fetch(url, { method, body });
+    const json = await res.json().catch(() => ({}));
+    if (!res.ok || json.error) {
+      const msg = json.error?.message ?? res.statusText;
+      throw new Error(`Instagram-API ${method} ${path}: ${res.status} ${msg}`); // Token wird nie ausgegeben
+    }
+    return json;
+  }
+  return { token, userId, version, call };
+}
+
+async function check() {
+  const { call } = api();
+  const me = await call("GET", "/me", { fields: "user_id,username,account_type" });
+  console.log(`Zugang ok: @${me.username} (${me.account_type ?? "Kontotyp unbekannt"}), user_id ${me.user_id}`);
+}
+
+async function publishReel(video, file) {
+  const { call, userId, token, version } = api();
+  const size = statSync(file).size;
+  // 1) Container für Resumable Upload anlegen (Video muss nicht öffentlich erreichbar sein)
+  const container = await call("POST", `/${userId}/media`, {
+    media_type: "REELS",
+    upload_type: "resumable",
+    caption: buildCaption(video),
+    share_to_feed: "true",
+    thumb_offset: "1500", // Cover-Frame nach 1,5 s (Szene 1 vollständig eingeblendet)
+  });
+  // 2) Videodatei hochladen
+  const uploadUrl = container.uri ?? `https://rupload.facebook.com/ig-api-upload/${version}/${container.id}`;
+  const up = await fetch(uploadUrl, {
+    method: "POST",
+    headers: { Authorization: `OAuth ${token}`, offset: "0", file_size: String(size) },
+    body: readFileSync(file),
+  });
+  if (!up.ok) throw new Error(`Upload fehlgeschlagen: ${up.status} ${(await up.text()).slice(0, 300)}`);
+  // 3) Warten, bis Instagram das Video verarbeitet hat
+  for (let i = 0; i < 40; i++) {
+    const { status_code: status } = await call("GET", `/${container.id}`, { fields: "status_code" });
+    if (status === "FINISHED") break;
+    if (status === "ERROR" || status === "EXPIRED") throw new Error(`Verarbeitung fehlgeschlagen: ${status}`);
+    if (i === 39) throw new Error("Zeitüberschreitung bei der Verarbeitung");
+    await new Promise((r) => setTimeout(r, 15000));
+  }
+  // 4) Veröffentlichen
+  const published = await call("POST", `/${userId}/media_publish`, { creation_id: container.id });
+  return published.id;
+}
+
+/* --------------------------------- Main ---------------------------------- */
+async function main() {
+  const args = process.argv.slice(2);
+  if (args.includes("--check")) return check();
+  const doPost = args.includes("--post");
+  const id = args.includes("--id") ? args[args.indexOf("--id") + 1] : undefined;
+  const plan = JSON.parse(readFileSync(PLAN, "utf8"));
+  const log = existsSync(LOG) ? JSON.parse(readFileSync(LOG, "utf8")) : [];
+  const today = todayBerlin();
+  const due = selectDue(plan, log, { today, id });
+  const videos = loadVideos();
+  if (!due.length) {
+    const unapproved = plan.posts.filter((p) => (id ? p.id === id : p.date === today) && !p.approved);
+    console.log(unapproved.length
+      ? `Heute (${today}) geplant, aber NICHT freigegeben: ${unapproved.map((p) => p.id).join(", ")}`
+      : `Heute (${today}) nichts zu veröffentlichen.`);
+    return;
+  }
+  for (const entry of due) {
+    const video = videos.get(entry.id);
+    const file = join(social, "videos", `${entry.id}.mp4`);
+    if (!video || !existsSync(file)) throw new Error(`${entry.id}: Drehbuch oder Videodatei fehlt`);
+    const caption = buildCaption(video);
+    if (!doPost) {
+      console.log(`[Testlauf] würde ${entry.id} veröffentlichen (${(statSync(file).size / 1e6).toFixed(1)} MB):\n${caption}\n`);
+      continue;
+    }
+    const mediaId = await publishReel(video, file);
+    log.push({ id: entry.id, date: today, mediaId, publishedAt: new Date().toISOString() });
+    writeFileSync(LOG, JSON.stringify(log, null, 2) + "\n");
+    console.log(`Veröffentlicht: ${entry.id} → Media-ID ${mediaId}`);
+  }
+}
+
+if (process.argv[1]?.endsWith("instagram-autopost.mjs")) {
+  main().catch((e) => {
+    console.error(e.message);
+    process.exit(1);
+  });
+}
