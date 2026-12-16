@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Container, PageHero } from "@/components/ui";
 import { operator } from "@/config/site";
 import { retention } from "@/config/retention";
+import { whatsappEnabled } from "@/lib/whatsapp";
 
 export const metadata: Metadata = { title: "Datenschutzerklärung", alternates: { canonical: "/datenschutz" } };
 
@@ -43,6 +44,15 @@ export default function PrivacyPage() {
           <p>Wenn du eine Anfrage sendest, verarbeiten wir Vorname, E-Mail-Adresse, optional Telefonnummer, gewünschten Kontaktweg, bevorzugte Gesprächszeit, ggf. deine Nachricht und die Quelle der Anfrage (z. B. „Check“, Kampagnenparameter). Zweck: Bearbeitung deiner Anfrage und Vorbereitung eines Erstgesprächs. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO (vorvertragliche Maßnahmen auf deine Anfrage) sowie deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), die wir mit Zeitstempel, Textversion und Prüfsumme des Einwilligungstextes protokollieren.</p>
           <p><strong>Check-Angaben</strong> werden nur übermittelt und gespeichert, wenn du dies separat ankreuzt (Art. 6 Abs. 1 lit. a DSGVO). Widerruf jederzeit über deinen persönlichen Link oder unter <a href="/widerruf">/widerruf</a>.</p>
           <p><strong>Speicherdauer:</strong> Anfragen ohne weitere Aktivität werden nach {retention.leadInactiveDays} Tagen automatisch gelöscht, sofern keine gesetzlichen Aufbewahrungspflichten entgegenstehen. Nach Widerruf bzw. Rückzug der Anfrage löschen wir sofort.</p>
+
+          <h3>Anfragen per Direktnachricht oder Telefon</h3>
+          <p>Schreibst du uns über eine Direktnachricht in sozialen Netzwerken (z. B. Instagram, TikTok){whatsappEnabled ? ", per WhatsApp" : ""} oder rufst an, übernehmen wir die für deine Anfrage nötigen Angaben (Vorname, Kontaktweg, Telefonnummer bzw. E-Mail-Adresse, Anliegen) in unser Anfragesystem, um dir zu antworten und ein Erstgespräch vorzubereiten (Art. 6 Abs. 1 lit. b DSGVO). Dabei speichern wir, wann und über welchen Kanal du Kontakt aufgenommen hast. Es gelten dieselben Speicherfristen und Rechte wie bei Anfragen über die Website; mit der ersten Antwort erhältst du einen persönlichen Link für Auskunft, Widerruf und Löschung.</p>
+          {whatsappEnabled ? (
+            <>
+              <h3 id="whatsapp">Kontakt per WhatsApp</h3>
+              <p>Wir bieten die Kontaktaufnahme über WhatsApp Business an. Anbieter ist die WhatsApp Ireland Limited (Irland), ein Unternehmen der Meta-Gruppe; eine Übermittlung von Daten in die USA ist möglich. <P>[PLATZHALTER: Grundlage der Drittlandübermittlung (z. B. EU-US Data Privacy Framework) prüfen und eintragen]</P> Der WhatsApp-Link auf dieser Website wird erst nach einem Hinweis und deinem Klick geöffnet. Nutzt du WhatsApp, verarbeitet WhatsApp u. a. deine Telefonnummer, Metadaten und die Nachrichteninhalte; Nachrichten sind Ende-zu-Ende-verschlüsselt. Bitte sende uns über WhatsApp keine sensiblen Finanzunterlagen. Rechtsgrundlage ist deine Anfrage (Art. 6 Abs. 1 lit. b DSGVO). Wir nutzen WhatsApp Business ohne Synchronisierung unseres Adressbuchs. <P>[PLATZHALTER: Einstellungen am Gerät entsprechend umsetzen und Formulierung rechtlich prüfen]</P></p>
+            </>
+          ) : null}
 
           <h2>6. E-Mail-Informationen (optional, Double-Opt-in)</h2>
           <p>Nur wenn du das optionale Häkchen setzt und den Bestätigungslink anklickst, senden wir dir gelegentlich Informationen (Art. 6 Abs. 1 lit. a DSGVO). Nicht bestätigte Anmeldungen werden nach {retention.pendingDoiDays} Tagen gelöscht. Abmeldung jederzeit.</p>

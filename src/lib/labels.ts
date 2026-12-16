@@ -17,7 +17,7 @@ export const apptStatusLabel: Record<string, string> = {
   ABGESCHLOSSEN: "Abgeschlossen",
 };
 export const apptTypeLabel: Record<string, string> = { VIDEO: "Video", TELEFON: "Telefon", PERSOENLICH: "Persönlich" };
-export const channelLabel: Record<string, string> = { EMAIL: "E-Mail", TELEFON: "Telefon", VIDEO: "Video" };
+export const channelLabel: Record<string, string> = { EMAIL: "E-Mail", TELEFON: "Telefon", VIDEO: "Video", WHATSAPP: "WhatsApp" };
 export const consentPurposeLabel: Record<string, string> = {
   KONTAKTAUFNAHME: "Kontaktaufnahme (erforderlich)",
   CHECK_DATEN: "Nutzung Check-Angaben",

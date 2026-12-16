@@ -39,6 +39,7 @@ Stand: 16.12.2026 · Status: **Phasen 1–8 umgesetzt und lokal getestet. Phase 
 ## Phase 5 – CRM-Dashboard & Automationen
 
 **Ergebnisse:** Login mit Rollen (ADMIN/BERATER), Lead-Liste mit Filtern und Suche, Detailansicht mit allen sieben Status, Notizen, Wiedervorlagen, Zuweisung, Einwilligungsstatus, Quelle/UTM, Region, Zeithorizont, Check-Zusammenfassung; Benachrichtigungen; Benutzerverwaltung; Systemstatus der Integrationen mit E-Mail-Protokoll; Audit-Log. Täglicher Cron: Terminerinnerungen, fällige Wiedervorlagen, Tagesübersicht, automatische Löschfristen.
+**Nachtrag WhatsApp:** WhatsApp-Kontakt auf Kontakt- und Terminseite (Zwei-Klick, standardmäßig aus, Schalter `NEXT_PUBLIC_WHATSAPP_NUMBER`), Leads manuell anlegen (WhatsApp/DM/Telefon) mit Nachweis und Datenschutz-Link, E-Mail für Leads optional, Anleitung und Vorlagen in `docs/social/WHATSAPP.md`.
 **Nachtrag:** „Mein Konto“ mit Passwortänderung (Pflicht nach Start-/Reset-Passwort), Admin-Reset, Abmeldung aller anderen Sitzungen bei Änderung, Login-Limit zusätzlich pro Konto.
 **Dateien:** `src/app/dashboard/**`, `src/proxy.ts`, `src/lib/auth.ts`, `session.ts`, `notify.ts`, `mail.ts`, `maintenance.ts`, `src/app/api/cron/maintenance`, `vercel.json`
 
@@ -51,6 +52,7 @@ Stand: 16.12.2026 · Status: **Phasen 1–8 umgesetzt und lokal getestet. Phase 
 ## Phase 7 – Content-System
 
 **Ergebnisse:** 30 Instagram-Posts, 30 Reels, 30 TikToks und 10 Karussells (jeweils Hook, Inhalt, CTA, Bildidee, Hashtags), 10 Ratgeber-Artikel, 5 Kampagnen (Budget als Platzhalter), 5 Landingpages, 12-Wochen-Redaktionsplan. Freigabe-Workflow im Dashboard; **nichts wird automatisch veröffentlicht**. Export: `npm run content:export` → `docs/content/`.
+**Nachtrag (Social-First-Start):** Phase-1-Schlusssätze (nur Wissen, ohne Beratungsangebot) für alle 100 Beiträge, 10 drehfertige Drehbücher (`docs/social/DREHBUECHER-PHASE-1.md`), Profil-Texte inkl. Impressum (`docs/social/PROFILE.md`).
 **Dateien:** `src/content/*.ts`, `src/app/dashboard/(app)/content`, `kampagnen`, `scripts/export-content.ts`, `docs/content/*`
 
 ## Phase 8 – SEO, Domain, Sicherheit, Tests
@@ -63,9 +65,9 @@ Stand: 16.12.2026 · Status: **Phasen 1–8 umgesetzt und lokal getestet. Phase 
 |---|---|
 | `npm run typecheck` | ✅ fehlerfrei |
 | `npm run lint` | ✅ fehlerfrei |
-| `npm test` (Vitest) | ✅ 24/24 |
+| `npm test` (Vitest) | ✅ 28/28 |
 | `npm run build` | ✅ erfolgreich |
-| `npm run test:e2e` (Playwright, Produktions-Build) | ✅ 38/38 – Seiten, Header, Check → Lead mit Einwilligungsnachweis, Pflicht-Einwilligung, Honeypot, Rate-Limit, Login-Limit pro Konto, Chat-Transparenz, Demo-Termin, Dashboard-Login/Notiz/Status/Wiedervorlage, Content-Freigabe, CSV-Export, Webhook-Signatur, Cron, Barrierefreiheit (axe, WCAG 2.2 AA, 19 Seiten), Passwortänderung/-reset mit Sitzungsabmeldung, Selbstauskunft und Dashboard-Auskunft (Art. 15/20 DSGVO), Widerruf und Löschung, keine Konsolenfehler |
+| `npm run test:e2e` (Playwright, Produktions-Build) | ✅ 40/40 – Seiten, Header, Check → Lead mit Einwilligungsnachweis, Pflicht-Einwilligung, Honeypot, Rate-Limit, Login-Limit pro Konto, Chat-Transparenz, Demo-Termin, Dashboard-Login/Notiz/Status/Wiedervorlage, Content-Freigabe, CSV-Export, Webhook-Signatur, Cron, Barrierefreiheit (axe, WCAG 2.2 AA, 19 Seiten), Passwortänderung/-reset mit Sitzungsabmeldung, Selbstauskunft und Dashboard-Auskunft (Art. 15/20 DSGVO), Widerruf und Löschung, keine Konsolenfehler |
 | Visuelle Kontrolle (Desktop 1366 px, Mobil 390 px) | ✅ |
 | Barrierefreiheit (axe-core, WCAG 2.2 AA, automatisierbarer Teil) | ✅ 0 Verstöße – behoben: Kontrast Sky/Weiß, Warn- und Erfolgsfarbe, Name des Logo-Links, Tastaturzugang zur Vergleichstabelle |
 

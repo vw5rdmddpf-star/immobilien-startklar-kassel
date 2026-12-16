@@ -185,6 +185,20 @@ export const carousels: SocialItem[] = [
   car("eigenkapital", "Deine Sparrate in 3 Schritten berechnen", ["Ziel festlegen", "Zeitraum bestimmen", "Lücke ÷ Monate", "Beispiel: 24.000 € ÷ 48 = 500 €", "Zu hoch? Stellschrauben"], CTA.rechner, "Formel-Optik"),
 ].map((c, i) => ({ ...c, id: `car-${String(i + 1).padStart(2, "0")}` }));
 
+/**
+ * Phase 1 („Wissen“): solange keine Registrierung als Vermittler vorliegt, dürfen Beiträge nur
+ * informieren – kein Beratungs-/Terminangebot, keine Kontaktdaten-Sammlung, kein Link zur Website.
+ * Ersetzt die CTA durch neutrale Aufforderungen (folgen, speichern, kommentieren).
+ */
+const PHASE1_CTA: Record<string, string> = {
+  [CTA.check]: "Speichern und deine eigenen Zahlen durchgehen – folge für Teil 2.",
+  [CTA.rechner]: "Rechne es mit deinen Zahlen nach und speichere dir das Video.",
+  [CTA.termin]: "Welche Frage hast du zur ersten Immobilie? Schreib sie in die Kommentare – die Antwort kommt als Video.",
+};
+export function phaseOneCta(item: SocialItem): string {
+  return PHASE1_CTA[item.cta] ?? item.cta;
+}
+
 export const allSocial: SocialItem[] = [...instagramPosts, ...reels, ...tiktoks, ...carousels];
 
 export const channelLabel: Record<Channel, string> = {

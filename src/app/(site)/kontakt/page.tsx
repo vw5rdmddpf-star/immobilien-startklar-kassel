@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { LeadForm } from "@/components/LeadForm";
 import { Container, PageHero } from "@/components/ui";
 import { operator } from "@/config/site";
+import { WhatsAppContact } from "@/components/WhatsAppContact";
 
 export const metadata: Metadata = {
   title: "Kontakt",
@@ -24,6 +25,7 @@ export default function ContactPage() {
               <p className="mt-2 text-muted">{operator.name}<br />{operator.street}<br />{operator.zipCity}</p>
               <p className="mt-2 text-muted">E-Mail: {operator.email}<br />Telefon: {operator.phone}</p>
             </div>
+            <WhatsAppContact />
             <div className="rounded-2xl bg-white p-6 shadow-card">
               <h2 className="text-lg font-bold">Lieber direkt einen Termin?</h2>
               <a href="/termin" className="mt-2 inline-block font-semibold text-sky-700 underline">Zur Terminbuchung →</a>

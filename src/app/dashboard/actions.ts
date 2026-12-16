@@ -11,6 +11,10 @@ import { audit } from "@/lib/audit";
 import { rateLimit } from "@/lib/rate-limit";
 import { SESSION_COOKIE, SESSION_MAX_AGE, signSession } from "@/lib/session";
 import { allSocial } from "@/content/social";
+import { site } from "@/config/site";
+import { randomToken, sha256 } from "@/lib/crypto";
+import { normalizePhone, waLink } from "@/lib/whatsapp";
+import { MANUAL_PROOF_VERSION, manualProofText, manualSources, type ManualSource } from "@/lib/manual-lead";
 
 const leadStatus = z.enum([
   "NEU",
@@ -211,4 +215,83 @@ export async function resetUserPassword(fd: FormData) {
   });
   await audit(admin.id, "passwort.zurueckgesetzt", "User", uid);
   revalidatePath("/dashboard/benutzer");
+}
+
+// ---------------------------------------------------------------------------
+// Lead manuell anlegen (WhatsApp, Social-Media-Nachricht, Telefon …)
+// ---------------------------------------------------------------------------
+
+export type ManualLeadState =
+  | { ok: true; leadId: string; manageUrl: string; whatsappUrl: string | null }
+  | { ok: false; message: string }
+  | null;
+
+export async function createManualLead(_prev: ManualLeadState, fd: FormData): Promise<ManualLeadState> {
+  const user = await requireUser();
+  const parsed = z
+    .object({
+      firstName: z.string().trim().min(1, "Vorname fehlt.").max(60),
+      phone: z.string().trim().max(40).optional(),
+      email: z.union([z.literal(""), z.email("E-Mail-Adresse ist ungültig.").max(160)]).optional(),
+      source: z.enum(Object.keys(manualSources) as [ManualSource, ...ManualSource[]]),
+      preferredChannel: z.enum(["WHATSAPP", "TELEFON", "EMAIL", "VIDEO"]),
+      preferredTime: z.string().trim().max(60).optional(),
+      region: z.string().trim().max(60).optional(),
+      purchaseTimeframe: z.string().trim().max(60).optional(),
+      message: z.string().trim().max(2000).optional(),
+      contactDate: z.iso.date("Datum der Kontaktaufnahme fehlt."),
+      selfInitiated: z.literal("on", { error: "Bitte bestätigen, dass die Person selbst Kontakt aufgenommen hat." }),
+    })
+    .safeParse(Object.fromEntries(fd));
+  if (!parsed.success) return { ok: false, message: parsed.error.issues[0]?.message ?? "Eingaben prüfen." };
+  const d = parsed.data;
+
+  const phoneNorm = d.phone ? normalizePhone(d.phone) : null;
+  if (d.phone && !phoneNorm) return { ok: false, message: "Telefonnummer ist ungültig." };
+  if (!phoneNorm && !d.email) return { ok: false, message: "Bitte Telefonnummer oder E-Mail-Adresse angeben." };
+  if (d.preferredChannel === "WHATSAPP" && !phoneNorm) return { ok: false, message: "Für WhatsApp wird eine Telefonnummer benötigt." };
+  const contactAt = new Date(`${d.contactDate}T12:00:00`);
+  if (contactAt.getTime() > Date.now() + 86_400_000) return { ok: false, message: "Datum der Kontaktaufnahme liegt in der Zukunft." };
+
+  const manageToken = randomToken();
+  const proof = manualProofText(d.source, contactAt.toLocaleDateString("de-DE"));
+  const lead = await prisma.lead.create({
+    data: {
+      firstName: d.firstName,
+      email: d.email ? d.email.toLowerCase() : null,
+      phone: phoneNorm ? `+${phoneNorm}` : null,
+      preferredChannel: d.preferredChannel,
+      preferredTime: d.preferredTime || "Flexibel",
+      region: d.region || null,
+      purchaseTimeframe: d.purchaseTimeframe || null,
+      message: d.message || null,
+      source: `manuell:${d.source}`,
+      manageTokenHash: sha256(manageToken),
+      assignedToId: user.id,
+      consents: {
+        create: {
+          purpose: "KONTAKTAUFNAHME",
+          state: "ERTEILT",
+          textVersion: MANUAL_PROOF_VERSION,
+          textHash: sha256(proof),
+          grantedAt: contactAt,
+          userAgent: `manuell erfasst von ${user.name}`.slice(0, 160),
+        },
+      },
+      notes: { create: { authorId: user.id, body: `Manuell erfasst. Nachweis: ${proof}` } },
+    },
+  });
+  await audit(user.id, "lead.manuell.angelegt", "Lead", lead.id, { source: d.source });
+  revalidatePath("/dashboard");
+
+  const manageUrl = `${site.url}/widerruf?token=${manageToken}`;
+  const whatsappUrl =
+    phoneNorm && d.preferredChannel === "WHATSAPP"
+      ? waLink(
+          phoneNorm,
+          `Hallo ${d.firstName}, danke für deine Nachricht! Infos zum Datenschutz: ${site.url}/datenschutz – ` +
+            `über diesen persönlichen Link kannst du deine Daten jederzeit einsehen oder löschen: ${manageUrl}`,
+        )
+      : null;
+  return { ok: true, leadId: lead.id, manageUrl, whatsappUrl };
 }

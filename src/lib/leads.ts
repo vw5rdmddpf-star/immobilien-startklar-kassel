@@ -102,10 +102,10 @@ export async function createLead(
   });
 
   const confirm = requestReceivedMail(input.firstName, manageUrl);
-  const mail = await sendMail({ to: lead.email, ...confirm, template: "anfrage.eingang" });
+  const mail = await sendMail({ to: input.email, ...confirm, template: "anfrage.eingang" });
   if (doiToken) {
     const doi = doiMail(input.firstName, `${site.url}/api/consent/confirm?token=${doiToken}`);
-    await sendMail({ to: lead.email, ...doi, template: "newsletter.doi" });
+    await sendMail({ to: input.email, ...doi, template: "newsletter.doi" });
   }
 
   return { leadId: lead.id, manageUrl, mail };

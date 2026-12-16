@@ -68,6 +68,10 @@ Legende: ☐ offen · Verantwortlich: **B** = Betreiber, **R** = Rechtsberatung,
 | ☐ | Keine erfundenen Bewertungen, Personen oder Referenzen (eingehalten) – bei späterer Nutzung echter Kundenstimmen schriftliche Einwilligung | B |
 | ☐ | Bilder/Grafiken: nur eigene oder lizenzierte Werke, Lizenznachweise ablegen | B |
 | ☐ | Social Media: Impressum in allen Profilen verlinken; Werbekennzeichnung bei bezahlten Beiträgen | B |
+| ☐ | **Phase 1 (vor Registrierung):** nur Wissensinhalte – keine Beratungs-/Terminangebote, keine Kontaktdaten per DM sammeln, keine Anzeigen (siehe `docs/social/PROFILE.md`). Prüfen lassen, ob das Profil-Impressum bereits Vermittlerangaben braucht | B, R |
+| ☐ | Instagram/TikTok-Profile: gemeinsame Verantwortlichkeit mit der Plattform (Art. 26 DSGVO) – Datenschutzhinweis für die Profile ergänzen | R |
+| ☐ | **WhatsApp (nach Registrierung):** Adressbuch-Zugriff aus, eigenes Gerät/Nummer, verschlüsselte Backups, Datenschutzerklärung-Abschnitt prüfen (erscheint automatisch bei Aktivierung) – siehe `docs/social/WHATSAPP.md` | B, R |
+| ☐ | Manuell erfasste Leads (WhatsApp/DM/Telefon): Nachweistext in `src/lib/manual-lead.ts` rechtlich prüfen | R |
 | ☐ | Meta-Anzeigen: Special Ad Category „Financial products and services“ beachten (eingeschränktes Alters-/Standort-Targeting) | B |
 | ☐ | Tracking-Pixel (Meta/TikTok) nur mit Einwilligung; derzeit nicht eingebaut | R, T |
 

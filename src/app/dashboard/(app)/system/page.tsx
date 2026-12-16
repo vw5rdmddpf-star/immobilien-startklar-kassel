@@ -1,3 +1,4 @@
+import { whatsappEnabled } from "@/lib/whatsapp";
 import { Suspense } from "react";
 import { prisma } from "@/lib/db";
 import { requireUser } from "@/lib/auth";
@@ -36,6 +37,7 @@ async function System() {
         <Row label="E-Mail-Versand (SMTP)" ok={mailConfigured()} detail="Bestätigungen, Double-Opt-in, interne Benachrichtigungen" />
         <Row label="Interne E-Mail-Benachrichtigung" ok={Boolean(process.env.NOTIFY_EMAIL)} detail="NOTIFY_EMAIL" />
         <Row label="Terminbuchung (Cal.com)" ok={cal} detail="Ohne Links läuft die Terminseite im Demo-Modus (nur Anfragen)" />
+        <Row label="WhatsApp-Kontakt" ok={whatsappEnabled} detail="NEXT_PUBLIC_WHATSAPP_NUMBER – erst nach Registrierung als Vermittler aktivieren; zeigt WhatsApp-Button auf Kontakt- und Terminseite" />
         <Row label="Cal.com-Webhook" ok={Boolean(process.env.CALCOM_WEBHOOK_SECRET)} detail="/api/webhooks/calcom – Signaturprüfung HMAC-SHA256" />
         <Row label="Wartungsjob (Cron)" ok={Boolean(process.env.CRON_SECRET)} detail={`Letzte Ausführung: ${fmtDateTime(lastJob?.createdAt)}`} />
         <Row label="Suchmaschinen-Indexierung" ok={process.env.NEXT_PUBLIC_ALLOW_INDEXING === "true"} detail="Erst nach rechtlicher Freigabe aktivieren (NEXT_PUBLIC_ALLOW_INDEXING=true)" />

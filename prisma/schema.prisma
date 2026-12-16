@@ -30,6 +30,7 @@ enum ContactChannel {
   EMAIL
   TELEFON
   VIDEO
+  WHATSAPP
 }
 
 enum AppointmentType {
@@ -83,7 +84,8 @@ model Lead {
   updatedAt DateTime @updatedAt
 
   firstName        String
-  email            String
+  /// Optional: Leads aus WhatsApp/Telefon haben oft keine E-Mail-Adresse.
+  email            String?
   phone            String?
   preferredChannel ContactChannel
   preferredTime    String

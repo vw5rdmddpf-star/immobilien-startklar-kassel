@@ -54,6 +54,9 @@ async function Leads({ searchParams }: { searchParams: PageProps<"/dashboard">["
           <h1 className="text-2xl font-bold">Leads</h1>
           <p className="text-sm text-muted">{total} gesamt · {dueFollowUps} fällige Wiedervorlage(n)</p>
         </div>
+        <Link href="/dashboard/leads/neu" className="rounded-full bg-sky-600 px-4 py-2 text-sm font-semibold text-white hover:bg-sky-700">
+          + Lead manuell anlegen
+        </Link>
         <form className="flex gap-2" action="/dashboard">
           <label htmlFor="q" className="sr-only">Suche</label>
           <input id="q" name="q" defaultValue={q} placeholder="Name, E-Mail, Region, Quelle" className="w-64 rounded-xl border border-line bg-white px-3 py-2 text-sm" />

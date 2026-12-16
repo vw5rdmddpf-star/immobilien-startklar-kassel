@@ -8,7 +8,7 @@
  */
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { allSocial, channelLabel, editorialCalendar, themes, type SocialItem } from "../src/content/social";
+import { allSocial, channelLabel, editorialCalendar, phaseOneCta, themes, type SocialItem } from "../src/content/social";
 import { campaigns, landingVariants } from "../src/content/campaigns";
 import { articles } from "../src/content/articles";
 
@@ -42,7 +42,7 @@ if (Number.isNaN(start.getTime())) {
 writeFileSync(
   join(outDir, "social-beitraege.csv"),
   toCsv([
-    ["ID", "Kanal", "Thema", "Hook", "Inhalt", "Slides", "CTA", "Bildidee", "Hashtags", "Status"],
+    ["ID", "Kanal", "Thema", "Hook", "Inhalt", "Slides", "CTA (nach Registrierung)", "CTA Phase 1 (nur Wissen)", "Bildidee", "Hashtags", "Status"],
     ...allSocial.map((i) => [
       i.id,
       channelLabel[i.channel],
@@ -51,6 +51,7 @@ writeFileSync(
       i.content,
       (i.slides ?? []).join(" | "),
       i.cta,
+      phaseOneCta(i),
       i.imageIdea,
       i.hashtags.join(" "),
       "ENTWURF – Freigabe erforderlich",
@@ -67,7 +68,7 @@ for (const [ch, items] of byChannel) {
   for (const i of items) {
     md += `### ${i.id} · ${themes[i.theme].label}\n\n**Hook:** ${i.hook}\n\n${i.content}\n\n`;
     if (i.slides?.length) md += i.slides.map((s, n) => `${n + 1}. ${s}`).join("\n") + "\n\n";
-    md += `**CTA:** ${i.cta}\n\n**Bildidee:** ${i.imageIdea}\n\n**Hashtags:** ${i.hashtags.join(" ")}\n\n---\n\n`;
+    md += `**CTA Phase 1 (nur Wissen, sofort nutzbar):** ${phaseOneCta(i)}\n\n**CTA nach Registrierung:** ${i.cta}\n\n**Bildidee:** ${i.imageIdea}\n\n**Hashtags:** ${i.hashtags.join(" ")}\n\n---\n\n`;
   }
 }
 writeFileSync(join(outDir, "social-beitraege.md"), md);

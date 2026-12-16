@@ -10,7 +10,9 @@
 
 Sondern mit einem Plan: Einnahmen, Ausgaben, Eigenkapital, Zeitrahmen. Wer seine Zahlen kennt, entscheidet entspannter.
 
-**CTA:** Mach den kostenlosen Startklar-Check – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen – folge für Teil 2.
+
+**CTA nach Registrierung:** Mach den kostenlosen Startklar-Check – Link in der Bio.
 
 **Bildidee:** Schlüssel auf einem Notizbuch mit handschriftlichem Plan, helles Licht, Navy/Sky-Akzente
 
@@ -24,7 +26,9 @@ Sondern mit einem Plan: Einnahmen, Ausgaben, Eigenkapital, Zeitrahmen. Wer seine
 
 1) Wie lange will ich bleiben? 2) Was kann ich monatlich stemmen – mit Puffer? 3) Wie viel Eigenkapital habe ich wirklich?
 
-**CTA:** Speichern & mit jemandem teilen, der auch davon träumt.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern & mit jemandem teilen, der auch davon träumt.
+
+**CTA nach Registrierung:** Speichern & mit jemandem teilen, der auch davon träumt.
 
 **Bildidee:** Grafik mit drei nummerierten Kärtchen auf Hellgrau
 
@@ -38,7 +42,9 @@ Sondern mit einem Plan: Einnahmen, Ausgaben, Eigenkapital, Zeitrahmen. Wer seine
 
 In 5 Jahren sind das 18.000 € – ohne Zinsen. Mit 5.000 € Start schon 23.000 €. (Unverbindliches Rechenbeispiel)
 
-**CTA:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Rechne es mit deinen Zahlen nach und speichere dir das Video.
+
+**CTA nach Registrierung:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
 
 **Bildidee:** Balkendiagramm wachsender Sparbetrag in Markenfarben
 
@@ -52,7 +58,9 @@ In 5 Jahren sind das 18.000 € – ohne Zinsen. Mit 5.000 € Start schon 23.00
 
 Dauerauftrag am Tag nach dem Gehaltseingang – was nicht auf dem Girokonto liegt, wird nicht nebenbei ausgegeben.
 
-**CTA:** Folge für mehr Klartext zur ersten Immobilie.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Folge für mehr Klartext zur ersten Immobilie.
+
+**CTA nach Registrierung:** Folge für mehr Klartext zur ersten Immobilie.
 
 **Bildidee:** Kalender mit markiertem Gehaltstag, Smartphone mit Banking-App (ohne echte Daten)
 
@@ -66,7 +74,9 @@ Dauerauftrag am Tag nach dem Gehaltseingang – was nicht auf dem Girokonto lieg
 
 Reparatur, Jobwechsel, kaputte Waschmaschine: Dafür brauchst du eine separate Reserve. Dein Eigenkapital bleibt fürs Ziel.
 
-**CTA:** Speichern & mit jemandem teilen, der auch davon träumt.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern & mit jemandem teilen, der auch davon träumt.
+
+**CTA nach Registrierung:** Speichern & mit jemandem teilen, der auch davon träumt.
 
 **Bildidee:** Zwei Sparschweine/Gläser, beschriftet „Notgroschen“ und „Eigenheim“
 
@@ -80,7 +90,9 @@ Reparatur, Jobwechsel, kaputte Waschmaschine: Dafür brauchst du eine separate R
 
 So lange ist dein Zinssatz fest. Danach wird die Restschuld neu finanziert. Länger = mehr Planungssicherheit, oft etwas höherer Zins.
 
-**CTA:** Folge für mehr Klartext zur ersten Immobilie.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Folge für mehr Klartext zur ersten Immobilie.
+
+**CTA nach Registrierung:** Folge für mehr Klartext zur ersten Immobilie.
 
 **Bildidee:** Zeitstrahl-Grafik mit Schloss-Symbol für die Zinsbindung
 
@@ -94,7 +106,9 @@ So lange ist dein Zinssatz fest. Danach wird die Restschuld neu finanziert. Län
 
 Zum Vergleichen von Angeboten ist der effektive Jahreszins aussagekräftiger, weil er bestimmte Kosten enthält.
 
-**CTA:** Speichern & mit jemandem teilen, der auch davon träumt.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern & mit jemandem teilen, der auch davon träumt.
+
+**CTA nach Registrierung:** Speichern & mit jemandem teilen, der auch davon träumt.
 
 **Bildidee:** Zwei Prozentzeichen im Vergleich, Waage-Icon
 
@@ -108,7 +122,9 @@ Zum Vergleichen von Angeboten ist der effektive Jahreszins aussagekräftiger, we
 
 Der Teil deiner Rate, mit dem du den Kredit zurückzahlst. Höhere Tilgung = schneller schuldenfrei, aber höhere Rate.
 
-**CTA:** Folge für mehr Klartext zur ersten Immobilie.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Folge für mehr Klartext zur ersten Immobilie.
+
+**CTA nach Registrierung:** Folge für mehr Klartext zur ersten Immobilie.
 
 **Bildidee:** Treppe, die zu einem Haus-Icon führt
 
@@ -122,7 +138,9 @@ Der Teil deiner Rate, mit dem du den Kredit zurückzahlst. Höhere Tilgung = sch
 
 Nicht pauschal. Eigentum bringt Kosten mit sich: Instandhaltung, Nebenkosten, Zinsen. Entscheidend sind deine Pläne und deine Zahlen.
 
-**CTA:** Mach den kostenlosen Startklar-Check – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen – folge für Teil 2.
+
+**CTA nach Registrierung:** Mach den kostenlosen Startklar-Check – Link in der Bio.
 
 **Bildidee:** Split-Screen: Mietwohnung vs. Eigenheim, neutral
 
@@ -136,7 +154,9 @@ Nicht pauschal. Eigentum bringt Kosten mit sich: Instandhaltung, Nebenkosten, Zi
 
 Für viele ist es lebensphasenbedingt die richtige Wahl. Wichtig ist, dass du bewusst entscheidest und parallel Vermögen aufbaust.
 
-**CTA:** Folge für mehr Klartext zur ersten Immobilie.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Folge für mehr Klartext zur ersten Immobilie.
+
+**CTA nach Registrierung:** Folge für mehr Klartext zur ersten Immobilie.
 
 **Bildidee:** Junge Person auf Balkon mit Kaffee, Stadtblick (lizenziertes Stockfoto)
 
@@ -150,7 +170,9 @@ Für viele ist es lebensphasenbedingt die richtige Wahl. Wichtig ist, dass du be
 
 Bei 300.000 € Kaufpreis sind das 18.000 € – zusätzlich zum Kaufpreis. Plus Notar, Grundbuch, ggf. Makler.
 
-**CTA:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Rechne es mit deinen Zahlen nach und speichere dir das Video.
+
+**CTA nach Registrierung:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
 
 **Bildidee:** Große „6 %“-Typo auf Navy, Hessen-Umriss dezent
 
@@ -164,7 +186,9 @@ Bei 300.000 € Kaufpreis sind das 18.000 € – zusätzlich zum Kaufpreis. Plu
 
 In Hessen können je nach Makler rund 8–11 % des Kaufpreises zusammenkommen (Modellrechnung). Diese Kosten sollten idealerweise aus Eigenkapital kommen.
 
-**CTA:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Rechne es mit deinen Zahlen nach und speichere dir das Video.
+
+**CTA nach Registrierung:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
 
 **Bildidee:** Kassenzettel-Optik mit den Posten Grunderwerbsteuer, Notar, Grundbuch, Makler
 
@@ -178,7 +202,9 @@ In Hessen können je nach Makler rund 8–11 % des Kaufpreises zusammenkommen (M
 
 Beim Kauf von Wohnungen/Einfamilienhäusern durch Verbraucher gilt seit Ende 2020 meist die Halbteilung. Höhe verhandelbar – Exposé prüfen.
 
-**CTA:** Speichern & mit jemandem teilen, der auch davon träumt.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern & mit jemandem teilen, der auch davon träumt.
+
+**CTA nach Registrierung:** Speichern & mit jemandem teilen, der auch davon träumt.
 
 **Bildidee:** Zwei Hände, die einen Kuchen teilen (Illustration)
 
@@ -192,7 +218,9 @@ Beim Kauf von Wohnungen/Einfamilienhäusern durch Verbraucher gilt seit Ende 202
 
 Bevor du nach Preisen schaust: Arbeitsweg, Anbindung, Infrastruktur und Wohnform klären. Die Lage kannst du später nicht ändern.
 
-**CTA:** Mach den kostenlosen Startklar-Check – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen – folge für Teil 2.
+
+**CTA nach Registrierung:** Mach den kostenlosen Startklar-Check – Link in der Bio.
 
 **Bildidee:** Illustrierte Karte der Region mit Ortsnamen (ohne Preise)
 
@@ -206,7 +234,9 @@ Bevor du nach Preisen schaust: Arbeitsweg, Anbindung, Infrastruktur und Wohnform
 
 Z. B. Grundstücksmarktbericht des Gutachterausschusses und Bodenrichtwerte. Angebotspreise auf Portalen sind keine Kaufpreise.
 
-**CTA:** Speichern & mit jemandem teilen, der auch davon träumt.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern & mit jemandem teilen, der auch davon träumt.
+
+**CTA nach Registrierung:** Speichern & mit jemandem teilen, der auch davon träumt.
 
 **Bildidee:** Lupe über einem Dokument „Marktbericht“
 
@@ -220,7 +250,9 @@ Z. B. Grundstücksmarktbericht des Gutachterausschusses und Bodenrichtwerte. Ang
 
 Wir helfen jungen Menschen aus Kassel und Umgebung, sich finanziell vorzubereiten – Schritt für Schritt, ohne Druck.
 
-**CTA:** Lass uns deinen Plan gemeinsam anschauen – unverbindlich, Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Welche Frage hast du zur ersten Immobilie? Schreib sie in die Kommentare – die Antwort kommt als Video.
+
+**CTA nach Registrierung:** Lass uns deinen Plan gemeinsam anschauen – unverbindlich, Link in der Bio.
 
 **Bildidee:** Herkules-Silhouette/Bergpark-Skyline als Linienillustration
 
@@ -234,7 +266,9 @@ Wir helfen jungen Menschen aus Kassel und Umgebung, sich finanziell vorzubereite
 
 Einnahmen – Fixkosten – Kredite – Sparrate = dein Puffer. Diese Zahl ist die Basis jeder Finanzplanung.
 
-**CTA:** Mach den kostenlosen Startklar-Check – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen – folge für Teil 2.
+
+**CTA nach Registrierung:** Mach den kostenlosen Startklar-Check – Link in der Bio.
 
 **Bildidee:** Laptop mit einfacher Tabelle in Markenfarben
 
@@ -248,7 +282,9 @@ Einnahmen – Fixkosten – Kredite – Sparrate = dein Puffer. Diese Zahl ist d
 
 Gehaltsnachweise, Kontoauszüge, Eigenkapitalnachweis, Übersicht bestehender Kredite. Früh sammeln spart Stress.
 
-**CTA:** Speichern & mit jemandem teilen, der auch davon träumt.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern & mit jemandem teilen, der auch davon träumt.
+
+**CTA nach Registrierung:** Speichern & mit jemandem teilen, der auch davon träumt.
 
 **Bildidee:** Ordner mit Register-Tabs
 
@@ -262,7 +298,9 @@ Gehaltsnachweise, Kontoauszüge, Eigenkapitalnachweis, Übersicht bestehender Kr
 
 Viele Banken bewerten ein Arbeitsverhältnis nach der Probezeit als gefestigter. Nutz die Zeit zum Sparen und Planen.
 
-**CTA:** Folge für mehr Klartext zur ersten Immobilie.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Folge für mehr Klartext zur ersten Immobilie.
+
+**CTA nach Registrierung:** Folge für mehr Klartext zur ersten Immobilie.
 
 **Bildidee:** Sanduhr neben Sparglas
 
@@ -276,7 +314,9 @@ Viele Banken bewerten ein Arbeitsverhältnis nach der Probezeit als gefestigter.
 
 Wer jeden Euro in den Kauf steckt, hat bei der ersten Reparatur ein Problem. Reserve behalten!
 
-**CTA:** Speichern & mit jemandem teilen, der auch davon träumt.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern & mit jemandem teilen, der auch davon träumt.
+
+**CTA nach Registrierung:** Speichern & mit jemandem teilen, der auch davon träumt.
 
 **Bildidee:** Leere Geldbörse neben Werkzeugkasten
 
@@ -290,7 +330,9 @@ Wer jeden Euro in den Kauf steckt, hat bei der ersten Reparatur ein Problem. Res
 
 Sondertilgungen, Flexibilität und Gesamtkosten sind genauso wichtig.
 
-**CTA:** Folge für mehr Klartext zur ersten Immobilie.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Folge für mehr Klartext zur ersten Immobilie.
+
+**CTA nach Registrierung:** Folge für mehr Klartext zur ersten Immobilie.
 
 **Bildidee:** Lupe auf Kleingedrucktem
 
@@ -304,7 +346,9 @@ Sondertilgungen, Flexibilität und Gesamtkosten sind genauso wichtig.
 
 Dach, Heizung, Fenster – als Eigentümer:in zahlst du selbst. Rücklagen einplanen!
 
-**CTA:** Speichern & mit jemandem teilen, der auch davon träumt.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern & mit jemandem teilen, der auch davon träumt.
+
+**CTA nach Registrierung:** Speichern & mit jemandem teilen, der auch davon träumt.
 
 **Bildidee:** Haus-Icon mit Werkzeug
 
@@ -318,7 +362,9 @@ Dach, Heizung, Fenster – als Eigentümer:in zahlst du selbst. Rücklagen einpl
 
 Einkommen, Schulden, Eigenkapital, Ziele: Ehrlich besprechen, bevor ihr gemeinsam kauft.
 
-**CTA:** Mach den kostenlosen Startklar-Check – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen – folge für Teil 2.
+
+**CTA nach Registrierung:** Mach den kostenlosen Startklar-Check – Link in der Bio.
 
 **Bildidee:** Paar am Küchentisch mit Notizen (Stockfoto, lizenziert)
 
@@ -332,7 +378,9 @@ Einkommen, Schulden, Eigenkapital, Ziele: Ehrlich besprechen, bevor ihr gemeinsa
 
 Startklar heißt: Du weißt, wo du stehst, was dir fehlt und was dein nächster Schritt ist.
 
-**CTA:** Mach den kostenlosen Startklar-Check – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen – folge für Teil 2.
+
+**CTA nach Registrierung:** Mach den kostenlosen Startklar-Check – Link in der Bio.
 
 **Bildidee:** Startlinie auf Laufbahn, Typo „Startklar?“
 
@@ -346,7 +394,9 @@ Startklar heißt: Du weißt, wo du stehst, was dir fehlt und was dein nächster 
 
 So wächst dein Eigenkapital, ohne dass du dich einschränken musst.
 
-**CTA:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Rechne es mit deinen Zahlen nach und speichere dir das Video.
+
+**CTA nach Registrierung:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
 
 **Bildidee:** Pfeil nach oben, halb blau/halb grün
 
@@ -360,7 +410,9 @@ So wächst dein Eigenkapital, ohne dass du dich einschränken musst.
 
 Sie prüft u. a., ob die Rate zu Einkommen und Ausgaben passt. Jede Bank hat eigene Kriterien.
 
-**CTA:** Lass uns deinen Plan gemeinsam anschauen – unverbindlich, Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Welche Frage hast du zur ersten Immobilie? Schreib sie in die Kommentare – die Antwort kommt als Video.
+
+**CTA nach Registrierung:** Lass uns deinen Plan gemeinsam anschauen – unverbindlich, Link in der Bio.
 
 **Bildidee:** Taschenrechner und Haus-Modell
 
@@ -374,7 +426,9 @@ Sie prüft u. a., ob die Rate zu Einkommen und Ausgaben passt. Jede Bank hat eig
 
 Je länger du in einer Immobilie wohnst, desto besser verteilen sich die einmaligen Kaufnebenkosten.
 
-**CTA:** Folge für mehr Klartext zur ersten Immobilie.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Folge für mehr Klartext zur ersten Immobilie.
+
+**CTA nach Registrierung:** Folge für mehr Klartext zur ersten Immobilie.
 
 **Bildidee:** Kalender mit 10 markierten Jahren
 
@@ -388,7 +442,9 @@ Je länger du in einer Immobilie wohnst, desto besser verteilen sich die einmali
 
 Einmal im Jahr eine Datenkopie anfordern (Art. 15 DSGVO) und prüfen, ob alles stimmt.
 
-**CTA:** Speichern & mit jemandem teilen, der auch davon träumt.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern & mit jemandem teilen, der auch davon träumt.
+
+**CTA nach Registrierung:** Speichern & mit jemandem teilen, der auch davon träumt.
 
 **Bildidee:** Dokument mit Häkchen
 
@@ -402,7 +458,9 @@ Einmal im Jahr eine Datenkopie anfordern (Art. 15 DSGVO) und prüfen, ob alles s
 
 Wer erst plant, wenn das Traumobjekt da ist, steht unter Zeitdruck. Heute starten!
 
-**CTA:** Mach den kostenlosen Startklar-Check – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen – folge für Teil 2.
+
+**CTA nach Registrierung:** Mach den kostenlosen Startklar-Check – Link in der Bio.
 
 **Bildidee:** Wecker mit Haus-Icon
 
@@ -416,7 +474,9 @@ Wer erst plant, wenn das Traumobjekt da ist, steht unter Zeitdruck. Heute starte
 
 Immobilien-Startklar Kassel: Check, Rechner und Wissen – kostenlos und unverbindlich.
 
-**CTA:** Mach den kostenlosen Startklar-Check – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen – folge für Teil 2.
+
+**CTA nach Registrierung:** Mach den kostenlosen Startklar-Check – Link in der Bio.
 
 **Bildidee:** Brand-Visual: Logo auf Navy mit Sky-Akzent
 
@@ -432,7 +492,9 @@ Immobilien-Startklar Kassel: Check, Rechner und Wissen – kostenlos und unverbi
 
 Schnitt-Sequenz: 1) Haushaltsplan 2) Eigenkapital checken 3) Nebenkosten rechnen 4) Gespräch. Text-Overlays pro Schritt.
 
-**CTA:** Mach den kostenlosen Startklar-Check – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen – folge für Teil 2.
+
+**CTA nach Registrierung:** Mach den kostenlosen Startklar-Check – Link in der Bio.
 
 **Bildidee:** Selfie-Kamera, schnelle Schnitte, Notizbuch & Laptop
 
@@ -446,7 +508,9 @@ Schnitt-Sequenz: 1) Haushaltsplan 2) Eigenkapital checken 3) Nebenkosten rechnen
 
 Zahlen-Reveal: 100 € → 6.000 €, 200 € → 12.000 €, 300 € → 18.000 €, 500 € → 30.000 € (ohne Zinsen, Beispiel).
 
-**CTA:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Rechne es mit deinen Zahlen nach und speichere dir das Video.
+
+**CTA nach Registrierung:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
 
 **Bildidee:** Hand schiebt Münzstapel, Zahlen poppen auf
 
@@ -460,7 +524,9 @@ Zahlen-Reveal: 100 € → 6.000 €, 200 € → 12.000 €, 300 € → 18.000
 
 Overlay-Rechnung: + 18.000 € Grunderwerbsteuer, + ca. 6.000 € Notar/Grundbuch, ggf. + Makler. (Modellrechnung, Hessen)
 
-**CTA:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Rechne es mit deinen Zahlen nach und speichere dir das Video.
+
+**CTA nach Registrierung:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
 
 **Bildidee:** Kassenbon-Animation, der immer länger wird
 
@@ -474,7 +540,9 @@ Overlay-Rechnung: + 18.000 € Grunderwerbsteuer, + ca. 6.000 € Notar/Grundbuc
 
 Pro/Contra im Ping-Pong-Format: Flexibilität vs. Gestaltungsfreiheit, Vermieter zahlt Reparaturen vs. eigene Rücklagen.
 
-**CTA:** Folge für mehr Klartext zur ersten Immobilie.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Folge für mehr Klartext zur ersten Immobilie.
+
+**CTA nach Registrierung:** Folge für mehr Klartext zur ersten Immobilie.
 
 **Bildidee:** Zwei Personen, die sich Argumente zuwerfen
 
@@ -488,7 +556,9 @@ Pro/Contra im Ping-Pong-Format: Flexibilität vs. Gestaltungsfreiheit, Vermieter
 
 Der Schirm schützt dich, solange er aufgespannt ist (Zinsbindung). Danach: neues Wetter, neuer Schirm (Anschlussfinanzierung).
 
-**CTA:** Folge für mehr Klartext zur ersten Immobilie.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Folge für mehr Klartext zur ersten Immobilie.
+
+**CTA nach Registrierung:** Folge für mehr Klartext zur ersten Immobilie.
 
 **Bildidee:** Regenschirm-Metapher, Wassertropfen-Animation
 
@@ -502,7 +572,9 @@ Der Schirm schützt dich, solange er aufgespannt ist (Zinsbindung). Danach: neue
 
 1) Nebenkosten unterschätzt 2) Kein Puffer 3) Nur auf den Zins geachtet. Je 5 Sekunden.
 
-**CTA:** Speichern & mit jemandem teilen, der auch davon träumt.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern & mit jemandem teilen, der auch davon träumt.
+
+**CTA nach Registrierung:** Speichern & mit jemandem teilen, der auch davon träumt.
 
 **Bildidee:** Talking Head, Finger-Countdown
 
@@ -516,7 +588,9 @@ Der Schirm schützt dich, solange er aufgespannt ist (Zinsbindung). Danach: neue
 
 Screen-Recording einer einfachen Tabelle mit Beispieldaten (keine echten Kundendaten).
 
-**CTA:** Mach den kostenlosen Startklar-Check – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen – folge für Teil 2.
+
+**CTA nach Registrierung:** Mach den kostenlosen Startklar-Check – Link in der Bio.
 
 **Bildidee:** Laptop-Screen, Cursor-Highlights
 
@@ -530,7 +604,9 @@ Screen-Recording einer einfachen Tabelle mit Beispieldaten (keine echten Kundend
 
 Drohnen-/Stockaufnahmen der Region + Kriterien: Arbeitsweg, Anbindung, Infrastruktur. Keine Preisangaben.
 
-**CTA:** Mach den kostenlosen Startklar-Check – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen – folge für Teil 2.
+
+**CTA nach Registrierung:** Mach den kostenlosen Startklar-Check – Link in der Bio.
 
 **Bildidee:** Lizenzierte Luftaufnahmen Region Kassel
 
@@ -544,7 +620,9 @@ Drohnen-/Stockaufnahmen der Region + Kriterien: Arbeitsweg, Anbindung, Infrastru
 
 Zwei Gläser füllen sich parallel. Text: Reserve zuerst, dann Ziel.
 
-**CTA:** Speichern & mit jemandem teilen, der auch davon träumt.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern & mit jemandem teilen, der auch davon träumt.
+
+**CTA nach Registrierung:** Speichern & mit jemandem teilen, der auch davon träumt.
 
 **Bildidee:** Zwei Einmachgläser, Münzen fallen hinein
 
@@ -558,7 +636,9 @@ Zwei Gläser füllen sich parallel. Text: Reserve zuerst, dann Ziel.
 
 Nicht: sofort kaufen. Sondern: Zahlen kennen, Lücken kennen, nächsten Schritt kennen.
 
-**CTA:** Mach den kostenlosen Startklar-Check – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen – folge für Teil 2.
+
+**CTA nach Registrierung:** Mach den kostenlosen Startklar-Check – Link in der Bio.
 
 **Bildidee:** Läuferin in Startposition, Text-Overlay
 
@@ -572,7 +652,9 @@ Nicht: sofort kaufen. Sondern: Zahlen kennen, Lücken kennen, nächsten Schritt 
 
 Drei Kaufpreise, drei Beträge: 200.000 € → 12.000 €, 300.000 € → 18.000 €, 400.000 € → 24.000 €.
 
-**CTA:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Rechne es mit deinen Zahlen nach und speichere dir das Video.
+
+**CTA nach Registrierung:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
 
 **Bildidee:** Große Zahlen-Typo, Swipe-Übergänge
 
@@ -586,7 +668,9 @@ Drei Kaufpreise, drei Beträge: 200.000 € → 12.000 €, 300.000 € → 18.0
 
 Qualitativ erklärt: höhere Rate, aber schneller schuldenfrei und weniger Zinsen insgesamt. Keine Zinsprognose.
 
-**CTA:** Lass uns deinen Plan gemeinsam anschauen – unverbindlich, Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Welche Frage hast du zur ersten Immobilie? Schreib sie in die Kommentare – die Antwort kommt als Video.
+
+**CTA nach Registrierung:** Lass uns deinen Plan gemeinsam anschauen – unverbindlich, Link in der Bio.
 
 **Bildidee:** Zwei Treppen unterschiedlicher Steilheit
 
@@ -600,7 +684,9 @@ Qualitativ erklärt: höhere Rate, aber schneller schuldenfrei und weniger Zinse
 
 „Wo sehe ich mich in 10 Jahren?“ – Lebensplanung vor Finanzplanung.
 
-**CTA:** Folge für mehr Klartext zur ersten Immobilie.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Folge für mehr Klartext zur ersten Immobilie.
+
+**CTA nach Registrierung:** Folge für mehr Klartext zur ersten Immobilie.
 
 **Bildidee:** Ruhige Aufnahme, Person schaut aus dem Fenster
 
@@ -614,7 +700,9 @@ Qualitativ erklärt: höhere Rate, aber schneller schuldenfrei und weniger Zinse
 
 Warum eine knappe Kalkulation riskant ist – und wie ein Puffer hilft.
 
-**CTA:** Mach den kostenlosen Startklar-Check – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen – folge für Teil 2.
+
+**CTA nach Registrierung:** Mach den kostenlosen Startklar-Check – Link in der Bio.
 
 **Bildidee:** Dramatischer Zoom, dann Auflösung mit Lösung
 
@@ -628,7 +716,9 @@ Warum eine knappe Kalkulation riskant ist – und wie ein Puffer hilft.
 
 Schnelle Auflistung mit Ordner-Icons.
 
-**CTA:** Speichern & mit jemandem teilen, der auch davon träumt.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern & mit jemandem teilen, der auch davon träumt.
+
+**CTA nach Registrierung:** Speichern & mit jemandem teilen, der auch davon träumt.
 
 **Bildidee:** Flatlay mit Ordnern und Post-its
 
@@ -642,7 +732,9 @@ Schnelle Auflistung mit Ordner-Icons.
 
 Beispiel-Liste von Abos, Summe pro Jahr, Hinweis: Sparpotenzial ins Eigenkapital.
 
-**CTA:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Rechne es mit deinen Zahlen nach und speichere dir das Video.
+
+**CTA nach Registrierung:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
 
 **Bildidee:** Handy-Screen mit Abo-Liste (fiktiv)
 
@@ -656,7 +748,9 @@ Beispiel-Liste von Abos, Summe pro Jahr, Hinweis: Sparpotenzial ins Eigenkapital
 
 Einkommen, Schulden, Eigentumsanteile, Familienplanung, Wunschort.
 
-**CTA:** Mach den kostenlosen Startklar-Check – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen – folge für Teil 2.
+
+**CTA nach Registrierung:** Mach den kostenlosen Startklar-Check – Link in der Bio.
 
 **Bildidee:** Paar beantwortet Fragen abwechselnd
 
@@ -670,7 +764,9 @@ Einkommen, Schulden, Eigentumsanteile, Familienplanung, Wunschort.
 
 Wo es verlässliche Marktinfos gibt – statt Bauchgefühl und Portalpreisen.
 
-**CTA:** Speichern & mit jemandem teilen, der auch davon träumt.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern & mit jemandem teilen, der auch davon träumt.
+
+**CTA nach Registrierung:** Speichern & mit jemandem teilen, der auch davon träumt.
 
 **Bildidee:** Dokument-Close-up, Text-Overlay
 
@@ -684,7 +780,9 @@ Wo es verlässliche Marktinfos gibt – statt Bauchgefühl und Portalpreisen.
 
 Warum er zum Vergleichen besser geeignet ist.
 
-**CTA:** Folge für mehr Klartext zur ersten Immobilie.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Folge für mehr Klartext zur ersten Immobilie.
+
+**CTA nach Registrierung:** Folge für mehr Klartext zur ersten Immobilie.
 
 **Bildidee:** Whiteboard-Skizze
 
@@ -698,7 +796,9 @@ Warum er zum Vergleichen besser geeignet ist.
 
 Was Vermieter bisher für dich bezahlt haben – und jetzt du.
 
-**CTA:** Speichern & mit jemandem teilen, der auch davon träumt.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern & mit jemandem teilen, der auch davon träumt.
+
+**CTA nach Registrierung:** Speichern & mit jemandem teilen, der auch davon träumt.
 
 **Bildidee:** Heizung, Dach, Fenster im Schnelldurchlauf
 
@@ -712,7 +812,9 @@ Was Vermieter bisher für dich bezahlt haben – und jetzt du.
 
 Vergleich mit/ohne Makler im Rechner zeigen (Modellannahmen).
 
-**CTA:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Rechne es mit deinen Zahlen nach und speichere dir das Video.
+
+**CTA nach Registrierung:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
 
 **Bildidee:** Screen-Recording des Rechners
 
@@ -726,7 +828,9 @@ Vergleich mit/ohne Makler im Rechner zeigen (Modellannahmen).
 
 Warum der Zeitpunkt für viele Banken wichtig ist und wie du die Zeit davor nutzt.
 
-**CTA:** Lass uns deinen Plan gemeinsam anschauen – unverbindlich, Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Welche Frage hast du zur ersten Immobilie? Schreib sie in die Kommentare – die Antwort kommt als Video.
+
+**CTA nach Registrierung:** Lass uns deinen Plan gemeinsam anschauen – unverbindlich, Link in der Bio.
 
 **Bildidee:** Konfetti, dann ruhiger Erklärteil
 
@@ -740,7 +844,9 @@ Warum der Zeitpunkt für viele Banken wichtig ist und wie du die Zeit davor nutz
 
 Hälfte genießen, Hälfte sparen – einfache Faustregel.
 
-**CTA:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Rechne es mit deinen Zahlen nach und speichere dir das Video.
+
+**CTA nach Registrierung:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
 
 **Bildidee:** Geteilter Bildschirm: Kaffee / Sparglas
 
@@ -754,7 +860,9 @@ Hälfte genießen, Hälfte sparen – einfache Faustregel.
 
 Warum ein ehrlicher Vergleich mehr als Miete vs. Rate braucht.
 
-**CTA:** Mach den kostenlosen Startklar-Check – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen – folge für Teil 2.
+
+**CTA nach Registrierung:** Mach den kostenlosen Startklar-Check – Link in der Bio.
 
 **Bildidee:** Mythos/Fakt-Stempel
 
@@ -768,7 +876,9 @@ Warum ein ehrlicher Vergleich mehr als Miete vs. Rate braucht.
 
 Ablauf eines unverbindlichen Gesprächs (ohne echte Kund:innen, gestellte Szene).
 
-**CTA:** Lass uns deinen Plan gemeinsam anschauen – unverbindlich, Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Welche Frage hast du zur ersten Immobilie? Schreib sie in die Kommentare – die Antwort kommt als Video.
+
+**CTA nach Registrierung:** Lass uns deinen Plan gemeinsam anschauen – unverbindlich, Link in der Bio.
 
 **Bildidee:** Gestellte Szene im Büro/Video-Call, klar als Inszenierung gekennzeichnet
 
@@ -782,7 +892,9 @@ Ablauf eines unverbindlichen Gesprächs (ohne echte Kund:innen, gestellte Szene)
 
 Kriterien-Check: urban vs. ruhig, Wohnung vs. Haus. Keine Preise.
 
-**CTA:** Mach den kostenlosen Startklar-Check – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen – folge für Teil 2.
+
+**CTA nach Registrierung:** Mach den kostenlosen Startklar-Check – Link in der Bio.
 
 **Bildidee:** Split-Screen Stadt/Umland
 
@@ -796,7 +908,9 @@ Kriterien-Check: urban vs. ruhig, Wohnung vs. Haus. Keine Preise.
 
 Warum unkoordinierte Anfragen nicht immer klug sind – und was stattdessen hilft.
 
-**CTA:** Lass uns deinen Plan gemeinsam anschauen – unverbindlich, Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Welche Frage hast du zur ersten Immobilie? Schreib sie in die Kommentare – die Antwort kommt als Video.
+
+**CTA nach Registrierung:** Lass uns deinen Plan gemeinsam anschauen – unverbindlich, Link in der Bio.
 
 **Bildidee:** Telefon klingelt, Chaos, dann Ordnung
 
@@ -810,7 +924,9 @@ Warum unkoordinierte Anfragen nicht immer klug sind – und was stattdessen hilf
 
 Die Sicherheit für die Bank im Grundbuch – einfach erklärt.
 
-**CTA:** Folge für mehr Klartext zur ersten Immobilie.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Folge für mehr Klartext zur ersten Immobilie.
+
+**CTA nach Registrierung:** Folge für mehr Klartext zur ersten Immobilie.
 
 **Bildidee:** Grundbuch-Optik, Stempel-Animation
 
@@ -824,7 +940,9 @@ Die Sicherheit für die Bank im Grundbuch – einfach erklärt.
 
 Screen-Recording des Checks mit Beispielwerten.
 
-**CTA:** Mach den kostenlosen Startklar-Check – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen – folge für Teil 2.
+
+**CTA nach Registrierung:** Mach den kostenlosen Startklar-Check – Link in der Bio.
 
 **Bildidee:** Smartphone-Screen, Finger tippt
 
@@ -838,7 +956,9 @@ Screen-Recording des Checks mit Beispielwerten.
 
 In 5 Jahren 3.000 €, in 10 Jahren 6.000 € (ohne Zinsen).
 
-**CTA:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Rechne es mit deinen Zahlen nach und speichere dir das Video.
+
+**CTA nach Registrierung:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
 
 **Bildidee:** Münzen-Zeitraffer
 
@@ -854,7 +974,9 @@ In 5 Jahren 3.000 €, in 10 Jahren 6.000 € (ohne Zinsen).
 
 Antwort im Duett-Stil: Schritt 1 Zahlen, Schritt 2 Eigenkapital, Schritt 3 Gespräch.
 
-**CTA:** Mach den kostenlosen Startklar-Check – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen – folge für Teil 2.
+
+**CTA nach Registrierung:** Mach den kostenlosen Startklar-Check – Link in der Bio.
 
 **Bildidee:** Green-Screen mit Frage im Hintergrund
 
@@ -868,7 +990,9 @@ Antwort im Duett-Stil: Schritt 1 Zahlen, Schritt 2 Eigenkapital, Schritt 3 Gespr
 
 Woche 1: 5 €, Woche 52: 260 € – erklärt, mit Summe (6.890 €).
 
-**CTA:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Rechne es mit deinen Zahlen nach und speichere dir das Video.
+
+**CTA nach Registrierung:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
 
 **Bildidee:** Tabelle zum Abhaken, Stift
 
@@ -882,7 +1006,9 @@ Woche 1: 5 €, Woche 52: 260 € – erklärt, mit Summe (6.890 €).
 
 Grunderwerbsteuer, Notar, Grundbuch, Makler – mit Hessen-Beispiel.
 
-**CTA:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Rechne es mit deinen Zahlen nach und speichere dir das Video.
+
+**CTA nach Registrierung:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
 
 **Bildidee:** Talking Head, Text-Pop-ups
 
@@ -896,7 +1022,9 @@ Grunderwerbsteuer, Notar, Grundbuch, Makler – mit Hessen-Beispiel.
 
 Wann Mieten sinnvoll sein kann: kurze Bleibedauer, unsichere Lebensphase.
 
-**CTA:** Folge für mehr Klartext zur ersten Immobilie.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Folge für mehr Klartext zur ersten Immobilie.
+
+**CTA nach Registrierung:** Folge für mehr Klartext zur ersten Immobilie.
 
 **Bildidee:** Stitch-Format, entspannter Ton
 
@@ -910,7 +1038,9 @@ Wann Mieten sinnvoll sein kann: kurze Bleibedauer, unsichere Lebensphase.
 
 Gleich bleibende Rate aus Zins + Tilgung. Fertig.
 
-**CTA:** Folge für mehr Klartext zur ersten Immobilie.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Folge für mehr Klartext zur ersten Immobilie.
+
+**CTA nach Registrierung:** Folge für mehr Klartext zur ersten Immobilie.
 
 **Bildidee:** Wörterbuch-Optik
 
@@ -924,7 +1054,9 @@ Gleich bleibende Rate aus Zins + Tilgung. Fertig.
 
 Kein Puffer, Rate am Limit, Nebenkosten finanziert ohne Plan.
 
-**CTA:** Speichern & mit jemandem teilen, der auch davon träumt.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern & mit jemandem teilen, der auch davon träumt.
+
+**CTA nach Registrierung:** Speichern & mit jemandem teilen, der auch davon träumt.
 
 **Bildidee:** Rote-Flaggen-Emoji-Overlay
 
@@ -938,7 +1070,9 @@ Kein Puffer, Rate am Limit, Nebenkosten finanziert ohne Plan.
 
 Abos prüfen, Dauerauftrag einrichten, Notgroschen-Konto.
 
-**CTA:** Mach den kostenlosen Startklar-Check – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen – folge für Teil 2.
+
+**CTA nach Registrierung:** Mach den kostenlosen Startklar-Check – Link in der Bio.
 
 **Bildidee:** Screen-Recording fiktives Konto
 
@@ -952,7 +1086,9 @@ Abos prüfen, Dauerauftrag einrichten, Notgroschen-Konto.
 
 Community-Frage + Kriterien zur Ortswahl. Keine Preisaussagen.
 
-**CTA:** Mach den kostenlosen Startklar-Check – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen – folge für Teil 2.
+
+**CTA nach Registrierung:** Mach den kostenlosen Startklar-Check – Link in der Bio.
 
 **Bildidee:** Straßenumfrage-Stil (Einwilligung der Gefilmten einholen!)
 
@@ -966,7 +1102,9 @@ Community-Frage + Kriterien zur Ortswahl. Keine Preisaussagen.
 
 Faustregel: mindestens Nebenkosten. Mehr kann helfen. Keine feste Grenze für alle.
 
-**CTA:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Rechne es mit deinen Zahlen nach und speichere dir das Video.
+
+**CTA nach Registrierung:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
 
 **Bildidee:** Daumen-Regel-Grafik
 
@@ -980,7 +1118,9 @@ Faustregel: mindestens Nebenkosten. Mehr kann helfen. Keine feste Grenze für al
 
 Format: „Things I wish I knew“ mit allgemeinen Tipps (keine erfundenen Erlebnisse – als Tipps formulieren).
 
-**CTA:** Speichern & mit jemandem teilen, der auch davon träumt.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern & mit jemandem teilen, der auch davon träumt.
+
+**CTA nach Registrierung:** Speichern & mit jemandem teilen, der auch davon träumt.
 
 **Bildidee:** Listen-Overlay
 
@@ -994,7 +1134,9 @@ Format: „Things I wish I knew“ mit allgemeinen Tipps (keine erfundenen Erleb
 
 Quiz: Wie hoch ist sie in Hessen? Auflösung: 6 %.
 
-**CTA:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Rechne es mit deinen Zahlen nach und speichere dir das Video.
+
+**CTA nach Registrierung:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
 
 **Bildidee:** Quiz-Overlay mit Countdown
 
@@ -1008,7 +1150,9 @@ Quiz: Wie hoch ist sie in Hessen? Auflösung: 6 %.
 
 Einkommen, Ausgaben, Eigenkapital, Job, Immobilie.
 
-**CTA:** Lass uns deinen Plan gemeinsam anschauen – unverbindlich, Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Welche Frage hast du zur ersten Immobilie? Schreib sie in die Kommentare – die Antwort kommt als Video.
+
+**CTA nach Registrierung:** Lass uns deinen Plan gemeinsam anschauen – unverbindlich, Link in der Bio.
 
 **Bildidee:** Checkliste wird abgehakt
 
@@ -1022,7 +1166,9 @@ Einkommen, Ausgaben, Eigenkapital, Job, Immobilie.
 
 Warum Instandhaltung und Nebenkosten in den Vergleich gehören.
 
-**CTA:** Mach den kostenlosen Startklar-Check – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen – folge für Teil 2.
+
+**CTA nach Registrierung:** Mach den kostenlosen Startklar-Check – Link in der Bio.
 
 **Bildidee:** Waage-Animation
 
@@ -1036,7 +1182,9 @@ Warum Instandhaltung und Nebenkosten in den Vergleich gehören.
 
 Warum teure Kredite die Planung erschweren.
 
-**CTA:** Speichern & mit jemandem teilen, der auch davon träumt.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern & mit jemandem teilen, der auch davon träumt.
+
+**CTA nach Registrierung:** Speichern & mit jemandem teilen, der auch davon träumt.
 
 **Bildidee:** Warnschild-Overlay
 
@@ -1050,7 +1198,9 @@ Warum teure Kredite die Planung erschweren.
 
 Bei der Bank: Übersicht deiner Finanzen. Bei der SCHUFA: Datenkopie nach Art. 15 DSGVO.
 
-**CTA:** Folge für mehr Klartext zur ersten Immobilie.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Folge für mehr Klartext zur ersten Immobilie.
+
+**CTA nach Registrierung:** Folge für mehr Klartext zur ersten Immobilie.
 
 **Bildidee:** Zwei Dokumente nebeneinander
 
@@ -1064,7 +1214,9 @@ Bei der Bank: Übersicht deiner Finanzen. Bei der SCHUFA: Datenkopie nach Art. 1
 
 Differenz automatisch sparen – kleine Beträge, großer Effekt über Zeit.
 
-**CTA:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Rechne es mit deinen Zahlen nach und speichere dir das Video.
+
+**CTA nach Registrierung:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
 
 **Bildidee:** Smartphone-Mockup
 
@@ -1078,7 +1230,9 @@ Differenz automatisch sparen – kleine Beträge, großer Effekt über Zeit.
 
 5 Kriterien in 15 Sekunden.
 
-**CTA:** Speichern & mit jemandem teilen, der auch davon träumt.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern & mit jemandem teilen, der auch davon träumt.
+
+**CTA nach Registrierung:** Speichern & mit jemandem teilen, der auch davon träumt.
 
 **Bildidee:** Schnelle Schnitte durch Wohnstraßen (lizenziert)
 
@@ -1092,7 +1246,9 @@ Differenz automatisch sparen – kleine Beträge, großer Effekt über Zeit.
 
 Kommt auf deine Zahlen an – nicht aufs Alter. Check machen!
 
-**CTA:** Mach den kostenlosen Startklar-Check – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen – folge für Teil 2.
+
+**CTA nach Registrierung:** Mach den kostenlosen Startklar-Check – Link in der Bio.
 
 **Bildidee:** Frage-Antwort-Format
 
@@ -1106,7 +1262,9 @@ Kommt auf deine Zahlen an – nicht aufs Alter. Check machen!
 
 Keine Empfehlung, sondern die Fragen, die bei der Entscheidung helfen.
 
-**CTA:** Lass uns deinen Plan gemeinsam anschauen – unverbindlich, Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Welche Frage hast du zur ersten Immobilie? Schreib sie in die Kommentare – die Antwort kommt als Video.
+
+**CTA nach Registrierung:** Lass uns deinen Plan gemeinsam anschauen – unverbindlich, Link in der Bio.
 
 **Bildidee:** Zwei Optionen-Overlay
 
@@ -1120,7 +1278,9 @@ Keine Empfehlung, sondern die Fragen, die bei der Entscheidung helfen.
 
 Verliebt ins Objekt, bevor die Finanzen klar sind. Reihenfolge umdrehen!
 
-**CTA:** Mach den kostenlosen Startklar-Check – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen – folge für Teil 2.
+
+**CTA nach Registrierung:** Mach den kostenlosen Startklar-Check – Link in der Bio.
 
 **Bildidee:** Herzaugen-Emoji, dann Rechner
 
@@ -1134,7 +1294,9 @@ Verliebt ins Objekt, bevor die Finanzen klar sind. Reihenfolge umdrehen!
 
 Gebühren nach GNotKG, Erfahrungswert grob 1,5 %. Konkreter Betrag hängt vom Fall ab.
 
-**CTA:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Rechne es mit deinen Zahlen nach und speichere dir das Video.
+
+**CTA nach Registrierung:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
 
 **Bildidee:** Notarsiegel-Optik
 
@@ -1148,7 +1310,9 @@ Gebühren nach GNotKG, Erfahrungswert grob 1,5 %. Konkreter Betrag hängt vom Fa
 
 Häufig genannt: 3–6 Netto-Monatsgehälter. Individuell anpassen.
 
-**CTA:** Speichern & mit jemandem teilen, der auch davon träumt.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern & mit jemandem teilen, der auch davon träumt.
+
+**CTA nach Registrierung:** Speichern & mit jemandem teilen, der auch davon träumt.
 
 **Bildidee:** Glas mit Etikett
 
@@ -1162,7 +1326,9 @@ Häufig genannt: 3–6 Netto-Monatsgehälter. Individuell anpassen.
 
 Keine pauschale Zahl – aber warum lange Haltedauer die Nebenkosten relativiert.
 
-**CTA:** Folge für mehr Klartext zur ersten Immobilie.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Folge für mehr Klartext zur ersten Immobilie.
+
+**CTA nach Registrierung:** Folge für mehr Klartext zur ersten Immobilie.
 
 **Bildidee:** Uhr-Animation
 
@@ -1176,7 +1342,9 @@ Keine pauschale Zahl – aber warum lange Haltedauer die Nebenkosten relativiert
 
 Start 2.000 €, 500 €/Monat ⇒ 20.000 € in 36 Monaten (ohne Zinsen).
 
-**CTA:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Rechne es mit deinen Zahlen nach und speichere dir das Video.
+
+**CTA nach Registrierung:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
 
 **Bildidee:** Rechner-Screen-Recording
 
@@ -1190,7 +1358,9 @@ Start 2.000 €, 500 €/Monat ⇒ 20.000 € in 36 Monaten (ohne Zinsen).
 
 Differenzierte Antwort ohne Werbeversprechen.
 
-**CTA:** Mach den kostenlosen Startklar-Check – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen – folge für Teil 2.
+
+**CTA nach Registrierung:** Mach den kostenlosen Startklar-Check – Link in der Bio.
 
 **Bildidee:** Duett-Format
 
@@ -1204,7 +1374,9 @@ Differenzierte Antwort ohne Werbeversprechen.
 
 Wo man öffentliche Bodenrichtwerte in Hessen findet (Hinweis, keine Zahlen).
 
-**CTA:** Speichern & mit jemandem teilen, der auch davon träumt.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern & mit jemandem teilen, der auch davon träumt.
+
+**CTA nach Registrierung:** Speichern & mit jemandem teilen, der auch davon träumt.
 
 **Bildidee:** Screen-Recording öffentliches Portal (Rechte prüfen)
 
@@ -1218,7 +1390,9 @@ Wo man öffentliche Bodenrichtwerte in Hessen findet (Hinweis, keine Zahlen).
 
 Bonus, Steuererstattung, Erbe: Was passiert, wenn du extra zahlen willst?
 
-**CTA:** Folge für mehr Klartext zur ersten Immobilie.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Folge für mehr Klartext zur ersten Immobilie.
+
+**CTA nach Registrierung:** Folge für mehr Klartext zur ersten Immobilie.
 
 **Bildidee:** Geldschein fliegt in Haus-Icon
 
@@ -1232,7 +1406,9 @@ Bonus, Steuererstattung, Erbe: Was passiert, wenn du extra zahlen willst?
 
 Was passiert, wenn das Einkommen wegfällt? Thema für ein Beratungsgespräch.
 
-**CTA:** Lass uns deinen Plan gemeinsam anschauen – unverbindlich, Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Welche Frage hast du zur ersten Immobilie? Schreib sie in die Kommentare – die Antwort kommt als Video.
+
+**CTA nach Registrierung:** Lass uns deinen Plan gemeinsam anschauen – unverbindlich, Link in der Bio.
 
 **Bildidee:** Schirm-Icon
 
@@ -1246,7 +1422,9 @@ Was passiert, wenn das Einkommen wegfällt? Thema für ein Beratungsgespräch.
 
 Gehalt, Konto, Eigenkapital, Kredite, Ausweis.
 
-**CTA:** Speichern & mit jemandem teilen, der auch davon träumt.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern & mit jemandem teilen, der auch davon träumt.
+
+**CTA nach Registrierung:** Speichern & mit jemandem teilen, der auch davon träumt.
 
 **Bildidee:** Ordner wird gefüllt
 
@@ -1260,7 +1438,9 @@ Gehalt, Konto, Eigenkapital, Kredite, Ausweis.
 
 Dauerauftrag Eigenkapital, dann Notgroschen, dann Rest. (Als Tipp formulieren)
 
-**CTA:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Rechne es mit deinen Zahlen nach und speichere dir das Video.
+
+**CTA nach Registrierung:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
 
 **Bildidee:** Morgenroutine-Format
 
@@ -1284,7 +1464,9 @@ Warum & Zeitrahmen klären · Finanzen im Überblick · Eigenkapital aufbauen ·
 6. Suche & Lage
 7. Finanzierung & Notar
 
-**CTA:** Mach den kostenlosen Startklar-Check – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen – folge für Teil 2.
+
+**CTA nach Registrierung:** Mach den kostenlosen Startklar-Check – Link in der Bio.
 
 **Bildidee:** Nummerierte Slides, Navy-Hintergrund, Sky-Ziffern
 
@@ -1305,7 +1487,9 @@ Grunderwerbsteuer: 6 % · Notar: ca. 1,5 % (Erfahrungswert) · Grundbuch: ca. 0,
 5. Beispiel 300.000 € – Modellrechnung
 6. Tipp: aus Eigenkapital zahlen
 
-**CTA:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Rechne es mit deinen Zahlen nach und speichere dir das Video.
+
+**CTA nach Registrierung:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
 
 **Bildidee:** Kassenbon-Design über die Slides
 
@@ -1328,7 +1512,9 @@ Ziel festlegen · Zuerst sparen · Notgroschen trennen · Fixkosten checken · G
 7. Förderungen prüfen lassen
 8. Sparweg zum Zeitrahmen
 
-**CTA:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Rechne es mit deinen Zahlen nach und speichere dir das Video.
+
+**CTA nach Registrierung:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
 
 **Bildidee:** Icons je Strategie
 
@@ -1351,7 +1537,9 @@ Annuität · Sollzins · Effektivzins · Zinsbindung · Tilgung · Sondertilgung
 7. Restschuld
 8. Grundschuld
 
-**CTA:** Folge für mehr Klartext zur ersten Immobilie.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Folge für mehr Klartext zur ersten Immobilie.
+
+**CTA nach Registrierung:** Folge für mehr Klartext zur ersten Immobilie.
 
 **Bildidee:** Glossar-Karten
 
@@ -1371,7 +1559,9 @@ Wie lange bleibe ich? · Wie stabil ist mein Leben? · Kenne ich alle Eigentumsk
 4. Spare ich als Mieter:in konsequent?
 5. Was ist mir emotional wichtig?
 
-**CTA:** Mach den kostenlosen Startklar-Check – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen – folge für Teil 2.
+
+**CTA nach Registrierung:** Mach den kostenlosen Startklar-Check – Link in der Bio.
 
 **Bildidee:** Fragezeichen-Motiv
 
@@ -1393,7 +1583,9 @@ Nebenkosten unterschätzt · Puffer verbraucht · Rate zu knapp · Instandhaltun
 6. Nur auf Zins geschaut
 7. Zu spät angefangen
 
-**CTA:** Speichern & mit jemandem teilen, der auch davon träumt.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern & mit jemandem teilen, der auch davon träumt.
+
+**CTA nach Registrierung:** Speichern & mit jemandem teilen, der auch davon träumt.
 
 **Bildidee:** Rote X / grüne Haken
 
@@ -1414,7 +1606,9 @@ Ausweis · Gehaltsnachweise · Kontoauszüge · Eigenkapitalnachweis · Kreditü
 5. Kreditübersicht
 6. Unterlagen zur Immobilie
 
-**CTA:** Speichern & mit jemandem teilen, der auch davon träumt.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern & mit jemandem teilen, der auch davon träumt.
+
+**CTA nach Registrierung:** Speichern & mit jemandem teilen, der auch davon träumt.
 
 **Bildidee:** Checkbox-Design
 
@@ -1434,7 +1628,9 @@ Arbeitsweg · Anbindung · Infrastruktur · Wohnform · Zukunftsperspektive
 4. Wohnform
 5. Zukunftsperspektive
 
-**CTA:** Mach den kostenlosen Startklar-Check – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen – folge für Teil 2.
+
+**CTA nach Registrierung:** Mach den kostenlosen Startklar-Check – Link in der Bio.
 
 **Bildidee:** Regionale Linienillustration, keine Preise
 
@@ -1454,7 +1650,9 @@ Offen über Geld reden · Ziele abstimmen · Eigentumsanteile klären · Absiche
 4. Absicherung bedenken
 5. Gemeinsam sparen
 
-**CTA:** Mach den kostenlosen Startklar-Check – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen – folge für Teil 2.
+
+**CTA nach Registrierung:** Mach den kostenlosen Startklar-Check – Link in der Bio.
 
 **Bildidee:** Zwei Farbtöne für zwei Personen
 
@@ -1474,7 +1672,9 @@ Ziel festlegen · Zeitraum bestimmen · Lücke ÷ Monate · Beispiel: 24.000 €
 4. Beispiel: 24.000 € ÷ 48 = 500 €
 5. Zu hoch? Stellschrauben
 
-**CTA:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Rechne es mit deinen Zahlen nach und speichere dir das Video.
+
+**CTA nach Registrierung:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
 
 **Bildidee:** Formel-Optik
 

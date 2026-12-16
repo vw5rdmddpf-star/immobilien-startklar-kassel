@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { normalizePhone, waLink } from "@/lib/whatsapp";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { prisma } from "@/lib/db";
@@ -79,8 +80,13 @@ async function LeadDetail({ params }: { params: PageProps<"/dashboard/leads/[id]
       <div className="grid gap-6 lg:grid-cols-3">
         <section className={`${box} space-y-2 text-sm`}>
           <h2 className="text-lg font-bold">Kontakt</h2>
-          <p><strong>E-Mail:</strong> <a className="text-sky-700 underline" href={`mailto:${lead.email}`}>{lead.email}</a></p>
-          <p><strong>Telefon:</strong> {lead.phone ? <a className="text-sky-700 underline" href={`tel:${lead.phone}`}>{lead.phone}</a> : "–"}</p>
+          <p><strong>E-Mail:</strong> {lead.email ? <a className="text-sky-700 underline" href={`mailto:${lead.email}`}>{lead.email}</a> : "–"}</p>
+          <p>
+            <strong>Telefon:</strong> {lead.phone ? <a className="text-sky-700 underline" href={`tel:${lead.phone}`}>{lead.phone}</a> : "–"}
+            {lead.phone && normalizePhone(lead.phone) ? (
+              <> · <a className="text-sky-700 underline" href={waLink(normalizePhone(lead.phone)!)} target="_blank" rel="noopener noreferrer">WhatsApp öffnen</a></>
+            ) : null}
+          </p>
           <p><strong>Wunschkanal:</strong> {channelLabel[lead.preferredChannel]}</p>
           <p><strong>Gesprächszeit:</strong> {lead.preferredTime}</p>
           <p><strong>Region:</strong> {lead.region ?? "–"} · <strong>Kaufzeitraum:</strong> {lead.purchaseTimeframe ?? "–"}</p>

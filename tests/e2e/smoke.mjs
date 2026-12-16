@@ -292,6 +292,43 @@ await step("Datenauskunft im Dashboard: nur eingeloggt, vollständig, protokolli
   await dp.getByRole("link", { name: "Datenauskunft herunterladen" }).waitFor();
 });
 
+await step("WhatsApp-Button standardmäßig aus (erst nach Registrierung aktivieren)", async () => {
+  const html = await (await fetch(BASE + "/kontakt")).text();
+  assert(!html.includes("Per WhatsApp schreiben") && !html.includes("wa.me/"), "WhatsApp-Button sichtbar, obwohl nicht konfiguriert");
+  const ds = await (await fetch(BASE + "/datenschutz")).text();
+  assert(!ds.includes("Kontakt per WhatsApp"), "WhatsApp-Abschnitt in Datenschutz, obwohl nicht aktiv");
+});
+
+await step("Lead manuell aus WhatsApp anlegen: Nachweis, Datenschutz-Link, ohne E-Mail", async () => {
+  await dp.goto(BASE + "/dashboard");
+  await dp.getByRole("link", { name: "+ Lead manuell anlegen" }).click();
+  await dp.waitForURL(/\/dashboard\/leads\/neu$/);
+  await dp.getByLabel("Vorname *").fill("E2E-WhatsApp");
+  await dp.getByLabel("Telefon / WhatsApp-Nummer").fill("0176 1234 5678");
+  await dp.getByLabel("Region").fill("Baunatal");
+  await dp.getByLabel("Anliegen (kurz)").fill("Frage zu Eigenkapital");
+  // Ohne Bestätigung „selbst Kontakt aufgenommen“ verhindert der Browser das Absenden
+  await dp.getByRole("button", { name: "Lead anlegen" }).click();
+  assert((await dp.getByText("Lead angelegt.").count()) === 0, "Lead ohne Bestätigung angelegt");
+  await dp.getByLabel(/selbst/).check();
+  await dp.getByRole("button", { name: "Lead anlegen" }).click();
+  await dp.getByText("Lead angelegt.").waitFor();
+  const manage = await dp.locator("p.font-mono").innerText();
+  assert(/\/widerruf\?token=/.test(manage), "kein Datenschutz-Link angezeigt");
+  const wa = await dp.getByRole("link", { name: /Antwort mit Datenschutz-Link in WhatsApp öffnen/ }).getAttribute("href");
+  assert(wa.startsWith("https://wa.me/4917612345678?text=") && decodeURIComponent(wa).includes("/widerruf?token="), "WhatsApp-Antwortlink falsch: " + wa);
+  const l = await prisma.lead.findFirst({ where: { firstName: "E2E-WhatsApp" }, orderBy: { createdAt: "desc" }, include: { consents: true, notes: true } });
+  assert(l && l.email === null && l.phone === "+4917612345678" && l.source === "manuell:whatsapp" && l.preferredChannel === "WHATSAPP", "Lead-Daten falsch");
+  assert(l.consents.length === 1 && l.consents[0].purpose === "KONTAKTAUFNAHME" && l.consents[0].textVersion.startsWith("manuell-"), "Nachweis fehlt");
+  assert(l.notes.some((n) => n.body.includes("selbst über WhatsApp Kontakt aufgenommen")), "Nachweis-Notiz fehlt");
+  // Datenschutz-Link funktioniert auch ohne E-Mail-Adresse (Auskunft)
+  const token = new URL(manage).searchParams.get("token");
+  const ex = await post("/api/consent/export", { token });
+  assert(ex.status === 200 && (await ex.json()).kontaktdaten.email === null, "Auskunft für Lead ohne E-Mail fehlgeschlagen");
+  await dp.goto(`${BASE}/dashboard/leads/${l.id}`);
+  await dp.getByRole("link", { name: "WhatsApp öffnen" }).waitFor();
+});
+
 await step("Barrierefreiheit: keine axe-Verstöße (WCAG 2.2 AA) auf öffentlichen Seiten und im Dashboard", async () => {
   const axeSrc = readFileSync(createRequire(import.meta.url).resolve("axe-core/axe.min.js"), "utf8");
   const found = [];
@@ -313,7 +350,7 @@ await step("Barrierefreiheit: keine axe-Verstöße (WCAG 2.2 AA) auf öffentlich
     await audit(pub, p);
   }
   await pub.close();
-  for (const p of ["/dashboard", `/dashboard/leads/${leadId}`, "/dashboard/content", "/dashboard/benutzer", "/dashboard/system", "/dashboard/konto"]) {
+  for (const p of ["/dashboard", `/dashboard/leads/${leadId}`, "/dashboard/leads/neu", "/dashboard/content", "/dashboard/benutzer", "/dashboard/system", "/dashboard/konto"]) {
     await audit(dp, p);
   }
   assert(found.length === 0, found.join(" | "));
