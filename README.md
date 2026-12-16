@@ -102,5 +102,5 @@ AVVs mit Hoster, Datenbankanbieter, SMTP, Cal.com, Anthropic und ggf. Analytics 
 - Login und Passwortänderung zusätzlich pro Konto begrenzt. IP-Limits verlassen sich auf `x-forwarded-for` – nur hinter einem Proxy betreiben, der diesen Header selbst setzt (Vercel tut das).
 - Barrierefreiheit: automatische Prüfung nach WCAG 2.2 AA (axe-core) im E2E-Test. Für Text und Buttons wird ein minimal dunklerer Sky-Ton (`#1374AE`) genutzt, die Markenfarbe `#1680BE` bleibt für Logo und Grafiken.
 - Einwilligungen ohne Vorauswahl, mit Zweck, Version, Text-Hash und Zeitstempel; Newsletter per Double-Opt-in.
-- Betroffene können über `/widerruf` (Link in jeder Bestätigung) widerrufen und löschen.
+- Betroffene können über `/widerruf` (Link in jeder Bestätigung) ihre Daten herunterladen (Art. 15/20 DSGVO), widerrufen und löschen. Im Dashboard gibt es pro Lead einen protokollierten Auskunfts-Export.
 - Automatische Löschfristen: `src/config/retention.ts`.

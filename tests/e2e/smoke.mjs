@@ -257,6 +257,15 @@ await step("Widerruf per Link: Check-Daten löschen, dann alles löschen", async
   const l = await prisma.lead.findFirst({ where: { email: `w+${email}` }, include: { consents: true } });
   assert(l.consents.find((c) => c.purpose === "NEWSLETTER")?.state === "AUSSTEHEND_DOI", "DOI-Status fehlt");
   await page.goto(`${BASE}/widerruf?token=${token}`);
+  // Selbstauskunft (Art. 15/20): Download enthält die eigenen Daten, aber keine Token-Hashes
+  const [dl] = await Promise.all([page.waitForEvent("download"), page.getByRole("button", { name: /Meine gespeicherten Daten herunterladen/ }).click()]);
+  assert(/^immobilien-startklar-auskunft-Widerruf-\d{4}-\d{2}-\d{2}\.json$/.test(dl.suggestedFilename()), "Dateiname: " + dl.suggestedFilename());
+  const exported = JSON.parse(readFileSync(await dl.path(), "utf8"));
+  assert(exported.kontaktdaten.email === `w+${email}`, "Export enthält falsche E-Mail");
+  assert(exported.einwilligungen.length === 2, "Export: Einwilligungen fehlen");
+  const raw = JSON.stringify(exported);
+  assert(!raw.includes("manageTokenHash") && !raw.includes("doiTokenHash") && !raw.includes(token), "Export enthält Token-Daten");
+  assert((await post("/api/consent/export", { token: "x".repeat(40) })).status === 404, "ungültiger Token sollte 404 liefern");
   await page.getByRole("button", { name: /Informations-E-Mails abbestellen/ }).click();
   await page.getByText("Du erhältst keine Informations-E-Mails mehr.").waitFor();
   const c = await prisma.consent.findFirst({ where: { leadId: l.id, purpose: "NEWSLETTER" } });
@@ -266,6 +275,21 @@ await step("Widerruf per Link: Check-Daten löschen, dann alles löschen", async
   assert(!(await prisma.lead.findUnique({ where: { id: l.id } })), "Lead nicht gelöscht");
   const again = await post("/api/consent/manage", { token, action: "alles" });
   assert(again.status === 404, "Token nach Löschung noch gültig");
+  assert((await post("/api/consent/export", { token })).status === 404, "Export nach Löschung noch möglich");
+});
+
+await step("Datenauskunft im Dashboard: nur eingeloggt, vollständig, protokolliert", async () => {
+  const anon = await fetch(`${BASE}/api/export/lead/${leadId}`, { redirect: "manual" });
+  assert(anon.status !== 200, "Export ohne Login möglich: " + anon.status);
+  const r = await dp.request.get(`${BASE}/api/export/lead/${leadId}`);
+  assert(r.status() === 200, "Export eingeloggt → " + r.status());
+  assert(/attachment; filename="immobilien-startklar-auskunft-/.test(r.headers()["content-disposition"] ?? ""), "kein Download-Header");
+  const d = await r.json();
+  assert(d.kontaktdaten.vorname === "E2E" && d.checkAngaben && d.notizen.length >= 1 && d.wiedervorlagen.length >= 1, "Export unvollständig");
+  const log = await prisma.auditLog.findFirst({ where: { action: "auskunft.export", entityId: leadId } });
+  assert(log, "Export nicht im Audit-Log");
+  await dp.goto(`${BASE}/dashboard/leads/${leadId}`);
+  await dp.getByRole("link", { name: "Datenauskunft herunterladen" }).waitFor();
 });
 
 await step("Barrierefreiheit: keine axe-Verstöße (WCAG 2.2 AA) auf öffentlichen Seiten und im Dashboard", async () => {

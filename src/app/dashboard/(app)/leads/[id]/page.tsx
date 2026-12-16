@@ -197,6 +197,17 @@ async function LeadDetail({ params }: { params: PageProps<"/dashboard/leads/[id]
         </div>
       </section>
 
+      <section className="rounded-2xl border border-line bg-white p-5">
+        <h2 className="text-lg font-bold">Auskunft (Art. 15 DSGVO)</h2>
+        <p className="mt-1 text-sm text-muted">
+          Alle zu dieser Person gespeicherten Daten als JSON-Datei, z. B. für eine Auskunftsanfrage per E-Mail. Frist: in der Regel ein Monat. Der Export wird protokolliert.
+          Die Person kann die Datei auch selbst über ihren Verwaltungslink herunterladen.
+        </p>
+        <a href={`/api/export/lead/${lead.id}`} className="mt-3 inline-flex rounded-full border border-line px-4 py-2 text-sm font-semibold text-navy-900 hover:border-sky-600">
+          Datenauskunft herunterladen
+        </a>
+      </section>
+
       {user.role === "ADMIN" ? (
         <section className="rounded-2xl border border-danger-600/30 bg-white p-5">
           <h2 className="text-lg font-bold text-danger-600">Löschen</h2>

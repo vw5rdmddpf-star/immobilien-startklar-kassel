@@ -32,6 +32,24 @@ export function ManageData() {
     );
   }
 
+  async function downloadData() {
+    setBusy(true);
+    setError(null);
+    const res = await fetch("/api/consent/export", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ token }) });
+    setBusy(false);
+    if (!res.ok) {
+      const d = (await res.json().catch(() => ({}))) as { message?: string };
+      return setError(d.message ?? "Das hat nicht geklappt.");
+    }
+    const name = /filename="([^"]+)"/.exec(res.headers.get("Content-Disposition") ?? "")?.[1] ?? "meine-daten.json";
+    const url = URL.createObjectURL(await res.blob());
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = name;
+    a.click();
+    URL.revokeObjectURL(url);
+  }
+
   async function requestLink(e: React.FormEvent) {
     e.preventDefault();
     setBusy(true);
@@ -52,6 +70,10 @@ export function ManageData() {
             <p className="mt-4 rounded-xl bg-success-100 p-4 text-success-700" role="status">{done}</p>
           ) : (
             <div className="mt-5 space-y-3">
+              <button disabled={busy} onClick={downloadData} className="block w-full rounded-xl border border-line px-5 py-4 text-left hover:border-sky-600">
+                <strong className="text-navy-900">Meine gespeicherten Daten herunterladen</strong>
+                <span className="block text-sm text-muted">Auskunft und Datenkopie (Art. 15 und 20 DSGVO) als JSON-Datei</span>
+              </button>
               <button disabled={busy} onClick={() => run("newsletter")} className="block w-full rounded-xl border border-line px-5 py-4 text-left hover:border-sky-600">
                 <strong className="text-navy-900">Informations-E-Mails abbestellen</strong>
                 <span className="block text-sm text-muted">Widerruf der optionalen Newsletter-Einwilligung</span>

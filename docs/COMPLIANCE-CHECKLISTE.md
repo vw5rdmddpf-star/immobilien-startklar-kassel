@@ -42,7 +42,7 @@ Legende: ☐ offen · Verantwortlich: **B** = Betreiber, **R** = Rechtsberatung,
 | ☐ | Löschfristen in `src/config/retention.ts` fachlich bestätigen (Lead inaktiv 365 Tage, Chat 30 Tage, Audit-Log 3 Jahre) und mit gesetzlichen Aufbewahrungspflichten (z. B. Beratungsdokumentation) abgleichen | R, B | `src/config/retention.ts` |
 | ☐ | § 25 TDDDG: Website setzt nur technisch notwendige Speicherung (Session-Cookie Dashboard, Chat-Sitzung, sessionStorage für UTM/Hinweise) – prüfen, ob das jeweils „unbedingt erforderlich“ ist; Cal.com-Einbettung erst nach Klick | R | `UtmCapture`, `ChatWidget`, `BookingWidget` |
 | ☐ | Analytics nur cookielos oder mit Einwilligungsbanner; ohne Prüfung deaktiviert lassen | R | `.env` |
-| ☐ | Prozess für Auskunft, Berichtigung, Löschung (Art. 15–17 DSGVO) festlegen; Löschung im Dashboard (Admin) und über `/widerruf` vorhanden | B | Dashboard, `/widerruf` |
+| ☐ | Prozess für Auskunft, Berichtigung, Löschung (Art. 15–17 DSGVO) festlegen; Selbstauskunft/Download, Widerruf und Löschung über `/widerruf`, Auskunfts-Export und Löschung im Dashboard vorhanden | B | Dashboard, `/widerruf` |
 | ☐ | Datenpannen-Prozess (Art. 33/34 DSGVO) festlegen | B | – |
 | ☐ | Datenschutz-Folgenabschätzung: Erforderlichkeit prüfen (Finanzdaten + KI) | R | – |
 

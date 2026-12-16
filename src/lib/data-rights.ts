@@ -70,7 +70,7 @@ export async function requestManageLink(email: string) {
     await sendMail({
       to: email,
       subject: "Deine Daten bei Immobilien-Startklar Kassel",
-      text: `Hallo ${l.firstName},\n\nüber diesen Link kannst du deine Einwilligungen widerrufen oder deine Daten löschen:\n${site.url}/widerruf?token=${token}\n\nWenn du das nicht angefordert hast, kannst du diese E-Mail ignorieren.`,
+      text: `Hallo ${l.firstName},\n\nüber diesen Link kannst du deine gespeicherten Daten herunterladen, Einwilligungen widerrufen oder deine Daten löschen:\n${site.url}/widerruf?token=${token}\n\nWenn du das nicht angefordert hast, kannst du diese E-Mail ignorieren.`,
       template: "datenschutz.link",
     });
   }
@@ -79,4 +79,80 @@ export async function requestManageLink(email: string) {
     title: "Datenschutz-Anfrage per Formular",
     body: `Eine Person hat einen Verwaltungslink angefordert (${leads.length} passende Datensätze). Bei Rückfragen innerhalb eines Monats antworten (Art. 12 DSGVO).`,
   });
+}
+
+/**
+ * Auskunft/Datenübertragbarkeit (Art. 15, 20 DSGVO): alle zu einem Lead gespeicherten Daten
+ * in maschinenlesbarer Form. Interne Sicherheitswerte (Token-Hashes) werden nicht ausgegeben;
+ * IP-Adressen liegen nur gesalzen gehasht vor und werden als solche gekennzeichnet.
+ */
+export async function exportLeadData(leadId: string) {
+  const lead = await prisma.lead.findUnique({
+    where: { id: leadId },
+    include: {
+      consents: { orderBy: { grantedAt: "asc" } },
+      notes: { orderBy: { createdAt: "asc" }, include: { author: { select: { name: true } } } },
+      followUps: { orderBy: { dueAt: "asc" } },
+      appointments: { orderBy: { createdAt: "asc" } },
+    },
+  });
+  if (!lead) return null;
+  return {
+    hinweis:
+      "Auskunft nach Art. 15 DSGVO / Datenkopie nach Art. 20 DSGVO. Verantwortlicher und Zwecke: siehe Datenschutzerklärung. " +
+      "IP-Adressen werden nicht im Klartext gespeichert, sondern nur als gesalzener Hash (nicht rückrechenbar).",
+    erstelltAm: new Date().toISOString(),
+    verantwortlicher: `${site.url}/impressum`,
+    datenschutzerklaerung: `${site.url}/datenschutz`,
+    kontaktdaten: {
+      vorname: lead.firstName,
+      email: lead.email,
+      telefon: lead.phone,
+      gewuenschterKontaktweg: lead.preferredChannel,
+      bevorzugteZeit: lead.preferredTime,
+      nachricht: lead.message,
+    },
+    anfrage: {
+      angelegtAm: lead.createdAt.toISOString(),
+      zuletztGeaendert: lead.updatedAt.toISOString(),
+      quelle: lead.source,
+      kampagne: { utmSource: lead.utmSource, utmMedium: lead.utmMedium, utmCampaign: lead.utmCampaign },
+      region: lead.region,
+      zeithorizont: lead.purchaseTimeframe,
+      bearbeitungsstatus: lead.status,
+      letzterKontakt: lead.lastContactAt?.toISOString() ?? null,
+    },
+    checkAngaben: lead.checkResult ?? null,
+    einwilligungen: lead.consents.map((c) => ({
+      zweck: c.purpose,
+      status: c.state,
+      textVersion: c.textVersion,
+      textPruefsumme: c.textHash,
+      erteiltAm: c.grantedAt.toISOString(),
+      bestaetigtAm: c.confirmedAt?.toISOString() ?? null,
+      widerrufenAm: c.revokedAt?.toISOString() ?? null,
+      ipHashGesalzen: c.ipHash,
+      browser: c.userAgent,
+    })),
+    termine: lead.appointments.map((a) => ({
+      art: a.type,
+      status: a.status,
+      anbieter: a.provider,
+      beginn: a.startAt?.toISOString() ?? null,
+      ende: a.endAt?.toISOString() ?? null,
+      wunschzeitraum: a.wishText,
+      angelegtAm: a.createdAt.toISOString(),
+    })),
+    notizen: lead.notes.map((n) => ({ am: n.createdAt.toISOString(), von: n.author?.name ?? "—", text: n.body })),
+    wiedervorlagen: lead.followUps.map((f) => ({
+      titel: f.title,
+      faelligAm: f.dueAt.toISOString(),
+      erledigtAm: f.doneAt?.toISOString() ?? null,
+    })),
+  };
+}
+
+export function exportFileName(firstName: string) {
+  const safe = firstName.normalize("NFKD").replace(/[^a-zA-Z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 30) || "daten";
+  return `immobilien-startklar-auskunft-${safe}-${new Date().toISOString().slice(0, 10)}.json`;
 }

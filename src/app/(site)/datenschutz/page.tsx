@@ -62,7 +62,7 @@ export default function PrivacyPage() {
           <p>Deine Daten werden nur an die oben genannten Dienstleister (Auftragsverarbeiter) weitergegeben. <P>[PLATZHALTER: Prüfen und ggf. angeben, ob/wann Daten im Rahmen einer späteren Beratung an Produktpartner oder die tecis Finanzdienstleistungen AG übermittelt werden – nur mit gesonderter Rechtsgrundlage]</P></p>
 
           <h2>11. Deine Rechte</h2>
-          <p>Du hast das Recht auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung (Art. 18), Datenübertragbarkeit (Art. 20), Widerspruch (Art. 21) und Widerruf erteilter Einwilligungen mit Wirkung für die Zukunft (Art. 7 Abs. 3 DSGVO). Wende dich dazu an die oben genannte Adresse oder nutze <a href="/widerruf">/widerruf</a>.</p>
+          <p>Du hast das Recht auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung (Art. 18), Datenübertragbarkeit (Art. 20), Widerspruch (Art. 21) und Widerruf erteilter Einwilligungen mit Wirkung für die Zukunft (Art. 7 Abs. 3 DSGVO). Wende dich dazu an die oben genannte Adresse oder nutze <a href="/widerruf">/widerruf</a> – dort kannst du deine gespeicherten Daten mit deinem persönlichen Link auch direkt als Datei herunterladen.</p>
           <p>Du hast das Recht, dich bei einer Aufsichtsbehörde zu beschweren, z. B. beim Hessischen Beauftragten für Datenschutz und Informationsfreiheit.</p>
 
           <h2>12. Stand</h2>

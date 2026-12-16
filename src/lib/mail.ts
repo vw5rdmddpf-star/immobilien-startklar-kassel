@@ -63,7 +63,7 @@ export function requestReceivedMail(firstName: string, manageUrl: string) {
     text:
       `Hallo ${firstName},\n\n` +
       `vielen Dank für deine Anfrage. Wir melden uns über den von dir gewählten Kontaktweg, um ein unverbindliches Erstgespräch abzustimmen.\n\n` +
-      `Du kannst deine Anfrage jederzeit zurückziehen und deine Daten löschen lassen:\n${manageUrl}\n\n` +
+      `Über diesen Link kannst du jederzeit deine gespeicherten Daten herunterladen, deine Anfrage zurückziehen oder deine Daten löschen lassen:\n${manageUrl}\n\n` +
       `Viele Grüße\n${site.name}`,
   };
 }

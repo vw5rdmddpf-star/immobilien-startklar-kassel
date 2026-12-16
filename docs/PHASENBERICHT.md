@@ -27,6 +27,7 @@ Stand: 16.12.2026 · Status: **Phasen 1–8 umgesetzt und lokal getestet. Phase 
 - Lead-Formulare mit Vorname, E-Mail, optional Telefon, Kontaktweg, Zeitfenster; Einwilligungen ohne Vorauswahl, Nachweis mit Version, Text-Hash, Zeitstempel, IP-Hash; Newsletter per Double-Opt-in; Widerruf und Löschung über persönlichen Link.
 - Spam-Schutz: Honeypot, Mindest-Ausfüllzeit, Rate-Limits.
 
+**Nachtrag:** Auskunft nach Art. 15/20 DSGVO: Betroffene laden ihre Daten über den persönlichen Link selbst als JSON herunter; im Dashboard gibt es pro Lead einen protokollierten Auskunfts-Export.
 **Dateien:** `src/lib/check.ts`, `calc.ts`, `leads.ts`, `lead-schema.ts`, `consent-texts*.ts`, `data-rights.ts`, `src/components/check/*`, `calculators/*`, `LeadForm.tsx`, `ManageData.tsx`, `src/app/api/leads|consent|data-request`, `prisma/schema.prisma`
 
 ## Phase 4 – KI-Assistent
@@ -64,7 +65,7 @@ Stand: 16.12.2026 · Status: **Phasen 1–8 umgesetzt und lokal getestet. Phase 
 | `npm run lint` | ✅ fehlerfrei |
 | `npm test` (Vitest) | ✅ 24/24 |
 | `npm run build` | ✅ erfolgreich |
-| `npm run test:e2e` (Playwright, Produktions-Build) | ✅ 37/37 – Seiten, Header, Check → Lead mit Einwilligungsnachweis, Pflicht-Einwilligung, Honeypot, Rate-Limit, Login-Limit pro Konto, Chat-Transparenz, Demo-Termin, Dashboard-Login/Notiz/Status/Wiedervorlage, Content-Freigabe, CSV-Export, Webhook-Signatur, Cron, Barrierefreiheit (axe, WCAG 2.2 AA, 19 Seiten), Passwortänderung/-reset mit Sitzungsabmeldung, Widerruf und Löschung, keine Konsolenfehler |
+| `npm run test:e2e` (Playwright, Produktions-Build) | ✅ 38/38 – Seiten, Header, Check → Lead mit Einwilligungsnachweis, Pflicht-Einwilligung, Honeypot, Rate-Limit, Login-Limit pro Konto, Chat-Transparenz, Demo-Termin, Dashboard-Login/Notiz/Status/Wiedervorlage, Content-Freigabe, CSV-Export, Webhook-Signatur, Cron, Barrierefreiheit (axe, WCAG 2.2 AA, 19 Seiten), Passwortänderung/-reset mit Sitzungsabmeldung, Selbstauskunft und Dashboard-Auskunft (Art. 15/20 DSGVO), Widerruf und Löschung, keine Konsolenfehler |
 | Visuelle Kontrolle (Desktop 1366 px, Mobil 390 px) | ✅ |
 | Barrierefreiheit (axe-core, WCAG 2.2 AA, automatisierbarer Teil) | ✅ 0 Verstöße – behoben: Kontrast Sky/Weiß, Warn- und Erfolgsfarbe, Name des Logo-Links, Tastaturzugang zur Vergleichstabelle |
 
