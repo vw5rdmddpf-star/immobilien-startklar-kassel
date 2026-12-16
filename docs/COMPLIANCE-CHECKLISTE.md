@@ -10,9 +10,10 @@ Legende: ☐ offen · Verantwortlich: **B** = Betreiber, **R** = Rechtsberatung,
 
 | ☐ | Prüfpunkt | Wer | Wo im Projekt |
 |---|---|---|---|
-| ☐ | Impressum nach § 5 DDG vollständig (Name, ladungsfähige Anschrift, E-Mail, Telefon, ggf. USt-IdNr.) | B, R | `src/config/site.ts`, `/impressum` |
+| ☐ | Impressum nach § 5 DDG: Name, Anschrift, E-Mail, Telefon eingetragen (keine USt-IdNr.) – Anschrift der IHK Kassel-Marburg und Schlichtungsstellen gegen offizielle Quellen prüfen | B, R | `src/config/site.ts`, `/impressum` |
 | ☐ | Verantwortlicher nach § 18 Abs. 2 MStV für redaktionelle Inhalte (Ratgeber, Social) | B, R | `site.ts → responsibleForContent` |
-| ☐ | Erlaubnisse nach § 34d (Versicherungsvermittlung), § 34i (Immobiliardarlehensvermittlung), ggf. § 34f GewO – nur tatsächlich vorhandene angeben | B, R | `site.ts → permits` |
+| ☐ | Registrierungsnummer aus dem Vermittlerregister eintragen; prüfen, ob neben Versicherungsvermittlung weitere Tätigkeiten (z. B. Immobiliardarlehen) eingetragen sind – nur diese nennen | B, R |
+| ☐ | Angabe zu Beteiligungen (über 10 % an/von Versicherungsunternehmen) – vermutlich „keine“ | B | `site.ts → permits` |
 | ☐ | Registernummern im Vermittlerregister (DIHK) korrekt, zuständige IHK/Erlaubnisbehörde genannt | B | `site.ts` |
 | ☐ | Statusangaben/Erstinformation nach § 15 VersVermV und § 15 ImmVermV (bzw. geltende Fassung): Bereitstellung beim ersten Geschäftskontakt sicherstellen | B, C | Prozess im Erstgespräch |
 | ☐ | Schlichtungsstellen (z. B. Versicherungsombudsmann/Ombudsmann Private Kranken- und Pflegeversicherung) und Hinweis zu Verbraucherstreitbeilegung (§ 36 VSBG) prüfen | R | `/impressum` |
@@ -23,7 +24,8 @@ Legende: ☐ offen · Verantwortlich: **B** = Betreiber, **R** = Rechtsberatung,
 | ☐ | Prüfpunkt | Wer |
 |---|---|---|
 | ☐ | Ist eine eigene Marke/Website eines tecis-Beraters zulässig? Interne Richtlinien zu Eigenwerbung, Websites und Social Media einholen | C |
-| ☐ | Formulierung zur Tätigkeit für die tecis Finanzdienstleistungen AG (vertraglich gebundener Vermittler/Handelsvertreter?) freigeben lassen – aktuell Platzhalter, **kein tecis-Logo, keine Behauptung offizieller Zugehörigkeit** | C |
+| ☐ | **Status geklärt: gebundener Vermittler.** Auf Wunsch des Betreibers wird tecis nicht genannt. Als gebundener Vermittler ist aber in der Regel anzugeben, für welches Unternehmen vermittelt wird bzw. wer die Haftung übernimmt (Impressum/Erstinformation). Mit tecis-Compliance klären, welche Angabe Pflicht ist – Platzhalter `liabilityNotice` in `src/config/site.ts` | C, R |
+| ☐ | Bezeichnung „Makler“ wurde überall entfernt (gebundener Vermittler ≠ Makler) – Texte vor Veröffentlichung nochmals darauf prüfen | B |
 | ☐ | Werbemittelfreigabe für Website-Texte, Ratgeber, Social-Beiträge, Kampagnen und Landingpages | C |
 | ☐ | Klären, ob Leads/Gesprächsnotizen in eigenen Systemen gespeichert werden dürfen oder in tecis-Systeme gehören (Datenhoheit, Auftragsverhältnis) | C, R |
 | ☐ | Klären, ob der KI-Assistent im Rahmen der tecis-Vorgaben zulässig ist | C |
@@ -34,7 +36,8 @@ Legende: ☐ offen · Verantwortlich: **B** = Betreiber, **R** = Rechtsberatung,
 |---|---|---|---|
 | ☐ | Datenschutzerklärung (Entwurf) rechtlich prüfen und vervollständigen (Verantwortlicher, Zwecke, Rechtsgrundlagen, Empfänger, Drittlandübermittlung, Speicherdauer, Betroffenenrechte, Beschwerderecht HBDI) | R | `/datenschutz` |
 | ☐ | Verzeichnis von Verarbeitungstätigkeiten (Art. 30 DSGVO) anlegen: Website, Check, Leads, CRM, Chat, Termin, E-Mail, Newsletter | B | – |
-| ☐ | AVV (Art. 28 DSGVO) mit: Hoster (z. B. Vercel), Datenbank (z. B. Neon/Supabase), SMTP-Anbieter, Cal.com, Anthropic, ggf. Analytics | B | – |
+| ☐ | AVV (Art. 28 DSGVO) mit: Vercel, Neon, E-Mail-Anbieter, Anthropic (Cal.com entfällt vorerst) | B | – |
+| ☐ | **E-Mail über Gmail:** Für privates Gmail gibt es keinen Auftragsverarbeitungsvertrag. Für Kundenkommunikation Google Workspace (mit AVV) oder einen anderen Anbieter mit AVV nutzen | B, R | `.env.example` |
 | ☐ | Drittlandübermittlung (USA) prüfen: EU-US Data Privacy Framework/Standardvertragsklauseln je Anbieter | R | – |
 | ☐ | Einwilligungstexte freigeben (Kontakt, Check-Daten, Newsletter) – Versionen in `consent-texts-client.ts` | R | `src/lib/consent-texts-client.ts` |
 | ☐ | Rechtsgrundlage für Kontaktaufnahme nach Anfrage (Art. 6 Abs. 1 lit. b/a DSGVO) und für Werbung (Einwilligung, § 7 UWG) bestätigen | R | – |

@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { CtaBand } from "@/components/CtaBand";
 import { PageHero, Section, SectionHeader } from "@/components/ui";
-import { operator } from "@/config/site";
 
 export const metadata: Metadata = {
   title: "Über das Projekt",
@@ -27,8 +26,7 @@ export default function AboutPage() {
             <p>Viele junge Menschen wünschen sich eine eigene Wohnung oder ein eigenes Haus, wissen aber nicht, wo sie anfangen sollen. Wie viel Eigenkapital ist nötig? Was kostet der Kauf wirklich? Und wann ist der richtige Zeitpunkt?</p>
             <p>Immobilien-Startklar Kassel gibt darauf verständliche Antworten: mit einem kostenlosen Check, Rechnern, Ratgeberartikeln und, wenn du möchtest, einem persönlichen Gespräch.</p>
             <h2>Wer dahintersteht</h2>
-            <p>Das Projekt wird von einem selbstständigen Finanzberater und Versicherungsmakler aus der Region betrieben. Immobilien-Startklar Kassel ist eine eigenständige Themenmarke. Alle Pflichtangaben zu Person, Erlaubnissen und Registrierung findest du im <a href="/impressum">Impressum</a>.</p>
-            <p className="placeholder-mark">{operator.affiliationNotice}</p>
+            <p>Das Projekt wird von einem gebundenen Vermittler aus der Region Kassel betrieben. Immobilien-Startklar Kassel ist eine eigenständige Themenmarke. Alle Pflichtangaben zu Person, Erlaubnissen und Registrierung findest du im <a href="/impressum">Impressum</a>.</p>
           </div>
           <ul className="grid gap-4 sm:grid-cols-2">
             {values.map((v) => (

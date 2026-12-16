@@ -28,7 +28,7 @@ export default function PrivacyPage() {
           <p>Wir verarbeiten so wenige Daten wie möglich. Der Immobilien-Startklar-Check und die Rechner werden <strong>vollständig in deinem Browser</strong> berechnet; deine Eingaben werden nicht übertragen, solange du keine Anfrage absendest. Wir setzen keine Werbe- oder Tracking-Cookies ein.</p>
 
           <h2>3. Hosting und Server-Logfiles</h2>
-          <p>Die Website wird gehostet bei <P>[PLATZHALTER: Hosting-Anbieter, z. B. Vercel Inc. – Region, AVV, Drittlandtransfer/Garantien]</P>. Beim Aufruf werden technisch notwendige Daten (u. a. IP-Adresse, Zeitpunkt, aufgerufene Seite, Browser) in Server-Logs verarbeitet, um die Website auszuliefern und abzusichern (Art. 6 Abs. 1 lit. f DSGVO). Speicherdauer: <P>[PLATZHALTER: laut Hoster]</P>.</p>
+          <p>Die Website wird bei der Vercel Inc. (USA) gehostet, Serverstandort Frankfurt am Main. Die Datenbank betreibt die Neon Inc. (USA), ebenfalls mit Serverstandort Frankfurt am Main. <P>[PLATZHALTER: Auftragsverarbeitungsverträge abschließen und Garantie für Drittlandübermittlung angeben, z. B. EU-US Data Privacy Framework oder Standardvertragsklauseln]</P> Beim Aufruf werden technisch notwendige Daten (u. a. IP-Adresse, Zeitpunkt, aufgerufene Seite, Browser) in Server-Logs verarbeitet, um die Website auszuliefern und abzusichern (Art. 6 Abs. 1 lit. f DSGVO). Speicherdauer: <P>[PLATZHALTER: laut Hoster]</P>.</p>
           <p>Zum Schutz vor Missbrauch (Rate-Limiting, Spam-Schutz) speichern wir IP-Adressen ausschließlich als gesalzenen, gekürzten Hashwert für maximal {retention.rateLimitDays} Tage.</p>
 
           <h2>4. Cookies und lokale Speicherung</h2>
@@ -46,7 +46,7 @@ export default function PrivacyPage() {
 
           <h2>6. E-Mail-Informationen (optional, Double-Opt-in)</h2>
           <p>Nur wenn du das optionale Häkchen setzt und den Bestätigungslink anklickst, senden wir dir gelegentlich Informationen (Art. 6 Abs. 1 lit. a DSGVO). Nicht bestätigte Anmeldungen werden nach {retention.pendingDoiDays} Tagen gelöscht. Abmeldung jederzeit.</p>
-          <p>E-Mail-Versand über: <P>[PLATZHALTER: SMTP-/E-Mail-Anbieter, AVV]</P></p>
+          <p>E-Mail-Versand über: Google (Gmail). <P>[PLATZHALTER: Für geschäftliche Nutzung ist ein Auftragsverarbeitungsvertrag nötig – mit privatem Gmail nicht möglich, mit Google Workspace schon. Anbieter, Vertragsgesellschaft und Drittlandübermittlung nach Entscheidung eintragen]</P></p>
 
           <h2 id="ki-assistent">7. KI-Assistent</h2>
           <p>Der Chat-Assistent nutzt das KI-Modell Claude der Anthropic, PBC (USA) bzw. <P>[PLATZHALTER: zuständige Anthropic-Vertragsgesellschaft lt. Vertrag]</P>. Deine Chatnachrichten werden zur Erzeugung der Antwort an Anthropic übermittelt. Rechtsgrundlage: Art. 6 Abs. 1 lit. b bzw. f DSGVO (Beantwortung deiner Anfrage). Drittlandübermittlung: <P>[PLATZHALTER: Garantien prüfen – z. B. EU-U.S. Data Privacy Framework-Zertifizierung bzw. Standardvertragsklauseln; AVV/DPA mit Anthropic abschließen; Aufbewahrungsfristen bei Anthropic laut Vertrag angeben]</P>.</p>

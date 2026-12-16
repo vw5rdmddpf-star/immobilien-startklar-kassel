@@ -26,41 +26,37 @@ export const site = {
 
 export const PLACEHOLDER = "[PLATZHALTER]";
 
-/** Betreiberangaben für Impressum, Datenschutz und Erstinformation. */
+/** Betreiberangaben für Impressum, Datenschutz und Erstinformation (Stand: Angaben des Betreibers, 16.12.2026). */
 export const operator = {
-  name: "[PLATZHALTER: Vor- und Nachname]",
-  businessDescription:
-    "Selbstständiger Finanzberater und Versicherungsmakler [PLATZHALTER: exakte Bezeichnung lt. Gewerbeerlaubnis prüfen]",
-  street: "[PLATZHALTER: Straße und Hausnummer, ladungsfähige Anschrift]",
-  zipCity: "[PLATZHALTER: PLZ Ort]",
-  email: "[PLATZHALTER: E-Mail-Adresse]",
-  phone: "[PLATZHALTER: Telefonnummer]",
-  vatId: "[PLATZHALTER: USt-IdNr., falls vorhanden – sonst Zeile entfernen]",
-  /** Erlaubnisse nach GewO – nur tatsächlich vorhandene angeben! */
+  name: "Malik Said",
+  businessDescription: "Gebundener Vermittler",
+  street: "Karl-Marx-Str. 36",
+  zipCity: "34233 Fuldatal",
+  email: "maliksaid410@gmail.com",
+  phone: "0176 72461837",
+  phoneHref: "+4917672461837",
+  /** Keine USt-IdNr. vorhanden → Abschnitt wird im Impressum nicht angezeigt. */
+  vatId: null as string | null,
+  /** Tätigkeiten laut Eintrag im Vermittlerregister – nur tatsächlich eingetragene angeben! */
   permits: [
     {
-      label: "Versicherungsmakler mit Erlaubnis nach § 34d Abs. 1 GewO",
-      registerNo: "[PLATZHALTER: D-XXXX-XXXXX-XX]",
-    },
-    {
-      label:
-        "Immobiliardarlehensvermittler mit Erlaubnis nach § 34i Abs. 1 GewO (nur falls erteilt)",
-      registerNo: "[PLATZHALTER: D-W-XXX-XXXX-XX]",
-    },
-    {
-      label:
-        "Finanzanlagenvermittler mit Erlaubnis nach § 34f Abs. 1 GewO (nur falls erteilt)",
-      registerNo: "[PLATZHALTER: D-F-XXX-XXXX-XX]",
+      label: "Gebundener Versicherungsvermittler nach § 34d Abs. 7 GewO [PLATZHALTER: Bezeichnung exakt wie im Vermittlerregister]",
+      registerNo: "[PLATZHALTER: Registrierungsnummer D-XXXX-XXXXX-XX]",
     },
   ],
-  permitAuthority:
-    "[PLATZHALTER: zuständige Erlaubnisbehörde, i. d. R. IHK – Name und Anschrift]",
+  /** Registrierungsstelle (gebundene Vermittler benötigen keine eigene Erlaubnis, werden aber über die IHK registriert). */
+  registrationAuthority: "IHK Kassel-Marburg, Kurfürstenstraße 9, 34117 Kassel",
   register:
     "Vermittlerregister des Deutschen Industrie- und Handelskammertages (DIHK), www.vermittlerregister.info",
-  /** Hinweis auf Vertriebszugehörigkeit – Formulierung mit tecis-Compliance abstimmen. */
-  affiliationNotice:
-    "[PLATZHALTER: Formulierung zur Tätigkeit im Vertrieb der tecis Finanzdienstleistungen AG – nur nach Freigabe durch tecis-Compliance verwenden]",
-  responsibleForContent: "[PLATZHALTER: Name, Anschrift (Verantwortlich nach § 18 Abs. 2 MStV)]",
+  /**
+   * Angabe des Unternehmens, für das als gebundener Vermittler gehandelt wird bzw. das die Haftung
+   * übernimmt. Auf Wunsch des Betreibers wird tecis in Werbung und Texten nicht genannt. Ob diese
+   * Pflichtangabe im Impressum/in der Erstinformation entfallen darf, MUSS mit tecis-Compliance bzw.
+   * Rechtsberatung geklärt werden – siehe docs/COMPLIANCE-CHECKLISTE.md.
+   */
+  liabilityNotice:
+    "[PLATZHALTER: Pflichtangabe zum Unternehmen, für das die Vermittlung erfolgt bzw. das die Haftung übernimmt – Formulierung mit tecis-Compliance klären]",
+  responsibleForContent: "Malik Said, Karl-Marx-Str. 36, 34233 Fuldatal",
 } as const;
 
 export const nav = [

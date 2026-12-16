@@ -29,6 +29,6 @@ export const faqs: { q: string; a: string }[] = [
   },
   {
     q: "Wer steckt hinter Immobilien-Startklar Kassel?",
-    a: "Ein selbstständiger Finanzberater und Versicherungsmakler aus der Region. Alle Pflichtangaben findest du im Impressum.",
+    a: "Ein gebundener Vermittler aus der Region Kassel. Alle Pflichtangaben findest du im Impressum.",
   },
 ];
