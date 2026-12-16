@@ -12,8 +12,8 @@ Legende: ☐ offen · Verantwortlich: **B** = Betreiber, **R** = Rechtsberatung,
 |---|---|---|---|
 | ☐ | Impressum nach § 5 DDG: Name, Anschrift, E-Mail, Telefon eingetragen (keine USt-IdNr.) – Anschrift der IHK Kassel-Marburg und Schlichtungsstellen gegen offizielle Quellen prüfen | B, R | `src/config/site.ts`, `/impressum` |
 | ☐ | Verantwortlicher nach § 18 Abs. 2 MStV für redaktionelle Inhalte (Ratgeber, Social) | B, R | `site.ts → responsibleForContent` |
-| ☐ | Registrierungsnummer aus dem Vermittlerregister eintragen; prüfen, ob neben Versicherungsvermittlung weitere Tätigkeiten (z. B. Immobiliardarlehen) eingetragen sind – nur diese nennen | B, R |
-| ☐ | Angabe zu Beteiligungen (über 10 % an/von Versicherungsunternehmen) – vermutlich „keine“ | B | `site.ts → permits` |
+| ☐ | **Registrierung im Vermittlerregister liegt laut Betreiber noch nicht vor (Stand 16.12.2026). Ohne Registrierung keine Vermittlungstätigkeit und keine Veröffentlichung.** Danach Registrierungsnummer eintragen; prüfen, ob neben Versicherungsvermittlung weitere Tätigkeiten (z. B. Immobiliardarlehen) eingetragen sind – nur diese nennen | B, R |
+| ☑ | Angabe zu Beteiligungen: laut Betreiber keine – im Impressum eingetragen | B | `site.ts → permits` |
 | ☐ | Registernummern im Vermittlerregister (DIHK) korrekt, zuständige IHK/Erlaubnisbehörde genannt | B | `site.ts` |
 | ☐ | Statusangaben/Erstinformation nach § 15 VersVermV und § 15 ImmVermV (bzw. geltende Fassung): Bereitstellung beim ersten Geschäftskontakt sicherstellen | B, C | Prozess im Erstgespräch |
 | ☐ | Schlichtungsstellen (z. B. Versicherungsombudsmann/Ombudsmann Private Kranken- und Pflegeversicherung) und Hinweis zu Verbraucherstreitbeilegung (§ 36 VSBG) prüfen | R | `/impressum` |

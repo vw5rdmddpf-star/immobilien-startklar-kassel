@@ -38,7 +38,7 @@ export default function ImprintPage() {
           <p>Registrierung: {operator.register}</p>
           <p><span className="placeholder-mark">{operator.liabilityNotice}</span></p>
           <p>Berufsrechtliche Regelungen: § 34d GewO, §§ 59–68 VVG, Versicherungsvermittlungsverordnung (VersVermV). Einsehbar u. a. unter www.gesetze-im-internet.de. <span className="placeholder-mark">[PLATZHALTER: ergänzen, falls weitere Tätigkeiten (z. B. Immobiliardarlehensvermittlung) im Vermittlerregister eingetragen sind]</span></p>
-          <p>Beteiligungen: <span className="placeholder-mark">[PLATZHALTER: Angabe zu direkten/indirekten Beteiligungen über 10 % an Versicherungsunternehmen bzw. von Versicherungsunternehmen am Vermittler – oder „keine“]</span></p>
+          <p>Beteiligungen: Es bestehen keine direkten oder indirekten Beteiligungen von über 10 % der Stimmrechte oder des Kapitals an einem Versicherungsunternehmen. Kein Versicherungsunternehmen und kein Mutterunternehmen eines Versicherungsunternehmens hält eine direkte oder indirekte Beteiligung von über 10 % der Stimmrechte oder des Kapitals am Vermittler.</p>
 
           <h2>Schlichtungsstellen</h2>
           <p>Bei Streitigkeiten aus der Versicherungsvermittlung können folgende Schlichtungsstellen angerufen werden:</p>
