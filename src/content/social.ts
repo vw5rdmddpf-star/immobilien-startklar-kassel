@@ -195,8 +195,37 @@ const PHASE1_CTA: Record<string, string> = {
   [CTA.rechner]: "Rechne es mit deinen Zahlen nach und speichere dir das Video.",
   [CTA.termin]: "Welche Frage hast du zur ersten Immobilie? Schreib sie in die Kommentare – die Antwort kommt als Video.",
 };
+/** Für Bildposts/Karussells: gleiche Aussage ohne Video-Bezug. */
+const PHASE1_CTA_STATIC: Record<string, string> = {
+  [CTA.check]: "Speichern und deine eigenen Zahlen durchgehen.",
+  [CTA.rechner]: "Rechne es mit deinen Zahlen nach – und speicher dir den Post.",
+  [CTA.termin]: "Welche Frage hast du zur ersten Immobilie? Schreib sie in die Kommentare.",
+};
 export function phaseOneCta(item: SocialItem): string {
-  return PHASE1_CTA[item.cta] ?? item.cta;
+  const map = item.channel === "instagram" || item.channel === "carousel" ? PHASE1_CTA_STATIC : PHASE1_CTA;
+  return map[item.cta] ?? item.cta;
+}
+
+/**
+ * Phase-1-Fassungen für Beiträge, deren Originaltext ein Unterstützungs-/Beratungsangebot
+ * oder die (noch nicht veröffentlichte) Website bewirbt. Bis zur Registrierung gelten diese Texte.
+ */
+const PHASE1_TEXT: Record<string, { hook?: string; content?: string }> = {
+  "ig-16": {
+    hook: "Erste Immobilie in Nordhessen?",
+    content: "Hier gibt es Wissen für junge Menschen aus Kassel und Umgebung, die sich finanziell vorbereiten wollen – Schritt für Schritt, ohne Druck.",
+  },
+  "ig-26": {
+    content: "Sie prüft u. a., ob die Rate zu Einkommen und Ausgaben passt. Jede Bank hat eigene Kriterien – deshalb lohnt es sich, die eigenen Zahlen vorher zu kennen.",
+  },
+  "ig-30": {
+    content: "Immobilien-Startklar Kassel: Wissen zur ersten eigenen Immobilie – verständlich, kostenlos, ohne Verkaufsdruck.",
+  },
+};
+
+/** Beitrag in der Phase-1-Fassung (Text-Overrides + Phase-1-CTA). */
+export function phaseOneItem(item: SocialItem): SocialItem {
+  return { ...item, ...PHASE1_TEXT[item.id], cta: phaseOneCta(item) };
 }
 
 export const allSocial: SocialItem[] = [...instagramPosts, ...reels, ...tiktoks, ...carousels];

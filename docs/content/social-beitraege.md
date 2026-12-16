@@ -10,7 +10,7 @@
 
 Sondern mit einem Plan: Einnahmen, Ausgaben, Eigenkapital, Zeitrahmen. Wer seine Zahlen kennt, entscheidet entspannter.
 
-**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen – folge für Teil 2.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen.
 
 **CTA nach Registrierung:** Mach den kostenlosen Startklar-Check – Link in der Bio.
 
@@ -42,7 +42,7 @@ Sondern mit einem Plan: Einnahmen, Ausgaben, Eigenkapital, Zeitrahmen. Wer seine
 
 In 5 Jahren sind das 18.000 € – ohne Zinsen. Mit 5.000 € Start schon 23.000 €. (Unverbindliches Rechenbeispiel)
 
-**CTA Phase 1 (nur Wissen, sofort nutzbar):** Rechne es mit deinen Zahlen nach und speichere dir das Video.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Rechne es mit deinen Zahlen nach – und speicher dir den Post.
 
 **CTA nach Registrierung:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
 
@@ -138,7 +138,7 @@ Der Teil deiner Rate, mit dem du den Kredit zurückzahlst. Höhere Tilgung = sch
 
 Nicht pauschal. Eigentum bringt Kosten mit sich: Instandhaltung, Nebenkosten, Zinsen. Entscheidend sind deine Pläne und deine Zahlen.
 
-**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen – folge für Teil 2.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen.
 
 **CTA nach Registrierung:** Mach den kostenlosen Startklar-Check – Link in der Bio.
 
@@ -170,7 +170,7 @@ Für viele ist es lebensphasenbedingt die richtige Wahl. Wichtig ist, dass du be
 
 Bei 300.000 € Kaufpreis sind das 18.000 € – zusätzlich zum Kaufpreis. Plus Notar, Grundbuch, ggf. Makler.
 
-**CTA Phase 1 (nur Wissen, sofort nutzbar):** Rechne es mit deinen Zahlen nach und speichere dir das Video.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Rechne es mit deinen Zahlen nach – und speicher dir den Post.
 
 **CTA nach Registrierung:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
 
@@ -186,7 +186,7 @@ Bei 300.000 € Kaufpreis sind das 18.000 € – zusätzlich zum Kaufpreis. Plu
 
 In Hessen können je nach Makler rund 8–11 % des Kaufpreises zusammenkommen (Modellrechnung). Diese Kosten sollten idealerweise aus Eigenkapital kommen.
 
-**CTA Phase 1 (nur Wissen, sofort nutzbar):** Rechne es mit deinen Zahlen nach und speichere dir das Video.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Rechne es mit deinen Zahlen nach – und speicher dir den Post.
 
 **CTA nach Registrierung:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
 
@@ -218,7 +218,7 @@ Beim Kauf von Wohnungen/Einfamilienhäusern durch Verbraucher gilt seit Ende 202
 
 Bevor du nach Preisen schaust: Arbeitsweg, Anbindung, Infrastruktur und Wohnform klären. Die Lage kannst du später nicht ändern.
 
-**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen – folge für Teil 2.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen.
 
 **CTA nach Registrierung:** Mach den kostenlosen Startklar-Check – Link in der Bio.
 
@@ -250,7 +250,9 @@ Z. B. Grundstücksmarktbericht des Gutachterausschusses und Bodenrichtwerte. Ang
 
 Wir helfen jungen Menschen aus Kassel und Umgebung, sich finanziell vorzubereiten – Schritt für Schritt, ohne Druck.
 
-**CTA Phase 1 (nur Wissen, sofort nutzbar):** Welche Frage hast du zur ersten Immobilie? Schreib sie in die Kommentare – die Antwort kommt als Video.
+**Phase-1-Text (bis zur Registrierung verwenden):** Erste Immobilie in Nordhessen? Hier gibt es Wissen für junge Menschen aus Kassel und Umgebung, die sich finanziell vorbereiten wollen – Schritt für Schritt, ohne Druck.
+
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Welche Frage hast du zur ersten Immobilie? Schreib sie in die Kommentare.
 
 **CTA nach Registrierung:** Lass uns deinen Plan gemeinsam anschauen – unverbindlich, Link in der Bio.
 
@@ -266,7 +268,7 @@ Wir helfen jungen Menschen aus Kassel und Umgebung, sich finanziell vorzubereite
 
 Einnahmen – Fixkosten – Kredite – Sparrate = dein Puffer. Diese Zahl ist die Basis jeder Finanzplanung.
 
-**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen – folge für Teil 2.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen.
 
 **CTA nach Registrierung:** Mach den kostenlosen Startklar-Check – Link in der Bio.
 
@@ -362,7 +364,7 @@ Dach, Heizung, Fenster – als Eigentümer:in zahlst du selbst. Rücklagen einpl
 
 Einkommen, Schulden, Eigenkapital, Ziele: Ehrlich besprechen, bevor ihr gemeinsam kauft.
 
-**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen – folge für Teil 2.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen.
 
 **CTA nach Registrierung:** Mach den kostenlosen Startklar-Check – Link in der Bio.
 
@@ -378,7 +380,7 @@ Einkommen, Schulden, Eigenkapital, Ziele: Ehrlich besprechen, bevor ihr gemeinsa
 
 Startklar heißt: Du weißt, wo du stehst, was dir fehlt und was dein nächster Schritt ist.
 
-**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen – folge für Teil 2.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen.
 
 **CTA nach Registrierung:** Mach den kostenlosen Startklar-Check – Link in der Bio.
 
@@ -394,7 +396,7 @@ Startklar heißt: Du weißt, wo du stehst, was dir fehlt und was dein nächster 
 
 So wächst dein Eigenkapital, ohne dass du dich einschränken musst.
 
-**CTA Phase 1 (nur Wissen, sofort nutzbar):** Rechne es mit deinen Zahlen nach und speichere dir das Video.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Rechne es mit deinen Zahlen nach – und speicher dir den Post.
 
 **CTA nach Registrierung:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
 
@@ -410,7 +412,9 @@ So wächst dein Eigenkapital, ohne dass du dich einschränken musst.
 
 Sie prüft u. a., ob die Rate zu Einkommen und Ausgaben passt. Jede Bank hat eigene Kriterien.
 
-**CTA Phase 1 (nur Wissen, sofort nutzbar):** Welche Frage hast du zur ersten Immobilie? Schreib sie in die Kommentare – die Antwort kommt als Video.
+**Phase-1-Text (bis zur Registrierung verwenden):** Was macht die Bank mit deinen Zahlen? Sie prüft u. a., ob die Rate zu Einkommen und Ausgaben passt. Jede Bank hat eigene Kriterien – deshalb lohnt es sich, die eigenen Zahlen vorher zu kennen.
+
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Welche Frage hast du zur ersten Immobilie? Schreib sie in die Kommentare.
 
 **CTA nach Registrierung:** Lass uns deinen Plan gemeinsam anschauen – unverbindlich, Link in der Bio.
 
@@ -458,7 +462,7 @@ Einmal im Jahr eine Datenkopie anfordern (Art. 15 DSGVO) und prüfen, ob alles s
 
 Wer erst plant, wenn das Traumobjekt da ist, steht unter Zeitdruck. Heute starten!
 
-**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen – folge für Teil 2.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen.
 
 **CTA nach Registrierung:** Mach den kostenlosen Startklar-Check – Link in der Bio.
 
@@ -474,7 +478,9 @@ Wer erst plant, wenn das Traumobjekt da ist, steht unter Zeitdruck. Heute starte
 
 Immobilien-Startklar Kassel: Check, Rechner und Wissen – kostenlos und unverbindlich.
 
-**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen – folge für Teil 2.
+**Phase-1-Text (bis zur Registrierung verwenden):** Für Kassel. Für dich. Für deinen Plan. Immobilien-Startklar Kassel: Wissen zur ersten eigenen Immobilie – verständlich, kostenlos, ohne Verkaufsdruck.
+
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen.
 
 **CTA nach Registrierung:** Mach den kostenlosen Startklar-Check – Link in der Bio.
 
@@ -1464,7 +1470,7 @@ Warum & Zeitrahmen klären · Finanzen im Überblick · Eigenkapital aufbauen ·
 6. Suche & Lage
 7. Finanzierung & Notar
 
-**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen – folge für Teil 2.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen.
 
 **CTA nach Registrierung:** Mach den kostenlosen Startklar-Check – Link in der Bio.
 
@@ -1487,7 +1493,7 @@ Grunderwerbsteuer: 6 % · Notar: ca. 1,5 % (Erfahrungswert) · Grundbuch: ca. 0,
 5. Beispiel 300.000 € – Modellrechnung
 6. Tipp: aus Eigenkapital zahlen
 
-**CTA Phase 1 (nur Wissen, sofort nutzbar):** Rechne es mit deinen Zahlen nach und speichere dir das Video.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Rechne es mit deinen Zahlen nach – und speicher dir den Post.
 
 **CTA nach Registrierung:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
 
@@ -1512,7 +1518,7 @@ Ziel festlegen · Zuerst sparen · Notgroschen trennen · Fixkosten checken · G
 7. Förderungen prüfen lassen
 8. Sparweg zum Zeitrahmen
 
-**CTA Phase 1 (nur Wissen, sofort nutzbar):** Rechne es mit deinen Zahlen nach und speichere dir das Video.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Rechne es mit deinen Zahlen nach – und speicher dir den Post.
 
 **CTA nach Registrierung:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
 
@@ -1559,7 +1565,7 @@ Wie lange bleibe ich? · Wie stabil ist mein Leben? · Kenne ich alle Eigentumsk
 4. Spare ich als Mieter:in konsequent?
 5. Was ist mir emotional wichtig?
 
-**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen – folge für Teil 2.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen.
 
 **CTA nach Registrierung:** Mach den kostenlosen Startklar-Check – Link in der Bio.
 
@@ -1628,7 +1634,7 @@ Arbeitsweg · Anbindung · Infrastruktur · Wohnform · Zukunftsperspektive
 4. Wohnform
 5. Zukunftsperspektive
 
-**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen – folge für Teil 2.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen.
 
 **CTA nach Registrierung:** Mach den kostenlosen Startklar-Check – Link in der Bio.
 
@@ -1650,7 +1656,7 @@ Offen über Geld reden · Ziele abstimmen · Eigentumsanteile klären · Absiche
 4. Absicherung bedenken
 5. Gemeinsam sparen
 
-**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen – folge für Teil 2.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Speichern und deine eigenen Zahlen durchgehen.
 
 **CTA nach Registrierung:** Mach den kostenlosen Startklar-Check – Link in der Bio.
 
@@ -1672,7 +1678,7 @@ Ziel festlegen · Zeitraum bestimmen · Lücke ÷ Monate · Beispiel: 24.000 €
 4. Beispiel: 24.000 € ÷ 48 = 500 €
 5. Zu hoch? Stellschrauben
 
-**CTA Phase 1 (nur Wissen, sofort nutzbar):** Rechne es mit deinen Zahlen nach und speichere dir das Video.
+**CTA Phase 1 (nur Wissen, sofort nutzbar):** Rechne es mit deinen Zahlen nach – und speicher dir den Post.
 
 **CTA nach Registrierung:** Rechne es selbst aus: Eigenkapitalrechner – Link in der Bio.
 

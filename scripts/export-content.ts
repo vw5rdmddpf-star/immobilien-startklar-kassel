@@ -8,7 +8,7 @@
  */
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { allSocial, channelLabel, editorialCalendar, phaseOneCta, themes, type SocialItem } from "../src/content/social";
+import { allSocial, channelLabel, editorialCalendar, phaseOneCta, phaseOneItem, themes, type SocialItem } from "../src/content/social";
 import { campaigns, landingVariants } from "../src/content/campaigns";
 import { articles } from "../src/content/articles";
 
@@ -68,6 +68,8 @@ for (const [ch, items] of byChannel) {
   for (const i of items) {
     md += `### ${i.id} · ${themes[i.theme].label}\n\n**Hook:** ${i.hook}\n\n${i.content}\n\n`;
     if (i.slides?.length) md += i.slides.map((s, n) => `${n + 1}. ${s}`).join("\n") + "\n\n";
+    const p1 = phaseOneItem(i);
+    if (p1.hook !== i.hook || p1.content !== i.content) md += `**Phase-1-Text (bis zur Registrierung verwenden):** ${p1.hook} ${p1.content}\n\n`;
     md += `**CTA Phase 1 (nur Wissen, sofort nutzbar):** ${phaseOneCta(i)}\n\n**CTA nach Registrierung:** ${i.cta}\n\n**Bildidee:** ${i.imageIdea}\n\n**Hashtags:** ${i.hashtags.join(" ")}\n\n---\n\n`;
   }
 }
