@@ -39,6 +39,17 @@ const covers = [
   { id: "reel-09", kicker: "Eigenkapital", title: "Notgroschen\noder Eigenkapital?\n*Beides!*", sub: "Erst die Reserve, dann das Ziel" },
   { id: "tt-10", kicker: "Erste Immobilie", title: "5 Dinge, die du\n*vorher* wissen\nsolltest", sub: "Speichern & teilen" },
   { id: "reel-10", kicker: "Immobilien-Startklar", title: "Was *startklar*\nwirklich\nbedeutet", sub: "Zahlen · Lücken · nächster Schritt" },
+  // Teil 3 (DREHBUECHER-PHASE-1-TEIL-3.md)
+  { id: "reel-11", kicker: "Kaufnebenkosten Hessen", title: "*6 %* Steuer.\nWas heißt das\nin Euro?", sub: "Grunderwerbsteuer Hessen · 3 Beispiele" },
+  { id: "reel-12", kicker: "Finanzierung verstehen", title: "Tilgung\n1 % *vs.* 3 %", sub: "Was sich wirklich ändert" },
+  { id: "reel-13", kicker: "Mieten oder Kaufen", title: "Die Frage\n*vor* jedem Kauf", sub: "Keine Finanzfrage" },
+  { id: "reel-14", kicker: "Häufige Fehler", title: "„Das passt\nschon *irgendwie*.“", sub: "Der teuerste Satz beim Kauf" },
+  { id: "reel-15", kicker: "Checkliste", title: "6 *Unterlagen*,\ndie du oft\nbrauchst", sub: "Früh sammeln spart Stress" },
+  { id: "tt-11", kicker: "Quiz", title: "Grunderwerb-\nsteuer Hessen:\n*wie hoch?*", sub: "A · B · C – rate mit!" },
+  { id: "tt-12", kicker: "Finanzierung verstehen", title: "Was die Bank\n*wirklich*\nwissen will", sub: "5 Punkte" },
+  { id: "tt-13", kicker: "Mieten oder Kaufen", title: "Miete *=* Rate?\nDer Vergleich\nhinkt", sub: "Alle Kosten auf die Waage" },
+  { id: "tt-14", kicker: "Häufige Fehler", title: "Bitte nicht:\n*Dispo* als\nPuffer", sub: "Warum das teuer wird" },
+  { id: "tt-15", kicker: "Bankdeutsch → Deutsch", title: "Was ist eine\n*Selbstauskunft*?", sub: "Zwei Wörter, zwei Bedeutungen" },
 ];
 
 const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
@@ -79,6 +90,13 @@ const page = await browser.newPage({ viewport: { width: 1080, height: 1920 }, de
 for (const c of covers) {
   await page.setContent(html(c), { waitUntil: "networkidle" });
   await page.evaluate(() => document.fonts.ready);
+  const tooWide = await page.evaluate(() => {
+    const h = document.querySelector("h1");
+    const r = document.createRange();
+    r.selectNodeContents(h);
+    return r.getBoundingClientRect().right > 1080 - 40;
+  });
+  if (tooWide) throw new Error(`${c.id}: Titel zu breit – Zeilenumbruch anpassen`);
   await page.screenshot({ path: join(out, `${c.id}.png`) });
 }
 await browser.close();
