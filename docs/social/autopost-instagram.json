@@ -82,27 +82,27 @@
     {
       "date": "2027-01-25",
       "id": "reel-16",
-      "approved": false
+      "approved": true
     },
     {
       "date": "2027-01-27",
       "id": "reel-17",
-      "approved": false
+      "approved": true
     },
     {
       "date": "2027-01-29",
       "id": "reel-18",
-      "approved": false
+      "approved": true
     },
     {
       "date": "2027-02-01",
       "id": "reel-19",
-      "approved": false
+      "approved": true
     },
     {
       "date": "2027-02-03",
       "id": "reel-20",
-      "approved": false
+      "approved": true
     }
   ]
 }

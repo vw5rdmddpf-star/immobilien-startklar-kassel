@@ -39,7 +39,7 @@
 | Di 26.01.2027, 18:30 | `tt-14.mp4` | Bitte nicht: Dispo als Puffer |
 | Do 28.01.2027, 18:30 | `tt-15.mp4` | Was ist eigentlich eine Selbstauskunft? |
 
-## Paket: hochladen am Fr 29.01.2027 *(noch nicht freigegeben)*
+## Paket: hochladen am Fr 29.01.2027
 
 | Veröffentlichung | Video | Titel |
 |---|---|---|
