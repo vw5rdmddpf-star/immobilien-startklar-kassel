@@ -103,12 +103,83 @@ function sceneHtml(video, idx) {
 </body></html>`;
 }
 
-/** Szenendauer: Drehbuch-Zeit, aber mindestens so lang, dass man den Untertitel lesen kann. */
+/** Szenendauer ohne Stimme: Drehbuch-Zeit, aber mindestens so lang, dass man den Untertitel lesen kann. */
 const sceneSeconds = (row) => Math.max(row.to - row.from, row.speech.length / READ_CPS + 0.8, 2);
+
+/* ------------------------------ Stimme & Musik ------------------------------ */
+// Sprachausgabe mit Piper (lokal, Open Source). Stimme „Thorsten“ (CC0), siehe docs/social/POSTEN.md.
+const PIPER_PY = process.env.PIPER_PY;
+const PIPER_MODEL = process.env.PIPER_MODEL;
+export const VOICE = Boolean(PIPER_PY && PIPER_MODEL);
+/** Transparenzhinweis in der Caption (synthetische Stimme). */
+export const VOICE_NOTE = "🔊 Stimme: KI-generiert (Text-to-Speech) · Musik: eigene Komposition";
+const LEAD = 0.25; // Pause vor dem Sprechen
+const TAIL = 0.5; // Pause nach dem Sprechen
+
+/** Schreibweisen, die eine Sprachausgabe falsch vorlesen würde. */
+export function spoken(text) {
+  return text
+    .replace(/[„“"]/g, "")
+    .replace(/deine:n (\p{L}+):in\b/gu, "deinen $1 oder deine $1in")
+    .replace(/deine:n/g, "deinen")
+    .replace(/jede:r/g, "jeder")
+    .replace(/(\p{L}+):innen/gu, "$1innen und $1")
+    .replace(/(\p{L}+):in\b/gu, "$1in oder $1")
+    .replace(/\bz\. B\./g, "zum Beispiel")
+    .replace(/\bu\. a\./g, "unter anderem")
+    .replace(/\bggf\./g, "gegebenenfalls")
+    .replace(/\bca\./g, "circa")
+    .replace(/\bDSGVO\b/g, "D S G V O")
+    .replace(/\bSCHUFA\b/g, "Schufa")
+    .replace(/\bBORIS\b/g, "Boris")
+    .replace(/(\d+),(\d{2}) Euro/g, "$1 Euro $2")
+    .replace(/(\d+(?:,\d+)?) ?%/g, "$1 Prozent")
+    .replace(/(\d[\d.]*) ?€/g, "$1 Euro")
+    .replace(/…/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+const probe = (file) =>
+  Number(execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", file]).toString().trim());
+
+/** Spricht alle Szenen ein, liefert Dauer je Szene und eine fertige Sprachspur (48 kHz, Stereo). */
+function voiceTrack(video, tmp) {
+  const durations = [];
+  const parts = [];
+  video.rows.forEach((row, i) => {
+    const part = join(tmp, `v${String(i).padStart(2, "0")}.wav`);
+    if (row.speech) {
+      const raw = join(tmp, `raw${i}.wav`);
+      execFileSync(PIPER_PY, ["-m", "piper", "-m", PIPER_MODEL, "-f", raw, "--length-scale", "0.92"], { input: spoken(row.speech), stdio: ["pipe", "ignore", "ignore"] });
+      const d = Math.max(probe(raw) + LEAD + TAIL, 1.8);
+      execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-i", raw, "-af", `adelay=${LEAD * 1000}:all=1,apad=whole_dur=${d}`, "-ar", "48000", "-ac", "2", part]);
+      durations.push(d);
+    } else {
+      const d = Math.max(row.to - row.from, 2);
+      execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-f", "lavfi", "-i", `anullsrc=r=48000:cl=stereo`, "-t", String(d), part]);
+      durations.push(d);
+    }
+    parts.push(`file '${part}'`);
+  });
+  const list = join(tmp, "voice.txt");
+  writeFileSync(list, parts.join("\n"));
+  const track = join(tmp, "voice.wav");
+  execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", list, "-c", "copy", track]);
+  return { durations, track };
+}
+
+/** Wählt eine der selbst komponierten Musikspuren (docs/social/audio, erzeugt mit social-music.py). */
+function musicFor(id) {
+  const n = [...id].reduce((a, c) => a + c.charCodeAt(0), 0) % 2;
+  return join(docs, "audio", `musik-${n + 1}.wav`);
+}
 
 /* ---------------------------------- Render ---------------------------------- */
 async function render(page, video, tmp) {
   const list = [];
+  const voice = VOICE ? voiceTrack(video, tmp) : null;
+  const dur = (i) => (voice ? voice.durations[i] : sceneSeconds(video.rows[i]));
   for (let i = 0; i < video.rows.length; i++) {
     await page.setContent(sceneHtml(video, i), { waitUntil: "networkidle" });
     await page.evaluate(() => document.fonts.ready);
@@ -134,7 +205,7 @@ async function render(page, video, tmp) {
       await page.evaluate((ms) => document.getAnimations().forEach((a) => { a.pause(); a.currentTime = ms; }), t);
       const file = join(tmp, `s${String(i).padStart(2, "0")}_${String(f).padStart(2, "0")}.png`);
       await page.screenshot({ path: file });
-      const hold = f < ENTER_FRAMES ? 1 / FPS : sceneSeconds(video.rows[i]) - ENTER_FRAMES / FPS;
+      const hold = f < ENTER_FRAMES ? 1 / FPS : dur(i) - ENTER_FRAMES / FPS;
       list.push(`file '${file}'\nduration ${hold.toFixed(4)}`);
     }
   }
@@ -143,19 +214,32 @@ async function render(page, video, tmp) {
   const listFile = join(tmp, "list.txt");
   writeFileSync(listFile, list.join("\n"));
   const mp4 = join(outDir, `${video.id}.mp4`);
+  const total = video.rows.reduce((t, _, i) => t + dur(i), 0);
+  const audioArgs = voice
+    ? [
+        "-stream_loop", "-1", "-i", musicFor(video.id),
+        "-i", voice.track,
+        "-filter_complex",
+        `[2:a]loudnorm=I=-15:TP=-1.5:LRA=7,aresample=48000,asplit=2[v1][v2];` +
+          `[1:a]volume=0.16,atrim=0:${total.toFixed(2)},afade=t=in:d=0.8,afade=t=out:st=${Math.max(total - 1.5, 0).toFixed(2)}:d=1.5[m];` +
+          `[m][v1]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[md];` +
+          `[md][v2]amix=inputs=2:normalize=0,alimiter=limit=0.95[a]`,
+        "-map", "0:v", "-map", "[a]",
+      ]
+    : ["-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=48000"];
   execFileSync("ffmpeg", [
     "-y", "-loglevel", "error",
     "-f", "concat", "-safe", "0", "-i", listFile,
-    "-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100",
+    ...audioArgs,
     "-vf", `fps=${FPS},format=yuv420p`,
     "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-profile:v", "high", "-movflags", "+faststart",
-    "-c:a", "aac", "-b:a", "128k", "-shortest",
+    "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-t", total.toFixed(2),
     mp4,
   ]);
-  const seconds = video.rows.reduce((s, r) => s + sceneSeconds(r), 0);
+  const seconds = total;
   writeFileSync(
     join(outDir, `${video.id}.txt`),
-    `${video.channel} ${video.id} – ${video.title}\nLänge: ca. ${Math.round(seconds)} s\n\nCaption:\n${video.caption.replace(/\*/g, "")}\n\n${video.hashtags}\n`,
+    `${video.channel} ${video.id} – ${video.title}\nLänge: ca. ${Math.round(seconds)} s\n\nCaption:\n${video.caption.replace(/\*/g, "")}${voice ? `\n${VOICE_NOTE}` : ""}\n\n${video.hashtags}\n`,
   );
   return seconds;
 }

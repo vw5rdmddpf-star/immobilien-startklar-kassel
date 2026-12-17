@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { buildCaption, selectDue, todayBerlin } from "../scripts/instagram-autopost.mjs";
-import { parseScripts } from "../scripts/social-videos.mjs";
+import { parseScripts, spoken } from "../scripts/social-videos.mjs";
 
 const plan = {
   posts: [
@@ -36,5 +36,14 @@ describe("Instagram-Autopost", () => {
       .flatMap((f) => parseScripts(readFileSync(join(dir, f), "utf8")));
     expect(videos.length).toBe(40);
     for (const v of videos) expect(() => buildCaption(v)).not.toThrow();
+  });
+  it("Captions enthalten den Hinweis auf die KI-Stimme", () => {
+    expect(buildCaption({ id: "x", caption: "Text", hashtags: "#a" })).toContain("KI-generiert");
+  });
+  it("Sprechtext wird für die Sprachausgabe aufbereitet", () => {
+    expect(spoken("Schick das an deine:n Partner:in.")).toBe("Schick das an deinen Partner oder deine Partnerin.");
+    expect(spoken("Als Mieter:in zahlen Mieter:innen")).toBe("Als Mieterin oder Mieter zahlen Mieterinnen und Mieter");
+    expect(spoken("Kaffee für 3,40 Euro – z. B. 6 %")).toBe("Kaffee für 3 Euro 40 – zum Beispiel 6 Prozent");
+    expect(spoken("„Das passt schon irgendwie.“")).toBe("Das passt schon irgendwie.");
   });
 });

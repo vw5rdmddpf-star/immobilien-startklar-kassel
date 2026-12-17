@@ -19,7 +19,7 @@
  */
 import { existsSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { parseScripts } from "./social-videos.mjs";
+import { parseScripts, VOICE_NOTE } from "./social-videos.mjs";
 
 const root = process.cwd();
 const social = join(root, "docs", "social");
@@ -41,7 +41,8 @@ export function selectDue(plan, log, { today, id } = {}) {
 
 export function buildCaption(video) {
   const caption = video.caption.replace(/\*/g, "").trim();
-  const text = `${caption}\n\n${video.hashtags.trim()}`;
+  // Transparenz: Videos haben eine synthetische Stimme (Text-to-Speech) und eigene Musik
+  const text = `${caption}\n${VOICE_NOTE}\n\n${video.hashtags.trim()}`;
   if (text.length > 2200) throw new Error(`${video.id}: Caption länger als 2.200 Zeichen`);
   const hit = PHASE1_BLOCKLIST.find((re) => re.test(text));
   if (hit) throw new Error(`${video.id}: Caption enthält in Phase 1 unzulässige Formulierung (${hit})`);

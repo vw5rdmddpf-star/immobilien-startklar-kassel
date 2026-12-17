@@ -73,6 +73,23 @@ Das Video wird direkt hochgeladen, es muss nicht öffentlich im Netz liegen. Jed
 Über die TikTok-Schnittstelle werden Videos erst nach einer Prüfung (Audit) der App durch TikTok öffentlich veröffentlicht,
 vorher nur privat. Bis dahin TikTok über Weg A planen.
 
+## Stimme & Musik
+
+Die Videos haben eine **synthetische Stimme**, die den Sprechtext aus dem Drehbuch vorliest, und **leise Hintergrundmusik**.
+
+- **Stimme:** Piper (Open-Source-Sprachausgabe, läuft lokal) mit der Stimme „Thorsten“ (Lizenz CC0, frei nutzbar).
+  Modell: `voice-de-thorsten-low.tar.gz` aus den GitHub-Releases von `rhasspy/piper` (v0.0.2), Python-Paket `piper-tts`.
+- **Musik:** selbst komponiert per Skript (`python3 scripts/social-music.py` → `docs/social/audio/musik-*.wav`) – keine fremden Samples, keine Lizenzkosten.
+- **Mischung:** Stimme auf ca. −15 LUFS normalisiert, Musik deutlich leiser und beim Sprechen automatisch abgesenkt.
+- **Transparenz:** Jede Caption enthält „🔊 Stimme: KI-generiert (Text-to-Speech) · Musik: eigene Komposition“.
+  Beim Posten in der App zusätzlich das Label **„KI-Info“** setzen, wenn Instagram/TikTok es anbietet.
+
+Videos mit Stimme erzeugen:
+```
+PIPER_PY=<venv>/bin/python PIPER_MODEL=<pfad>/de-thorsten-low.onnx node scripts/social-videos.mjs [ids]
+```
+Ohne `PIPER_PY`/`PIPER_MODEL` entstehen Videos ohne Ton (wie bisher).
+
 ## Nach dem Posten
 
 - Kommentare beantworten: nur allgemeines Wissen, keine individuelle Beratung (Antwortvorlage in `PROFILE.md`).
