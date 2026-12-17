@@ -6,6 +6,8 @@ name: Instagram-Autopost
 on:
   schedule:
     - cron: "17 17 * * *"
+    # Ersatzlauf, falls GitHub den ersten Lauf verspätet oder auslässt (doppelt gepostet wird nie: Protokoll)
+    - cron: "47 19 * * *"
   workflow_dispatch:
     inputs:
       mode:
