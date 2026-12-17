@@ -56,10 +56,15 @@ function loadVideos() {
 
 /* --------------------------------- API ---------------------------------- */
 function api() {
-  const token = process.env.IG_ACCESS_TOKEN;
-  const userId = process.env.IG_USER_ID;
+  const token = (process.env.IG_ACCESS_TOKEN ?? "").replace(/\s+/g, "").replace(/^["']|["']$/g, "");
+  const userId = (process.env.IG_USER_ID ?? "").trim();
   const version = process.env.IG_API_VERSION || "v23.0";
   if (!token || !userId) throw new Error("IG_ACCESS_TOKEN und IG_USER_ID müssen als GitHub-Secrets gesetzt sein.");
+  if (!/^\d+$/.test(userId)) throw new Error("IG_USER_ID muss eine reine Zahl sein (die Instagram-User-ID aus der Meta-App).");
+  if (/^EAA/.test(token))
+    throw new Error("IG_ACCESS_TOKEN ist ein Facebook-Schlüssel. Benötigt wird ein Instagram-Schlüssel aus „API-Einrichtung mit Instagram-Login“ (beginnt mit IG).");
+  if (!/^IG/.test(token))
+    throw new Error("IG_ACCESS_TOKEN sieht nicht wie ein Instagram-Zugriffsschlüssel aus (dieser beginnt mit IG). Evtl. App-ID oder App-Geheimcode eingetragen?");
   const base = `https://graph.instagram.com/${version}`;
   async function call(method, path, params = {}) {
     const url = new URL(`${base}${path}`);
