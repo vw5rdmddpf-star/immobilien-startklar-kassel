@@ -91,8 +91,16 @@ async function check() {
     console.log(`Zugang ok: @${me.username} (${me.account_type ?? "Kontotyp unbekannt"}), user_id ${me.user_id}`);
     return;
   }
-  const me = await call("GET", "/me", { fields: "id,name" });
-  console.log(`Facebook-Nutzer erkannt (ID ${me.id}).`);
+  // Gültigkeit und Berechtigungen anzeigen (der Schlüssel selbst wird nie ausgegeben)
+  const dbg = await call("GET", "/debug_token", { input_token: api().token }).catch(() => null);
+  if (dbg?.data) {
+    const exp = dbg.data.expires_at ? new Date(dbg.data.expires_at * 1000).toISOString().slice(0, 16).replace("T", " ") + " UTC" : "läuft nicht ab";
+    console.log(`Schlüssel gültig: ${dbg.data.is_valid ? "ja" : "NEIN"} · Ablauf: ${exp}`);
+    const scopes = dbg.data.scopes ?? [];
+    console.log(`Berechtigungen: ${scopes.join(", ") || "unbekannt"}`);
+    if (!scopes.some((sc) => /content_publish/.test(sc)))
+      console.log("WARNUNG: Berechtigung zum Veröffentlichen (…content_publish) fehlt – Posten wird scheitern.");
+  }
   try {
     const ig = await call("GET", `/${userId}`, { fields: "id,username" });
     console.log(`Zugang ok: @${ig.username} (Instagram-Konto ${ig.id})`);
