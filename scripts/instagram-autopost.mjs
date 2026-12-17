@@ -127,13 +127,26 @@ async function publishReel(video, file) {
     thumb_offset: "1500", // Cover-Frame nach 1,5 s (Szene 1 vollständig eingeblendet)
   });
   // 2) Videodatei hochladen
-  const uploadUrl = container.uri ?? `https://rupload.facebook.com/ig-api-upload/${version}/${container.id}`;
-  const up = await fetch(uploadUrl, {
-    method: "POST",
-    headers: { Authorization: `OAuth ${token}`, offset: "0", file_size: String(size) },
-    body: readFileSync(file),
-  });
-  if (!up.ok) throw new Error(`Upload fehlgeschlagen: ${up.status} ${(await up.text()).slice(0, 300)}`);
+  console.log(`Container angelegt (Felder: ${Object.keys(container).join(", ")})`);
+  const candidates = [...new Set([container.uri, `https://rupload.facebook.com/ig-api-upload/${version}/${container.id}`].filter(Boolean))];
+  const bytes = readFileSync(file);
+  let uploaded = false;
+  for (const uploadUrl of candidates) {
+    const u = new URL(uploadUrl);
+    console.log(`Upload an ${u.host}${u.pathname.replace(/\d{6,}/g, "<id>")} (${size} Bytes)`);
+    const up = await fetch(uploadUrl, {
+      method: "POST",
+      headers: { Authorization: `OAuth ${token}`, offset: "0", file_size: String(size), "Content-Type": "application/octet-stream" },
+      body: bytes,
+    });
+    const text = (await up.text()).slice(0, 400);
+    console.log(`Upload-Antwort: ${up.status} ${text}`);
+    if (up.ok) { uploaded = true; break; }
+  }
+  if (!uploaded) {
+    const st = await call("GET", `/${container.id}`, { fields: "status_code,status" }).catch((e) => ({ status: e.message }));
+    throw new Error(`Upload fehlgeschlagen. Container-Status: ${st.status_code ?? "-"} ${st.status ?? ""}`);
+  }
   // 3) Warten, bis Instagram das Video verarbeitet hat
   for (let i = 0; i < 40; i++) {
     const { status_code: status } = await call("GET", `/${container.id}`, { fields: "status_code" });
