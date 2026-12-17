@@ -37,7 +37,7 @@ Das Video wird direkt hochgeladen, es muss nicht öffentlich im Netz liegen. Jed
 
 **Schutzmechanismen**
 - Ohne `"approved": true` wird nichts veröffentlicht – auch nicht bei manuellem Start.
-- Ohne die Variable `IG_AUTOPOST = true` läuft der tägliche Job nur als Testlauf.
+- Steht in `autopost-instagram.json` `"enabled": false` (oder ist die GitHub-Variable `IG_AUTOPOST` = `false`), läuft der tägliche Job nur als Testlauf.
 - Captions mit „Termin“, „Beratungsgespräch“, „Link in der Bio“ u. Ä. werden in Phase 1 blockiert.
 - Der Zugriffsschlüssel liegt nur in den GitHub-Secrets und wird nie ausgegeben.
 
@@ -58,12 +58,12 @@ Das Video wird direkt hochgeladen, es muss nicht öffentlich im Netz liegen. Jed
    dann *Run workflow* → Modus `testlauf`, ID `reel-01`. Im Log steht die Caption, veröffentlicht wird nichts.
 6. **Erster echter Post:** *Run workflow* → Modus `posten`, ID `reel-01`. Danach auf Instagram prüfen (Video, Cover, Caption).
    Das Cover wird aus dem Video gewählt (bei 1,5 s); in der Instagram-App kannst du es nachträglich durch das Titelbild ersetzen.
-7. **Automatik einschalten:** *Variables* → `IG_AUTOPOST` = `true`. Ab dann postet der Job täglich gegen 18:17 Uhr
+7. **Automatik einschalten:** in `autopost-instagram.json` `"enabled": true` setzen. Ab dann postet der Job täglich gegen 18:17 Uhr
    (Sommerzeit 19:17 Uhr), was für den Tag geplant **und** freigegeben ist.
 
 **Laufender Betrieb**
 - **Freigeben:** Video ansehen, dann in `autopost-instagram.json` `"approved": true` setzen. Termine kannst du dort ändern.
-- **Stoppen:** Variable `IG_AUTOPOST` löschen oder auf `false` setzen.
+- **Stoppen:** in `autopost-instagram.json` `"enabled": false` setzen – oder auf GitHub unter *Settings → Secrets and variables → Actions → Variables* die Variable `IG_AUTOPOST` mit Wert `false` anlegen.
 - **Schlüssel erneuern:** Der Zugriffsschlüssel läuft nach etwa 60 Tagen ab. Rechtzeitig in der Meta-App neu erzeugen
   und das Secret `IG_ACCESS_TOKEN` ersetzen. Schlägt ein Lauf fehl, schickt GitHub dir automatisch eine E-Mail.
 - **Musik:** Per Schnittstelle kann keine Musik aus der Instagram-Bibliothek hinzugefügt werden – die Reels laufen ohne Ton.

@@ -1,5 +1,7 @@
 {
   "_hinweis": "Nur Einträge mit approved: true werden veröffentlicht. Datum = Europe/Berlin. Freigabe erst nach Ansehen des Videos setzen.",
+  "enabled": true,
+  "_enabled": "true = täglicher Job veröffentlicht freigegebene Reels; false = nur Testlauf (Not-Aus). Zusätzlich stoppt die GitHub-Variable IG_AUTOPOST=false.",
   "time": "18:30",
   "posts": [
     {
