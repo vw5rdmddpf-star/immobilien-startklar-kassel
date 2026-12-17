@@ -22,6 +22,41 @@
   Link: `https://immobilien-startklar-kassel.de`
 - **Story-Highlights:** „Eigenkapital“, „Nebenkosten“, „Bankdeutsch“, „Kassel“, „Impressum“
 
+## Instagram-Profil einrichten – Schritt für Schritt (Phase 1)
+
+Grafiken: `docs/social/profil/` (erzeugt mit `node scripts/social-profile.mjs`).
+Die Instagram-Schnittstelle kann das Profil nicht bearbeiten – diese Schritte in der App erledigen (ca. 15 Minuten).
+
+1. **Profilbild:** *Profil bearbeiten* → *Bild ändern* → `profilbild.png`.
+2. **Name:** `Immobilien-Startklar Kassel · Erste Immobilie`
+   (das Name-Feld wird bei der Suche gefunden; Instagram erlaubt nur wenige Namensänderungen in 14 Tagen).
+3. **Bio** (Phase 1, s. oben) einfügen:
+   ```
+   🏡 Dein Weg zur ersten Immobilie beginnt mit einem Plan
+   💶 Eigenkapital, Nebenkosten & Bankdeutsch – einfach erklärt
+   📍 Kassel & Umgebung
+   ```
+4. **Kategorie:** *Profil bearbeiten* → *Kategorie* → „Bildung“ und **„Auf Profil anzeigen“ ausschalten**
+   (wirkt sonst wie ein Beratungsunternehmen).
+5. **Kontakt-Buttons** (E-Mail/Telefon/WhatsApp): in Phase 1 **ausgeschaltet lassen** – keine Kontaktanfragen sammeln.
+6. **Links:** vorerst keine. Sobald die Website online ist: `https://immobilien-startklar-kassel.de` und Impressum verlinken.
+7. **Story-Highlights** (je Highlight eine Story posten → *Zu Highlight hinzufügen* → *Highlight bearbeiten* → *Titelbild bearbeiten*):
+
+   | Highlight | Cover | Inhalt |
+   |---|---|---|
+   | Info | `highlight-info.png` | `story-impressum.png` + `story-datenschutz.png` – **zuerst anlegen, ganz links** |
+   | Eigenkapital | `highlight-eigenkapital.png` | Reels/Posts zum Eigenkapital in der Story teilen |
+   | Nebenkosten | `highlight-nebenkosten.png` | dto. Kaufnebenkosten |
+   | Bankdeutsch | `highlight-bankdeutsch.png` | dto. Begriffe (Annuität, Zinsbindung …) |
+   | Kassel | `highlight-kassel.png` | dto. Wohnen rund um Kassel |
+
+   Tipp: Story mit dem Cover-Bild selbst posten, dann ist das Highlight sofort sauber – später die Inhalte ergänzen.
+8. **Angepinnte Beiträge** (bis zu 3): `reel-01` jetzt anpinnen; später die Karussells „Fahrplan“ (car-01) und „Kaufnebenkosten“ (car-02).
+9. **Profilraster:** Die Reels erscheinen automatisch im Raster (`share_to_feed`). Wenn du ein Reel-Cover austauschst, sieht das Raster einheitlicher aus.
+
+> ⚠️ Impressum/Datenschutz als Story-Highlight ist eine Übergangslösung. Sobald die Website online ist, beides per Link in der Bio erreichbar machen.
+> Die Datenschutz-Story ist ein Kurz-Hinweis – bitte rechtlich prüfen lassen (wie die gesamte Datenschutzerklärung).
+
 ## TikTok
 
 - **Benutzername (Vorschlag):** `@startklar.kassel`
