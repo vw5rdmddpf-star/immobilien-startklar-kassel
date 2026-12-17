@@ -68,6 +68,14 @@ Das Video wird direkt hochgeladen, es muss nicht öffentlich im Netz liegen. Jed
   und das Secret `IG_ACCESS_TOKEN` ersetzen. Schlägt ein Lauf fehl, schickt GitHub dir automatisch eine E-Mail.
 - **Musik:** Per Schnittstelle kann keine Musik aus der Instagram-Bibliothek hinzugefügt werden – die Reels laufen ohne Ton.
 
+## Tägliche Storys (automatisch)
+
+- Jeden Tag gegen **12:17 Uhr** eine Story **„Tipp des Tages“** (30 Stück, `docs/social/story-tipps/`, Plan `autopost-stories.json`).
+- Inhalt: die Phase-1-Texte der 30 Instagram-Beiträge als Story-Karte mit leiser Musik (7 Sekunden).
+- Not-Aus nur für Storys: in `autopost-stories.json` `"enabled": false`. Not-Aus für alles: GitHub-Variable `IG_AUTOPOST` = `false`.
+- **Umfrage-/Quiz-Storys** (`STORIES-PHASE-1.md`) zusätzlich von Hand posten – Sticker gehen nicht per Schnittstelle.
+- Manuell starten: *Actions → Instagram-Autopost → Run workflow* → Art `story`.
+
 ## Weg B für TikTok
 
 Über die TikTok-Schnittstelle werden Videos erst nach einer Prüfung (Audit) der App durch TikTok öffentlich veröffentlicht,
