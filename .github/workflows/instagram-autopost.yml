@@ -1,22 +1,31 @@
 name: Instagram-Autopost
 
-# Täglich ca. 18:17 Uhr (Winterzeit) bzw. 19:17 Uhr (Sommerzeit).
-# Veröffentlicht nur, wenn in docs/social/autopost-instagram.json "enabled": true steht,
-# der Eintrag "approved": true hat und die Repository-Variable IG_AUTOPOST nicht "false" ist.
+# Reels:  täglich ca. 18:17 Uhr (Winterzeit) – Plan: docs/social/autopost-instagram.json
+# Storys: täglich ca. 12:17 Uhr (Winterzeit) – Plan: docs/social/autopost-stories.json
+# Veröffentlicht nur, wenn im jeweiligen Plan "enabled": true steht, der Eintrag "approved": true hat
+# und die Repository-Variable IG_AUTOPOST nicht "false" ist (Not-Aus für alles).
+# Je Zeitplan gibt es einen Ersatzlauf, falls GitHub einen Lauf verspätet oder auslässt –
+# doppelt gepostet wird nie (Protokoll docs/social/autopost-log.json).
 on:
   schedule:
-    - cron: "17 17 * * *"
-    # Ersatzlauf, falls GitHub den ersten Lauf verspätet oder auslässt (doppelt gepostet wird nie: Protokoll)
-    - cron: "47 19 * * *"
+    - cron: "17 11 * * *" # Story
+    - cron: "47 13 * * *" # Story (Ersatz)
+    - cron: "17 17 * * *" # Reel
+    - cron: "47 19 * * *" # Reel (Ersatz)
   workflow_dispatch:
     inputs:
+      art:
+        description: "reel oder story"
+        type: choice
+        options: [reel, story]
+        default: reel
       mode:
         description: "check = Zugang prüfen · testlauf = nur anzeigen · posten = veröffentlichen"
         type: choice
         options: [check, testlauf, posten]
         default: check
       id:
-        description: "Optional: bestimmte ID (z. B. reel-03) statt des heutigen Eintrags"
+        description: "Optional: bestimmte ID (z. B. reel-03 oder tipp-02) statt des heutigen Eintrags"
         required: false
 
 permissions:
@@ -36,30 +45,38 @@ jobs:
         with:
           node-version: 22
 
-      - name: Modus bestimmen
+      - name: Art und Modus bestimmen
         id: mode
         run: |
           if [ "${{ github.event_name }}" = "schedule" ]; then
-            ENABLED=$(node -p 'require("./docs/social/autopost-instagram.json").enabled === true')
-            if [ "${{ vars.IG_AUTOPOST }}" = "false" ] || [ "$ENABLED" != "true" ]; then echo "mode=testlauf" >> "$GITHUB_OUTPUT"; else echo "mode=posten" >> "$GITHUB_OUTPUT"; fi
+            case "${{ github.event.schedule }}" in
+              "17 11 * * *"|"47 13 * * *") ART=story; PLAN=autopost-stories.json ;;
+              *) ART=reel; PLAN=autopost-instagram.json ;;
+            esac
+            ENABLED=$(node -p "require('./docs/social/$PLAN').enabled === true")
+            if [ "${{ vars.IG_AUTOPOST }}" = "false" ] || [ "$ENABLED" != "true" ]; then MODE=testlauf; else MODE=posten; fi
           else
-            echo "mode=${{ inputs.mode }}" >> "$GITHUB_OUTPUT"
+            ART="${{ inputs.art }}"; MODE="${{ inputs.mode }}"
           fi
+          echo "art=$ART" >> "$GITHUB_OUTPUT"
+          echo "mode=$MODE" >> "$GITHUB_OUTPUT"
 
       - name: Instagram
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_API_VERSION: ${{ vars.IG_API_VERSION }}
+          ART: ${{ steps.mode.outputs.art }}
           MODE: ${{ steps.mode.outputs.mode }}
           ID: ${{ inputs.id }}
         run: |
-          if [ -n "$ID" ] && ! [[ "$ID" =~ ^reel-[0-9]{2}$ ]]; then echo "Ungültige ID: $ID"; exit 1; fi
+          if [ -n "$ID" ] && ! [[ "$ID" =~ ^(reel|tipp)-[0-9]{2}$ ]]; then echo "Ungültige ID: $ID"; exit 1; fi
           ARGS=""
+          [ "$ART" = "story" ] && ARGS="--stories"
           [ "$MODE" = "check" ] && ARGS="--check"
-          [ "$MODE" = "posten" ] && ARGS="--post"
+          [ "$MODE" = "posten" ] && ARGS="$ARGS --post"
           [ -n "$ID" ] && ARGS="$ARGS --id $ID"
-          echo "Modus: $MODE"
+          echo "Art: $ART · Modus: $MODE"
           node scripts/instagram-autopost.mjs $ARGS
 
       - name: Protokoll speichern
@@ -70,5 +87,6 @@ jobs:
             git config user.email "actions@users.noreply.github.com"
             git add docs/social/autopost-log.json
             git commit -m "Instagram-Autopost: Protokoll"
+            git pull --rebase
             git push
           fi

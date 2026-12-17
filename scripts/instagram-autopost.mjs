@@ -24,6 +24,7 @@ import { parseScripts, VOICE_NOTE } from "./social-videos.mjs";
 const root = process.cwd();
 const social = join(root, "docs", "social");
 const PLAN = join(social, "autopost-instagram.json");
+const STORY_PLAN = join(social, "autopost-stories.json");
 const LOG = join(social, "autopost-log.json");
 
 /** Formulierungen, die in Phase 1 (vor der Registrierung) nicht veröffentlicht werden dürfen. */
@@ -116,17 +117,19 @@ async function check() {
   }
 }
 
-async function publishReel(video, file) {
+const reelParams = (video) => ({
+  media_type: "REELS",
+  caption: buildCaption(video),
+  share_to_feed: "true",
+  thumb_offset: "1500", // Cover-Frame nach 1,5 s (Szene 1 vollständig eingeblendet)
+});
+const storyParams = () => ({ media_type: "STORIES" });
+
+async function publishVideo(file, params) {
   const { call, userId, token, version } = api();
   const size = statSync(file).size;
   // 1) Container für Resumable Upload anlegen (Video muss nicht öffentlich erreichbar sein)
-  const container = await call("POST", `/${userId}/media`, {
-    media_type: "REELS",
-    upload_type: "resumable",
-    caption: buildCaption(video),
-    share_to_feed: "true",
-    thumb_offset: "1500", // Cover-Frame nach 1,5 s (Szene 1 vollständig eingeblendet)
-  });
+  const container = await call("POST", `/${userId}/media`, { ...params, upload_type: "resumable" });
   // 2) Videodatei hochladen
   console.log(`Container angelegt (Felder: ${Object.keys(container).join(", ")})`);
   const candidates = [...new Set([container.uri, `https://rupload.facebook.com/ig-api-upload/${version}/${container.id}`].filter(Boolean))];
@@ -167,11 +170,12 @@ async function main() {
   if (args.includes("--check")) return check();
   const doPost = args.includes("--post");
   const id = args.includes("--id") ? args[args.indexOf("--id") + 1] : undefined;
-  const plan = JSON.parse(readFileSync(PLAN, "utf8"));
+  const stories = args.includes("--stories");
+  const plan = JSON.parse(readFileSync(stories ? STORY_PLAN : PLAN, "utf8"));
   const log = existsSync(LOG) ? JSON.parse(readFileSync(LOG, "utf8")) : [];
   const today = todayBerlin();
   const due = selectDue(plan, log, { today, id });
-  const videos = loadVideos();
+  const videos = stories ? new Map() : loadVideos();
   if (!due.length) {
     const unapproved = plan.posts.filter((p) => (id ? p.id === id : p.date === today) && !p.approved);
     console.log(unapproved.length
@@ -180,16 +184,16 @@ async function main() {
     return;
   }
   for (const entry of due) {
+    const file = stories ? join(social, "story-tipps", `${entry.id}.mp4`) : join(social, "videos", `${entry.id}.mp4`);
     const video = videos.get(entry.id);
-    const file = join(social, "videos", `${entry.id}.mp4`);
-    if (!video || !existsSync(file)) throw new Error(`${entry.id}: Drehbuch oder Videodatei fehlt`);
-    const caption = buildCaption(video);
+    if ((!stories && !video) || !existsSync(file)) throw new Error(`${entry.id}: Drehbuch oder Videodatei fehlt`);
+    const params = stories ? storyParams() : reelParams(video);
     if (!doPost) {
-      console.log(`[Testlauf] würde ${entry.id} veröffentlichen (${(statSync(file).size / 1e6).toFixed(1)} MB):\n${caption}\n`);
+      console.log(`[Testlauf] würde ${stories ? "Story" : "Reel"} ${entry.id} veröffentlichen (${(statSync(file).size / 1e6).toFixed(1)} MB)${params.caption ? `:\n${params.caption}` : ""}\n`);
       continue;
     }
-    const mediaId = await publishReel(video, file);
-    log.push({ id: entry.id, date: today, mediaId, publishedAt: new Date().toISOString() });
+    const mediaId = await publishVideo(file, params);
+    log.push({ id: entry.id, type: stories ? "story" : "reel", date: today, mediaId, publishedAt: new Date().toISOString() });
     writeFileSync(LOG, JSON.stringify(log, null, 2) + "\n");
     console.log(`Veröffentlicht: ${entry.id} → Media-ID ${mediaId}`);
   }

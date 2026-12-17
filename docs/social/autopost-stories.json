@@ -1,0 +1,157 @@
+{
+  "_hinweis": "Tägliche Story „Tipp des Tages“ (Bilder/Videos: docs/social/story-tipps). Nur approved: true wird veröffentlicht. enabled: false = Not-Aus.",
+  "enabled": true,
+  "time": "12:17",
+  "posts": [
+    {
+      "date": "2026-12-17",
+      "id": "tipp-01",
+      "approved": true
+    },
+    {
+      "date": "2026-12-18",
+      "id": "tipp-02",
+      "approved": true
+    },
+    {
+      "date": "2026-12-19",
+      "id": "tipp-03",
+      "approved": true
+    },
+    {
+      "date": "2026-12-20",
+      "id": "tipp-04",
+      "approved": true
+    },
+    {
+      "date": "2026-12-21",
+      "id": "tipp-05",
+      "approved": true
+    },
+    {
+      "date": "2026-12-22",
+      "id": "tipp-06",
+      "approved": true
+    },
+    {
+      "date": "2026-12-23",
+      "id": "tipp-07",
+      "approved": true
+    },
+    {
+      "date": "2026-12-24",
+      "id": "tipp-08",
+      "approved": true
+    },
+    {
+      "date": "2026-12-25",
+      "id": "tipp-09",
+      "approved": true
+    },
+    {
+      "date": "2026-12-26",
+      "id": "tipp-10",
+      "approved": true
+    },
+    {
+      "date": "2026-12-27",
+      "id": "tipp-11",
+      "approved": true
+    },
+    {
+      "date": "2026-12-28",
+      "id": "tipp-12",
+      "approved": true
+    },
+    {
+      "date": "2026-12-29",
+      "id": "tipp-13",
+      "approved": true
+    },
+    {
+      "date": "2026-12-30",
+      "id": "tipp-14",
+      "approved": true
+    },
+    {
+      "date": "2026-12-31",
+      "id": "tipp-15",
+      "approved": true
+    },
+    {
+      "date": "2027-01-01",
+      "id": "tipp-16",
+      "approved": true
+    },
+    {
+      "date": "2027-01-02",
+      "id": "tipp-17",
+      "approved": true
+    },
+    {
+      "date": "2027-01-03",
+      "id": "tipp-18",
+      "approved": true
+    },
+    {
+      "date": "2027-01-04",
+      "id": "tipp-19",
+      "approved": true
+    },
+    {
+      "date": "2027-01-05",
+      "id": "tipp-20",
+      "approved": true
+    },
+    {
+      "date": "2027-01-06",
+      "id": "tipp-21",
+      "approved": true
+    },
+    {
+      "date": "2027-01-07",
+      "id": "tipp-22",
+      "approved": true
+    },
+    {
+      "date": "2027-01-08",
+      "id": "tipp-23",
+      "approved": true
+    },
+    {
+      "date": "2027-01-09",
+      "id": "tipp-24",
+      "approved": true
+    },
+    {
+      "date": "2027-01-10",
+      "id": "tipp-25",
+      "approved": true
+    },
+    {
+      "date": "2027-01-11",
+      "id": "tipp-26",
+      "approved": true
+    },
+    {
+      "date": "2027-01-12",
+      "id": "tipp-27",
+      "approved": true
+    },
+    {
+      "date": "2027-01-13",
+      "id": "tipp-28",
+      "approved": true
+    },
+    {
+      "date": "2027-01-14",
+      "id": "tipp-29",
+      "approved": true
+    },
+    {
+      "date": "2027-01-15",
+      "id": "tipp-30",
+      "approved": true
+    }
+  ]
+}
