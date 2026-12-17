@@ -57,6 +57,16 @@ Die Instagram-Schnittstelle kann das Profil nicht bearbeiten – diese Schritte 
 > ⚠️ Impressum/Datenschutz als Story-Highlight ist eine Übergangslösung. Sobald die Website online ist, beides per Link in der Bio erreichbar machen.
 > Die Datenschutz-Story ist ein Kurz-Hinweis – bitte rechtlich prüfen lassen (wie die gesamte Datenschutzerklärung).
 
+## Tonalität: direkt ansprechen (ab 12/2026)
+
+- Hooks als **direkte Du-Frage**: „Wann fängst du an …?“, „Ehrlich: Weißt du …?“, „Was hält dich ab …?“
+- Zielgruppe sind **junge Erwachsene (20–35)** – keine Ansprache von Minderjährigen.
+- Direkt ja, einseitig nein: nicht „Miete ist rausgeworfenes Geld“, sondern „… statt **nur** Miete zu zahlen“.
+  Mieten bleibt eine legitime Option (ausgewogene Darstellung, keine irreführende Werbung).
+- **Marktzahlen** (Mieten, Preise) nur aus überprüfbarer Quelle, mit Quellenangabe und Datum, in **eigener Grafik** –
+  keine Screenshots fremder Grafiken (Urheberrecht). Großstadt-Zahlen nicht als Kassel-Zahlen darstellen.
+- Umfragen/Quiz in Storys: Ergebnisse teilen, aber niemanden aktiv anschreiben (Phase 1). Vorlagen: `STORIES-PHASE-1.md`.
+
 ## TikTok
 
 - **Benutzername (Vorschlag):** `@startklar.kassel`
