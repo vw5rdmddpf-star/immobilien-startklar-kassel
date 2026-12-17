@@ -39,6 +39,16 @@
 | Di 26.01.2027, 18:30 | `tt-14.mp4` | Bitte nicht: Dispo als Puffer |
 | Do 28.01.2027, 18:30 | `tt-15.mp4` | Was ist eigentlich eine Selbstauskunft? |
 
+## Paket: hochladen am Fr 29.01.2027 *(noch nicht freigegeben)*
+
+| Veröffentlichung | Video | Titel |
+|---|---|---|
+| Sa 30.01.2027, 18:30 | `tt-16.mp4` | Spar-Hack: Runde deine Ausgaben auf |
+| Di 02.02.2027, 18:30 | `tt-17.mp4` | Woran erkennt man eine gute Lage? |
+| Do 04.02.2027, 18:30 | `tt-18.mp4` | Erste Immobilie mit 30 – realistisch? |
+| Sa 06.02.2027, 18:30 | `tt-19.mp4` | Zinsbindung: 10 oder 15 Jahre? |
+| Di 09.02.2027, 18:30 | `tt-20.mp4` | Der Exposé-Fehler |
+
 ## Warum nicht vollautomatisch?
 
 Über die offizielle TikTok-Schnittstelle (Content Posting API) erscheinen Videos erst **öffentlich**, wenn TikTok die App geprüft hat (Audit). Vorher sind sie nur für dich sichtbar.

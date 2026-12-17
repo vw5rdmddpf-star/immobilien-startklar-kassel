@@ -34,7 +34,7 @@ describe("Instagram-Autopost", () => {
     const videos = readdirSync(dir)
       .filter((f) => /^DREHBUECHER-PHASE-1.*\.md$/.test(f))
       .flatMap((f) => parseScripts(readFileSync(join(dir, f), "utf8")));
-    expect(videos.length).toBe(30);
+    expect(videos.length).toBe(40);
     for (const v of videos) expect(() => buildCaption(v)).not.toThrow();
   });
 });

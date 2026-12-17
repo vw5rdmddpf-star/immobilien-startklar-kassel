@@ -50,6 +50,17 @@ const covers = [
   { id: "tt-13", kicker: "Mieten oder Kaufen", title: "Miete *=* Rate?\nDer Vergleich\nhinkt", sub: "Alle Kosten auf die Waage" },
   { id: "tt-14", kicker: "Häufige Fehler", title: "Bitte nicht:\n*Dispo* als\nPuffer", sub: "Warum das teuer wird" },
   { id: "tt-15", kicker: "Bankdeutsch → Deutsch", title: "Was ist eine\n*Selbstauskunft*?", sub: "Zwei Wörter, zwei Bedeutungen" },
+  // Teil 4 (DREHBUECHER-PHASE-1-TEIL-4.md)
+  { id: "reel-16", kicker: "Eigenkapital", title: "*Abo*-Detox", sub: "So viel steckt in deinen Verträgen" },
+  { id: "reel-17", kicker: "Gemeinsam kaufen", title: "Paare:\n5 Fragen *vor*\ndem Kauf", sub: "Erst reden, dann kaufen" },
+  { id: "reel-18", kicker: "Kassel & Umgebung", title: "Verlässliche\n*Preise*?\nHier schauen", sub: "Daten statt Bauchgefühl" },
+  { id: "reel-19", kicker: "Bankdeutsch → Deutsch", title: "*Effektivzins*\nin 20 Sekunden", sub: "Zwei Zinsen, ein Unterschied" },
+  { id: "reel-20", kicker: "Häufige Fehler", title: "Der *unsichtbare*\nKostenblock", sub: "Instandhaltung" },
+  { id: "tt-16", kicker: "Spar-Hack", title: "Runde deine\nAusgaben *auf*", sub: "Kleine Beträge, großer Effekt" },
+  { id: "tt-17", kicker: "Kassel & Umgebung", title: "Woran erkennt\nman eine *gute*\nLage?", sub: "5 Kriterien" },
+  { id: "tt-18", kicker: "Erste Immobilie", title: "Kaufen\nmit *30*?\nRealistisch?", sub: "Nicht das Alter entscheidet" },
+  { id: "tt-19", kicker: "Finanzierung verstehen", title: "Zinsbindung:\n*10 oder 15*\nJahre?", sub: "Die richtigen Fragen" },
+  { id: "tt-20", kicker: "Häufige Fehler", title: "Der *Exposé*-\nFehler", sub: "Erst rechnen, dann verlieben" },
 ];
 
 const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");

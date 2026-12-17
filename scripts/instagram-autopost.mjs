@@ -49,7 +49,7 @@ export function buildCaption(video) {
 }
 
 function loadVideos() {
-  const files = ["DREHBUECHER-PHASE-1.md", "DREHBUECHER-PHASE-1-TEIL-2.md", "DREHBUECHER-PHASE-1-TEIL-3.md"];
+  const files = ["DREHBUECHER-PHASE-1.md", "DREHBUECHER-PHASE-1-TEIL-2.md", "DREHBUECHER-PHASE-1-TEIL-3.md", "DREHBUECHER-PHASE-1-TEIL-4.md"];
   const all = files.filter((f) => existsSync(join(social, f))).flatMap((f) => parseScripts(readFileSync(join(social, f), "utf8")));
   return new Map(all.map((v) => [v.id, v]));
 }
