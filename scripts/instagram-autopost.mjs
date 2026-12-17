@@ -61,11 +61,12 @@ function api() {
   const version = process.env.IG_API_VERSION || "v23.0";
   if (!token || !userId) throw new Error("IG_ACCESS_TOKEN und IG_USER_ID müssen als GitHub-Secrets gesetzt sein.");
   if (!/^\d+$/.test(userId)) throw new Error("IG_USER_ID muss eine reine Zahl sein (die Instagram-User-ID aus der Meta-App).");
-  if (/^EAA/.test(token))
-    throw new Error("IG_ACCESS_TOKEN ist ein Facebook-Schlüssel. Benötigt wird ein Instagram-Schlüssel aus „API-Einrichtung mit Instagram-Login“ (beginnt mit IG).");
-  if (!/^IG/.test(token))
-    throw new Error("IG_ACCESS_TOKEN sieht nicht wie ein Instagram-Zugriffsschlüssel aus (dieser beginnt mit IG). Evtl. App-ID oder App-Geheimcode eingetragen?");
-  const base = `https://graph.instagram.com/${version}`;
+  // Zwei Schlüsselarten: Instagram-Login (beginnt mit "IG") → graph.instagram.com,
+  // Facebook-/Unified-Login (beginnt mit "EAA") → graph.facebook.com. Endpunkte sind identisch.
+  const kind = /^IG/.test(token) ? "instagram" : /^EAA/.test(token) ? "facebook" : null;
+  if (!kind)
+    throw new Error("IG_ACCESS_TOKEN sieht nicht wie ein Zugriffsschlüssel aus (beginnt mit IG oder EAA). Evtl. App-ID oder App-Geheimcode eingetragen?");
+  const base = `https://graph.${kind}.com/${version}`;
   async function call(method, path, params = {}) {
     const url = new URL(`${base}${path}`);
     const body = new URLSearchParams({ ...params, access_token: token });
@@ -79,13 +80,31 @@ function api() {
     }
     return json;
   }
-  return { token, userId, version, call };
+  return { token, userId, version, call, kind };
 }
 
 async function check() {
-  const { call } = api();
-  const me = await call("GET", "/me", { fields: "user_id,username,account_type" });
-  console.log(`Zugang ok: @${me.username} (${me.account_type ?? "Kontotyp unbekannt"}), user_id ${me.user_id}`);
+  const { call, kind, userId } = api();
+  console.log(`Schlüsselart: ${kind === "instagram" ? "Instagram-Login" : "Facebook-/Unified-Login"}`);
+  if (kind === "instagram") {
+    const me = await call("GET", "/me", { fields: "user_id,username,account_type" });
+    console.log(`Zugang ok: @${me.username} (${me.account_type ?? "Kontotyp unbekannt"}), user_id ${me.user_id}`);
+    return;
+  }
+  const me = await call("GET", "/me", { fields: "id,name" });
+  console.log(`Facebook-Nutzer erkannt (ID ${me.id}).`);
+  try {
+    const ig = await call("GET", `/${userId}`, { fields: "id,username" });
+    console.log(`Zugang ok: @${ig.username} (Instagram-Konto ${ig.id})`);
+  } catch (e) {
+    // Hilfe: verknüpfte Instagram-Konten über die Facebook-Seiten suchen
+    const pages = await call("GET", "/me/accounts", { fields: "name,instagram_business_account{id,username}" }).catch(() => ({ data: [] }));
+    const found = (pages.data ?? []).filter((p) => p.instagram_business_account);
+    console.log(found.length
+      ? `IG_USER_ID passt nicht. Gefundene Instagram-Konten: ${found.map((p) => `@${p.instagram_business_account.username} → ID ${p.instagram_business_account.id}`).join(", ")}`
+      : "IG_USER_ID passt nicht, und über deine Facebook-Seiten wurde kein verknüpftes Instagram-Konto gefunden.");
+    throw e;
+  }
 }
 
 async function publishReel(video, file) {
