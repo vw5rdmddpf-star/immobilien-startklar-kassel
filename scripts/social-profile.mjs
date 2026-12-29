@@ -30,7 +30,9 @@ const profile = page(1080, 1080, `<svg viewBox="0 0 48 48" style="position:absol
 
 // Highlight-Cover: Symbol mittig (Instagram zeigt nur den runden Mittelbereich)
 const pin = `<svg viewBox="0 0 24 24" width="300" height="300"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="#2a95d3" stroke-width="1.8"/></svg>`;
+const bulb = `<svg viewBox="0 0 24 24" width="320" height="320"><path d="M9 17.5h6M9.8 20.5h4.4" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V16h5.2v-.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 7.2v3.6M10.2 9h3.6" fill="none" stroke="#2a95d3" stroke-width="1.8" stroke-linecap="round"/></svg>`;
 const highlights = [
+  ["tipps", bulb],
   ["eigenkapital", "€"],
   ["nebenkosten", "%"],
   ["bankdeutsch", "Aa"],
